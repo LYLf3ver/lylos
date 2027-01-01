@@ -1,6 +1,5 @@
-VERSION=1.18
-PAQUETE=lylos-1.18.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.18.zip
-SHA256=bf762f9b3859abbcad75579b0639faddd6e9e4721a4f7560df9818f66027c97b
-CAMBIO=Borrar la red guardada de la red conectada ya desconecta en el acto: el estado pasa a «sin conexión», su renglón deja de decir «Conectada» y tocarla pide la contraseña otra vez, como red nueva
-CAMBIO=La IP heredada ya no vale: tras un relanzamiento del ayudante de red, la dirección vieja se descarta y el DHCP corre siempre antes de declarar «conectado», así ninguna red se declara conectada con la IP de otra
+VERSION=1.19
+PAQUETE=lylos-1.19.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.19.zip
+SHA256=9648660249cdb6632d37ef1eceda2d8a19345fcee598fc54cb3c4b0357ffb281
+CAMBIO=La página de Tema de Ajustes ahora es el selector de temas de PortalOS: 16 temas con vista previa en vivo — mover el cursor tiñe las olas y el degradado al instante sin aplicar nada, y Confirmar aplica el tema en todo el XMB y lo guarda en Saves/lylOS/tema.cfg para que quede tras reiniciar
