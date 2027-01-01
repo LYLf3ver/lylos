@@ -1,6 +1,6 @@
-VERSION=1.13
-PAQUETE=lylos-1.13.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.13.zip
-SHA256=3b3d3e68e3208fa6640f333efa1fdcc06da454005041fda63831356cbe1abee5
-CAMBIO=El Wi-Fi ya queda conectado de verdad tras recuperarse solo: al reconectar corre su DHCP y el «conectado» ya trae IP, sin apagar y encender a mano
-CAMBIO=Tus ROMs .7z de FBNeo ya se ven en Juegos y se lanzan como las .zip (y las de NES, SNES y GBA también)
+VERSION=1.14
+PAQUETE=lylos-1.14.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.14.zip
+SHA256=13de03f32e774a3269de1c2001576042845b91f61fce46727e931d85decbe27e
+CAMBIO=El Wi-Fi dejó de pelear: ya no se cae ni se reactiva solo a cada rato
+CAMBIO=Ajustes ya muestra la versión instalada («Versión de lylOS»): ya puedes revisar qué versión trae tu consola en un vistazo
