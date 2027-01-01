@@ -1,6 +1,7 @@
-VERSION=1.11
-PAQUETE=lylos-1.11.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.11.zip
-SHA256=bd9b3b380d164239645d09bfbaef0bf636d0f994523a5e18abd6cebb46cee3b2
-CAMBIO=La tienda ya detecta cuando una aplicación tiene actualización y todo se instala en un solo toque
-CAMBIO=Al terminar de descargar, Actualizar lylOS reinicia la consola sola para aplicar la actualización
+VERSION=1.12
+PAQUETE=lylos-1.12.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.12.zip
+SHA256=1bc19538d86200377ac039bcedf1d4c54604c079d9fc75e2e5e3f0ea8ccc0d10
+CAMBIO=El Wi-Fi ya se conecta solo a tu red guardada al prender la consola, y si el supplicant se cae a media sesión, se recupera solo
+CAMBIO=El icono de Bluetooth solo se ve cuando el Bluetooth está encendido
+CAMBIO=Las carpetas de los sistemas se reconocen sin importar las mayúsculas: tu FBNEO ya aparece con todos sus juegos
