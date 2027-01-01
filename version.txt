@@ -1,5 +1,7 @@
-VERSION=1.15
-PAQUETE=lylos-1.15.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.15.zip
-SHA256=97552aac81a57f3131c91e79156e19cc1d8980bfcc9da4d424f69b72f6e343a0
-CAMBIO=Ajustes ya no tiene doble puerta: las seis filas (Volumen, Brillo, Ventilador, Tema, Wi-Fi y Bluetooth) están directo en la columna, sin entrar a otra página «Ajustes»
+VERSION=1.16
+PAQUETE=lylos-1.16.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.16.zip
+SHA256=04e530153ca6e4fdf196eb61369b35f16d88cbd0df99cdf32f181a44f672d635
+CAMBIO=Enviar registros ahora lee su lista de un archivo que las apps nuevas alimentan al instalarse: los registros de programas nuevos llegan solos
+CAMBIO=El renglón de Wi-Fi en Ajustes ya no enciende ni apaga: solo muestra su estado, y encender o apagar vive únicamente en la página de Wi-Fi
+CAMBIO=La página de Wi-Fi muestra las redes guardadas como lista propia: conectar a una guardada no pide la contraseña otra vez, y se puede borrar con X y su confirmación
