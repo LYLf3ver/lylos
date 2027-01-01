@@ -22,5 +22,13 @@
     "tamano": 15363073,
     "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/DuckStationActual2.zip",
     "version": "1.3"
+  },
+  {
+    "descripcion": "Mupen64Plus 2.6.0 independiente con GLideN64 4.0 (OpenGL ES 3) para Nintendo 64, fuera de RetroArch: app aparte como PPSSPP y DuckStation. Aspecto estirado a pantalla completa y resolucion interna x2 sembrados en Saves/Mupen64Plus/mupen64plus.cfg (cambiables ahi). Mando mapeado: stick izquierdo analogico, botones C en el stick derecho, Z en el gatillo L2. Salida amable con SELECT+START mantenidos; el HOME seguro de siempre tambien vale. Trae el plugin Rice de repuesto y declara su registro (Saves/Mupen64Plus/prueba.log) en el manifiesto. OJO: entra al selector de emulador por juego cuando lylOS reconozca el sistema N64 (actualizacion del sistema aparte).",
+    "id": "Mupen64Plus",
+    "nombre": "Mupen64Plus (N64)",
+    "tamano": 4847583,
+    "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/Mupen64Plus.zip",
+    "version": "1.0"
   }
 ]
