@@ -1,5 +1,6 @@
-VERSION=1.19
-PAQUETE=lylos-1.19.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.19.zip
-SHA256=9648660249cdb6632d37ef1eceda2d8a19345fcee598fc54cb3c4b0357ffb281
-CAMBIO=La página de Tema de Ajustes ahora es el selector de temas de PortalOS: 16 temas con vista previa en vivo — mover el cursor tiñe las olas y el degradado al instante sin aplicar nada, y Confirmar aplica el tema en todo el XMB y lo guarda en Saves/lylOS/tema.cfg para que quede tras reiniciar
+VERSION=1.20
+PAQUETE=lylos-1.20.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.20.zip
+SHA256=e5f53acab016e9891f36ffa85f7d3e463fb4d6885e3fe4d258f6a07982b3ed52
+CAMBIO=Nintendo 64 llega a lylOS como octavo sistema: carpeta Roms/N64 con roms .z64, .n64, .v64 y .zip (el .7z no), nombre «Nintendo 64», arte por juego de siempre y su emulador instalado desde la tienda como app — con una sola app que lo declara, los juegos abren directo con ella; sin app, la pantalla avisa que no hay emulador para ese sistema
+CAMBIO=La tabla de sistemas ahora es un archivo de datos (lylOS/sistemas.txt: carpeta | nombre | extensiones) que la pantalla fusiona sobre los 8 de la casa — si no existe lo crea sembrado, y las líneas rotas se saltan sin perder ningún sistema de fábrica; una app de la tienda puede registrar un sistema nuevo desde su instalador con el campo «sistema-nuevo» de su config.json, y la tienda lo retira al desinstalarla si ningún otro emulador lo declara
