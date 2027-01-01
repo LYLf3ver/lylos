@@ -16,11 +16,11 @@
     "version": "1.1"
   },
   {
-    "descripcion": "La compilación nueva de DuckStation (directo a pantalla, Vulkan). v1.2: escala x2 y 16:9 como la 1.1, y LA PRUEBA DEL MENÚ: trae la interfaz completa escondida y apagada; esta versión la enciende y amarra el menú de pausa al botón MENU. Si responde, ganas menú y estados guardados.",
+    "descripcion": "La compilación nueva de DuckStation (directo a pantalla, Vulkan). v1.3: escala x2 y 16:9, la interfaz encendida (v1.2) y el menú de pausa amarrado como botón numerado de evdev (Button5): la v1.2 lo sembró con nombre SDL y esta compilación lo rechazó. Prueba: MENU a media partida.",
     "id": "DuckStationActual2",
     "nombre": "DuckStation actual 2",
-    "tamano": 15362877,
+    "tamano": 15363073,
     "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/DuckStationActual2.zip",
-    "version": "1.2"
+    "version": "1.3"
   }
 ]
