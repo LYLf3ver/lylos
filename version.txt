@@ -1,6 +1,5 @@
-VERSION=1.14
-PAQUETE=lylos-1.14.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.14.zip
-SHA256=13de03f32e774a3269de1c2001576042845b91f61fce46727e931d85decbe27e
-CAMBIO=El Wi-Fi dejó de pelear: ya no se cae ni se reactiva solo a cada rato
-CAMBIO=Ajustes ya muestra la versión instalada («Versión de lylOS»): ya puedes revisar qué versión trae tu consola en un vistazo
+VERSION=1.15
+PAQUETE=lylos-1.15.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.15.zip
+SHA256=97552aac81a57f3131c91e79156e19cc1d8980bfcc9da4d424f69b72f6e343a0
+CAMBIO=Ajustes ya no tiene doble puerta: las seis filas (Volumen, Brillo, Ventilador, Tema, Wi-Fi y Bluetooth) están directo en la columna, sin entrar a otra página «Ajustes»
