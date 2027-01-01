@@ -1,8 +1,6 @@
-VERSION=1.10
-PAQUETE=lylos-1.10.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.10.zip
-SHA256=956dc0093b4a5c9cbdbefe5958b8b4bec9223bfe736966a830cc1c7b81af11b9
-CAMBIO=La app Actualizar lylOS ya tiene pantalla propia con el logo y el círculo girando
-CAMBIO=Ahora pregunta antes de descargar y enseña la lista de cambios
-CAMBIO=El escaneo de Wi-Fi espera al supplicant y reintenta; si falla al arrancar, el sistema apaga y enciende el Wi-Fi una vez por dentro
-CAMBIO=El icono de Wi-Fi de la barra solo sale cuando estás conectado
+VERSION=1.11
+PAQUETE=lylos-1.11.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.11.zip
+SHA256=bd9b3b380d164239645d09bfbaef0bf636d0f994523a5e18abd6cebb46cee3b2
+CAMBIO=La tienda ya detecta cuando una aplicación tiene actualización y todo se instala en un solo toque
+CAMBIO=Al terminar de descargar, Actualizar lylOS reinicia la consola sola para aplicar la actualización
