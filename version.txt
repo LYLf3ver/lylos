@@ -1,7 +1,6 @@
-VERSION=1.16
-PAQUETE=lylos-1.16.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.16.zip
-SHA256=04e530153ca6e4fdf196eb61369b35f16d88cbd0df99cdf32f181a44f672d635
-CAMBIO=Enviar registros ahora lee su lista de un archivo que las apps nuevas alimentan al instalarse: los registros de programas nuevos llegan solos
-CAMBIO=El renglón de Wi-Fi en Ajustes ya no enciende ni apaga: solo muestra su estado, y encender o apagar vive únicamente en la página de Wi-Fi
-CAMBIO=La página de Wi-Fi muestra las redes guardadas como lista propia: conectar a una guardada no pide la contraseña otra vez, y se puede borrar con X y su confirmación
+VERSION=1.17
+PAQUETE=lylos-1.17.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.17.zip
+SHA256=37ac10e4c2f92a6f53863758153f277d27219282f6de994e5cb98e4f1bb47b3d
+CAMBIO=El Wi-Fi se rehízo de cero: ayudante nuevo con autoridad única y control propio; si el supplicant muere se relanza en segundos, y si solo tarda se le espera sin matarlo (el DHCP también se reintenta solo)
+CAMBIO=Los juegos de FBNeo ya muestran su título de verdad (Metal Slug, The King of Fighters '97, Cadillacs and Dinosaurs) en vez del nombre del romset
