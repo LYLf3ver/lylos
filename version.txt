@@ -1,6 +1,6 @@
-VERSION=1.17
-PAQUETE=lylos-1.17.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.17.zip
-SHA256=37ac10e4c2f92a6f53863758153f277d27219282f6de994e5cb98e4f1bb47b3d
-CAMBIO=El Wi-Fi se rehízo de cero: ayudante nuevo con autoridad única y control propio; si el supplicant muere se relanza en segundos, y si solo tarda se le espera sin matarlo (el DHCP también se reintenta solo)
-CAMBIO=Los juegos de FBNeo ya muestran su título de verdad (Metal Slug, The King of Fighters '97, Cadillacs and Dinosaurs) en vez del nombre del romset
+VERSION=1.18
+PAQUETE=lylos-1.18.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.18.zip
+SHA256=bf762f9b3859abbcad75579b0639faddd6e9e4721a4f7560df9818f66027c97b
+CAMBIO=Borrar la red guardada de la red conectada ya desconecta en el acto: el estado pasa a «sin conexión», su renglón deja de decir «Conectada» y tocarla pide la contraseña otra vez, como red nueva
+CAMBIO=La IP heredada ya no vale: tras un relanzamiento del ayudante de red, la dirección vieja se descarta y el DHCP corre siempre antes de declarar «conectado», así ninguna red se declara conectada con la IP de otra
