@@ -1,0 +1,1237 @@
+lylOS — paquete de registros
+Fecha: 2027-01-01 09:36:10
+Version de lylOS: 1.12
+Archivo en el repo: registros/registros-2027-01-01-093610.txt
+
+================================================================
+REGISTRO: Saves/lylOS/arranque.log
+================================================================
+[lylOS] 2027-01-01 08:59:20 regreso: el vigia de HOME de la app (pid 7432) recogido en 1s
+[lylOS] 2027-01-01 08:59:20 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 08:59:20 La aplicacion cerro: «EnviarRegistros» codigo 0 tras 11s
+[lylOS] 2027-01-01 08:59:20 regreso: la sesion de la aplicacion «EnviarRegistros» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 08:59:20 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6304)
+xmb: aviso del supervisor al volver: Registros enviados: registros/registros-2027-01-01-085909.txt
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6304)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (63,113,156) presentes
+xmb: rendimiento medido: 62.4 fps · 16.02 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.5 fps · 15.99 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 63.0 fps · 15.88 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.3 fps · 16.04 ms/cuadro (GPU: Mali-G57)
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+xmb: rendimiento medido: 61.7 fps · 16.20 ms/cuadro (GPU: Mali-G57)
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+xmb: rendimiento medido: 61.6 fps · 16.24 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.7 fps · 15.94 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 61.1 fps · 16.35 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.5 fps · 15.99 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 61.3 fps · 16.30 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 61.1 fps · 16.35 ms/cuadro (GPU: Mali-G57)
+libpng warning: iCCP: known incorrect sRGB profile
+xmb: rendimiento medido: 62.7 fps · 15.94 ms/cuadro (GPU: Mali-G57)
+libpng warning: iCCP: known incorrect sRGB profile
+xmb: rendimiento medido: 62.7 fps · 15.94 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 61.9 fps · 16.14 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.2 fps · 16.09 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «TransferenciaUSB» (/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:04:16 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:04:16 Lanzando la aplicacion «TransferenciaUSB» (/mnt/SDCARD/App/TransferenciaUSB)
+[lylOS] 2027-01-01 09:04:16 APP: vigia de HOME armado=si (pid 9277); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:05:44 APP: HOME: cierre seguro de la aplicacion
+[lylOS] 2027-01-01 09:05:49 regreso: el grupo del emulador murio tras el SIGTERM en 1s (gracia de 2s; no hizo falta SIGKILL)
+[lylOS] 2027-01-01 09:05:49 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:05:49 La aplicacion cerro: «TransferenciaUSB» codigo 0 tras 93s
+[lylOS] 2027-01-01 09:05:49 regreso: la sesion de la aplicacion «TransferenciaUSB» esta recogida; la pantalla residente recrea su video
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6304)
+xmb: aviso del supervisor al volver: Transferencia USB terminada. El USB volvio a su estado normal.
+[lylOS] 2027-01-01 09:05:49 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6304)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (36,135,222) presentes
+xmb: rendimiento medido: 62.6 fps · 15.97 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «TransferenciaUSB» (/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:06:24 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:06:24 Lanzando la aplicacion «TransferenciaUSB» (/mnt/SDCARD/App/TransferenciaUSB)
+[lylOS] 2027-01-01 09:06:24 APP: vigia de HOME armado=si (pid 11731); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:18:50 APP: HOME: cierre seguro de la aplicacion
+[lylOS] 2027-01-01 09:18:55 regreso: el grupo del emulador murio tras el SIGTERM en 1s (gracia de 2s; no hizo falta SIGKILL)
+[lylOS] 2027-01-01 09:18:55 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:18:55 La aplicacion cerro: «TransferenciaUSB» codigo 0 tras 751s
+[lylOS] 2027-01-01 09:18:55 regreso: la sesion de la aplicacion «TransferenciaUSB» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:18:55 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6304)
+xmb: aviso del supervisor al volver: Transferencia USB terminada. El USB volvio a su estado normal.
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6304)
+pantalla: la sesion USB copio cambios del sistema; se pregunta si reiniciar
+xmb: aplicaciones instaladas: 5 (mas la Tienda)
+xmb: app «Actualizar lylOS» (ActualizarLylOS)
+xmb: app «DuckStation (el nuevo)» (DuckStationActual2)
+xmb: app «Enviar registros» (EnviarRegistros)
+xmb: app «RetroArch» (RetroArch)
+xmb: app «Transferencia USB» (TransferenciaUSB)
+xmb: ERROR: el fondo NO se presento como se esperaba: degradado (3,21,95), banda (13,22,38); tema primario (0,18,189)
+xmb: rendimiento medido: 62.5 fps · 16.01 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+pantalla: reinicio tras USB: el usuario eligio «cancelar»
+xmb: rendimiento medido: 63.0 fps · 15.88 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:21:25 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:21:25 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-01 09:21:25 APP: vigia de HOME armado=si (pid 18284); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:22:02 === Arranque lylOS etapa 9 (paquete final hibrido: nacimiento SpruceOS, pantalla residente, red, aplicaciones y tienda) ===
+[lylOS] 2027-01-01 09:22:02 Firmware interno: 1.0.1
+[lylOS] 2027-01-01 09:22:02 Segundos desde el prendido al entrar el supervisor: 23.17
+[lylOS] 2027-01-01 09:22:02 Fabrica: trimui_scened ya corria (pid 1396)
+[lylOS] 2027-01-01 09:22:02 Fabrica: trimui_btmanager ya corria (pid 1427)
+[lylOS] 2027-01-01 09:22:02 Fabrica: hardwareservice ya corria (pid 1436)
+[lylOS] 2027-01-01 09:22:03 Prep pantalla: el modeset temprano de SpruceOS termino (codigo 0)
+[lylOS] 2027-01-01 09:22:03 Prep pantalla: tiempos del panel puestos a 60 Hz, como hace SpruceOS
+[lylOS] 2027-01-01 09:22:03 powerd iniciado (pid 6602)
+[lylOS] 2027-01-01 09:22:03 redd iniciado (pid 6605)
+[lylOS] 2027-01-01 09:22:03 ayudante de la tienda iniciado (pid 6612)
+[lylOS] 2027-01-01 09:22:03 Abriendo la pantalla de lylOS (residente desde la v1.5)
+xmb: raiz de la tarjeta: /mnt/sdcard/mmcblk1p1 (ejecutable: /mnt/sdcard/mmcblk1p1/lylOS/bin/pantalla-etapa8 | argumento: /mnt/SDCARD | directorio de trabajo: /tmp)
+xmb: OJO: el argumento de raiz (/mnt/SDCARD) no coincide con la del ejecutable (/mnt/sdcard/mmcblk1p1); se usa la del ejecutable
+xmb: aplicaciones instaladas al arrancar: 5 (mas la Tienda)
+xmb: escaneando la biblioteca con raiz: /mnt/sdcard/mmcblk1p1
+xmb: FBNeo: /mnt/sdcard/mmcblk1p1/Roms/FBNEO -> 0 juegos (firma 1469598103934665603, escaneada, 54 entradas, 1 subcarpetas)
+xmb: OJO en /mnt/sdcard/mmcblk1p1/Roms/FBNEO: hay subcarpetas y 0 juegos; las roms van sueltas en la carpeta del sistema, no dentro de subcarpetas
+xmb: NES: /mnt/sdcard/mmcblk1p1/Roms/NES -> 10 juegos (firma -731091755368415675, de cache, 11 entradas, 1 subcarpetas)
+xmb: SNES: /mnt/sdcard/mmcblk1p1/Roms/SNES -> 11 juegos (firma 4080464857727780424, escaneada, 12 entradas, 1 subcarpetas)
+xmb: GBA: /mnt/sdcard/mmcblk1p1/Roms/GBA -> 18 juegos (firma 4241777664832836660, de cache, 19 entradas, 1 subcarpetas)
+xmb: PS: /mnt/sdcard/mmcblk1p1/Roms/PS -> 2 juegos (firma 4128507005326704194, de cache, 3 entradas, 1 subcarpetas)
+xmb: PSP: /mnt/sdcard/mmcblk1p1/Roms/PSP -> 69 juegos (firma 8847044141477376257, de cache, 69 entradas, 0 subcarpetas)
+xmb: NDS: /mnt/sdcard/mmcblk1p1/Roms/NDS -> 19 juegos (firma -7118204648167101762, de cache, 20 entradas, 1 subcarpetas)
+xmb: biblioteca FBNeo=0 NES=10 SNES=11 GBA=18 PS=2 PSP=69 NDS=19 Musica=1 Fotos=1 | carga 348 ms (de cache: 7 listas, reescaneadas: 2)
+xmb: posición restaurada tras el juego (columna 4, carpeta -1, renglón 1)
+xmb: aviso del supervisor al volver: Actualización 1.12 descargada. La consola se reiniciará para aplicarla.
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: tema del XMB: XMB Classic Blue (primario 0,18,189 · secundario 47,224,254)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (43,87,126) presentes
+xmb: rendimiento medido: 59.4 fps · 16.85 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.1 fps · 16.65 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 59.9 fps · 16.68 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:27:01 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:27:01 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-01 09:27:01 APP: vigia de HOME armado=si (pid 8315); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:27:05 regreso: el vigia de HOME de la app (pid 8315) recogido en 1s
+[lylOS] 2027-01-01 09:27:05 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:27:05 La aplicacion cerro: «ActualizarLylOS» codigo 1 tras 4s
+[lylOS] 2027-01-01 09:27:05 regreso: la sesion de la aplicacion «ActualizarLylOS» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:27:05 residente: sesion terminada (codigo 1); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 1); recreando el video en el mismo proceso (pid 6632)
+xmb: aviso del supervisor al volver: Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (19,71,117) presentes
+xmb: rendimiento medido: 59.6 fps · 16.77 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:27:14 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:27:14 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-01 09:27:14 APP: vigia de HOME armado=si (pid 8495); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:27:18 regreso: el vigia de HOME de la app (pid 8495) recogido en 1s
+[lylOS] 2027-01-01 09:27:18 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:27:19 La aplicacion cerro: «ActualizarLylOS» codigo 1 tras 4s
+[lylOS] 2027-01-01 09:27:19 regreso: la sesion de la aplicacion «ActualizarLylOS» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:27:19 residente: sesion terminada (codigo 1); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 1); recreando el video en el mismo proceso (pid 6632)
+xmb: aviso del supervisor al volver: Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6632)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:27:20 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:27:20 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-01 09:27:20 APP: vigia de HOME armado=si (pid 8633); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:27:23 regreso: el vigia de HOME de la app (pid 8633) recogido en 1s
+[lylOS] 2027-01-01 09:27:23 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:27:23 La aplicacion cerro: «ActualizarLylOS» codigo 1 tras 3s
+[lylOS] 2027-01-01 09:27:23 regreso: la sesion de la aplicacion «ActualizarLylOS» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:27:23 residente: sesion terminada (codigo 1); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 1); recreando el video en el mismo proceso (pid 6632)
+xmb: aviso del supervisor al volver: Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6632)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (46,142,227) presentes
+xmb: rendimiento medido: 59.5 fps · 16.79 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «TransferenciaUSB» (/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:27:29 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:27:29 Lanzando la aplicacion «TransferenciaUSB» (/mnt/SDCARD/App/TransferenciaUSB)
+[lylOS] 2027-01-01 09:27:29 APP: vigia de HOME armado=si (pid 8788); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:27:57 APP: HOME: cierre seguro de la aplicacion
+[lylOS] 2027-01-01 09:28:02 regreso: el grupo del emulador murio tras el SIGTERM en 1s (gracia de 2s; no hizo falta SIGKILL)
+[lylOS] 2027-01-01 09:28:02 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:28:02 La aplicacion cerro: «TransferenciaUSB» codigo 0 tras 33s
+[lylOS] 2027-01-01 09:28:02 regreso: la sesion de la aplicacion «TransferenciaUSB» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:28:02 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6632)
+xmb: aviso del supervisor al volver: Transferencia USB terminada. El USB volvio a su estado normal.
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6632)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (57,108,152) presentes
+xmb: rendimiento medido: 59.8 fps · 16.71 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:28:09 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:28:09 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-01 09:28:09 APP: vigia de HOME armado=si (pid 10778); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:28:14 regreso: el vigia de HOME de la app (pid 10778) recogido en 1s
+[lylOS] 2027-01-01 09:28:14 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:28:14 La aplicacion cerro: «ActualizarLylOS» codigo 1 tras 5s
+[lylOS] 2027-01-01 09:28:14 regreso: la sesion de la aplicacion «ActualizarLylOS» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:28:14 residente: sesion terminada (codigo 1); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 1); recreando el video en el mismo proceso (pid 6632)
+xmb: aviso del supervisor al volver: Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6632)
+pantalla: orden a la tienda: catalogo
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (238,244,249) presentes
+xmb: rendimiento medido: 59.6 fps · 16.77 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a redd: wifi=off
+pantalla: orden a redd: wifi=on
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:28:31 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:28:31 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-01 09:28:31 APP: vigia de HOME armado=si (pid 11045); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:28:35 regreso: el vigia de HOME de la app (pid 11045) recogido en 1s
+[lylOS] 2027-01-01 09:28:35 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:28:35 La aplicacion cerro: «ActualizarLylOS» codigo 0 tras 4s
+[lylOS] 2027-01-01 09:28:35 regreso: la sesion de la aplicacion «ActualizarLylOS» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:28:35 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6632)
+xmb: aviso del supervisor al volver: lylOS ya está al día (1.12)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6632)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 59.8 fps · 16.74 ms/cuadro (GPU: Mali-G57)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (237,243,249) presentes
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+xmb: rendimiento medido: 59.6 fps · 16.78 ms/cuadro (GPU: Mali-G57)
+xmb: gameboot de «CTR - Crash Team Racing»
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando «CTR - Crash Team Racing (USA).chd» (PS) con app:DuckStationActual2 — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:28:51 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:28:51 Lanzando «CTR - Crash Team Racing (USA).chd» (PS) con app:DuckStationActual2
+[lylOS] 2027-01-01 09:28:51 APP: vigia de HOME armado=si (pid 11315); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:29:22 APP: HOME: cierre seguro de la aplicacion
+[lylOS] 2027-01-01 09:29:27 regreso: el grupo del emulador murio tras el SIGTERM en 1s (gracia de 2s; no hizo falta SIGKILL)
+[lylOS] 2027-01-01 09:29:27 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:29:27 El emulador cerro: «CTR - Crash Team Racing (USA).chd» codigo 0 tras 36s
+[lylOS] 2027-01-01 09:29:27 regreso: la sesion de «CTR - Crash Team Racing (USA).chd» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:29:27 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6632)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6632)
+xmb: rendimiento medido: 59.5 fps · 16.79 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: gameboot de «CTR - Crash Team Racing»
+xmb: lanzando «CTR - Crash Team Racing (USA).chd» (PS) con app:DuckStationActual2 — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:32:27 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:32:27 Lanzando «CTR - Crash Team Racing (USA).chd» (PS) con app:DuckStationActual2
+[lylOS] 2027-01-01 09:32:27 APP: vigia de HOME armado=si (pid 14092); el detalle va en el registro de la app
+[lylOS] 2027-01-01 09:36:00 APP: HOME: cierre seguro de la aplicacion
+[lylOS] 2027-01-01 09:36:05 regreso: el grupo del emulador murio tras el SIGTERM en 1s (gracia de 2s; no hizo falta SIGKILL)
+[lylOS] 2027-01-01 09:36:05 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-01 09:36:05 El emulador cerro: «CTR - Crash Team Racing (USA).chd» codigo 0 tras 218s
+[lylOS] 2027-01-01 09:36:05 regreso: la sesion de «CTR - Crash Team Racing (USA).chd» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-01 09:36:05 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6632)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6632)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (40,84,123) presentes
+xmb: lanzando la aplicacion «EnviarRegistros» (/mnt/sdcard/mmcblk1p1/App/EnviarRegistros) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-01 09:36:10 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-01 09:36:10 Lanzando la aplicacion «EnviarRegistros» (/mnt/SDCARD/App/EnviarRegistros)
+[lylOS] 2027-01-01 09:36:10 APP: vigia de HOME armado=si (pid 16315); el detalle va en el registro de la app
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos.log
+================================================================
+[lanzador] 2027-01-01 08:59:20 REGRESO tipo=APP app=«EnviarRegistros» codigo=0 duracion=11s
+[lanzador] 2027-01-01 09:04:16 LANZANDO tipo=APP app=«TransferenciaUSB» ruta=/mnt/SDCARD/App/TransferenciaUSB hora=09:04:16
+[lanzador] 2027-01-01 09:05:49 SALIDA-POR-SUPERVISOR tipo=APP app=«TransferenciaUSB» (causa: HOME (cierre seguro))
+[lanzador] 2027-01-01 09:05:49 REGRESO tipo=APP app=«TransferenciaUSB» codigo=0 duracion=93s
+[lanzador] 2027-01-01 09:06:24 LANZANDO tipo=APP app=«TransferenciaUSB» ruta=/mnt/SDCARD/App/TransferenciaUSB hora=09:06:24
+[lanzador] 2027-01-01 09:18:55 SALIDA-POR-SUPERVISOR tipo=APP app=«TransferenciaUSB» (causa: HOME (cierre seguro))
+[lanzador] 2027-01-01 09:18:55 REGRESO tipo=APP app=«TransferenciaUSB» codigo=0 duracion=751s
+[lanzador] 2027-01-01 09:21:25 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=09:21:25
+[lanzador] 2027-01-01 09:27:01 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=09:27:01
+[lanzador] 2027-01-01 09:27:05 REGRESO tipo=APP app=«ActualizarLylOS» codigo=1 duracion=4s
+[lanzador] 2027-01-01 09:27:14 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=09:27:14
+[lanzador] 2027-01-01 09:27:18 REGRESO tipo=APP app=«ActualizarLylOS» codigo=1 duracion=4s
+[lanzador] 2027-01-01 09:27:20 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=09:27:20
+[lanzador] 2027-01-01 09:27:23 REGRESO tipo=APP app=«ActualizarLylOS» codigo=1 duracion=3s
+[lanzador] 2027-01-01 09:27:29 LANZANDO tipo=APP app=«TransferenciaUSB» ruta=/mnt/SDCARD/App/TransferenciaUSB hora=09:27:29
+[lanzador] 2027-01-01 09:28:02 SALIDA-POR-SUPERVISOR tipo=APP app=«TransferenciaUSB» (causa: HOME (cierre seguro))
+[lanzador] 2027-01-01 09:28:02 REGRESO tipo=APP app=«TransferenciaUSB» codigo=0 duracion=33s
+[lanzador] 2027-01-01 09:28:09 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=09:28:09
+[lanzador] 2027-01-01 09:28:14 REGRESO tipo=APP app=«ActualizarLylOS» codigo=1 duracion=5s
+[lanzador] 2027-01-01 09:28:31 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=09:28:31
+[lanzador] 2027-01-01 09:28:35 REGRESO tipo=APP app=«ActualizarLylOS» codigo=0 duracion=4s
+[lanzador] 2027-01-01 09:28:51 LANZANDO juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 hora=09:28:51
+[lanzador] 2027-01-01 09:29:22 MENU-SESION: HOME con el juego vivo: abriendo el menu sobrepuesto (el emulador NO se detiene)
+[lanzador] 2027-01-01 09:29:22 MENU-SESION: menu-sesion salio con 4: no hay capa sobrepuesta usable en esta consola; sigue el HOME seguro de siempre
+[lanzador] 2027-01-01 09:29:27 SALIDA-POR-SUPERVISOR juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 (causa: HOME (cierre seguro))
+[lanzador] 2027-01-01 09:29:27 REGRESO juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 codigo=0 duracion=36s
+[lanzador] 2027-01-01 09:32:27 LANZANDO juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 hora=09:32:27
+[lanzador] 2027-01-01 09:36:00 MENU-SESION: HOME con el juego vivo: abriendo el menu sobrepuesto (el emulador NO se detiene)
+[lanzador] 2027-01-01 09:36:00 MENU-SESION: menu-sesion salio con 4: no hay capa sobrepuesta usable en esta consola; sigue el HOME seguro de siempre
+[lanzador] 2027-01-01 09:36:05 SALIDA-POR-SUPERVISOR juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 (causa: HOME (cierre seguro))
+[lanzador] 2027-01-01 09:36:05 REGRESO juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 codigo=0 duracion=218s
+[lanzador] 2027-01-01 09:36:10 LANZANDO tipo=APP app=«EnviarRegistros» ruta=/mnt/SDCARD/App/EnviarRegistros hora=09:36:10
+
+
+================================================================
+REGISTRO: Saves/lylOS/app.log
+================================================================
+Registros enviados: registros/registros-2027-01-01-085909.txt
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[transferencia] === Transferencia USB (MTP) — inicio 2027-01-01 09:04:16 ===
+[transferencia] tarjeta=/mnt/SDCARD gadget_dir=/sys/kernel/config/usb_gadget ffs=/dev/ffs-mtp simulacion=0
+[transferencia] estado encontrado: gadget=g1 UDC_enlazado=4100000.udc-controller funciones=[ffs.adb ]
+[transferencia]   enlace encontrado: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] huella inicial del sistema tomada (5543 lineas vigiladas en lylOS/, App/, spruce/ y .tmp_update/)
+[transferencia] pantalla de estado lanzada (pid 9332)
+[transferencia] UDC desligado (estaba en 4100000.udc-controller)
+[transferencia]   enlace quitado: configs/c.1/ffs.adb (era ffs.adb)
+[transferencia] instancia ffs.mtp creada
+[transferencia]   ffs.mtp enlazada en configs/c.1
+[transferencia] FunctionFS montado en /dev/ffs-mtp
+[transferencia] umtprd lanzado (pid 9370) con la tarjeta /mnt/SDCARD como almacenamiento
+[transferencia] UDC ligado a 4100000.udc-controller; estado: configured
+[transferencia] cable conectado (estado UDC: configured, conexion 1)
+[vigia-home] HOME pulsado (codigo 172) en /dev/input/event0 («sunxi-keyboard»)
+Terminated
+[transferencia] cierre de la sesion pedido (HOME o señal); conexiones en la sesion: 1
+[transferencia] AVISO: Transferencia USB terminada. El USB volvio a su estado normal.
+[transferencia] restaurando el gadget a su estado original
+[transferencia]   enlace ffs.mtp quitado de configs/c.1
+[transferencia]   instancia ffs.mtp borrada
+[transferencia]   enlace repuesto: configs/c.1/ffs.adb -> ffs.adb
+[transferencia]   UDC religado a 4100000.udc-controller
+[transferencia] restauracion VERIFICADA: el gadget quedo como se encontro
+[transferencia] restauracion terminada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[transferencia] === Transferencia USB (MTP) — inicio 2027-01-01 09:06:24 ===
+[transferencia] tarjeta=/mnt/SDCARD gadget_dir=/sys/kernel/config/usb_gadget ffs=/dev/ffs-mtp simulacion=0
+[transferencia] estado encontrado: gadget=g1 UDC_enlazado=4100000.udc-controller funciones=[ffs.adb ]
+[transferencia]   enlace encontrado: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] huella inicial del sistema tomada (5543 lineas vigiladas en lylOS/, App/, spruce/ y .tmp_update/)
+[transferencia] pantalla de estado lanzada (pid 11780)
+[transferencia] UDC desligado (estaba en 4100000.udc-controller)
+[transferencia]   enlace quitado: configs/c.1/ffs.adb (era ffs.adb)
+[transferencia] instancia ffs.mtp creada
+[transferencia]   ffs.mtp enlazada en configs/c.1
+[transferencia] FunctionFS montado en /dev/ffs-mtp
+[transferencia] umtprd lanzado (pid 11818) con la tarjeta /mnt/SDCARD como almacenamiento
+[transferencia] UDC ligado a 4100000.udc-controller; estado: configured
+[transferencia] cable conectado (estado UDC: configured, conexion 1)
+[transferencia] se detectaron cambios en las carpetas del sistema durante la sesion (al volver se preguntara si reiniciar)
+[vigia-home] HOME pulsado (codigo 172) en /dev/input/event0 («sunxi-keyboard»)
+Terminated
+[transferencia] cierre de la sesion pedido (HOME o señal); conexiones en la sesion: 1
+[transferencia] AVISO: Transferencia USB terminada. El USB volvio a su estado normal.
+[transferencia] marca de reinicio dejada en /tmp/lylos_pedir_reinicio (la pantalla preguntara al volver)
+[transferencia] restaurando el gadget a su estado original
+[transferencia]   enlace ffs.mtp quitado de configs/c.1
+[transferencia]   instancia ffs.mtp borrada
+[transferencia]   enlace repuesto: configs/c.1/ffs.adb -> ffs.adb
+[transferencia]   UDC religado a 4100000.udc-controller
+[transferencia] restauracion VERIFICADA: el gadget quedo como se encontro
+[transferencia] restauracion terminada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+/mnt/SDCARD/App/ActualizarLylOS/actualizar.sh: line 360: /mnt/SDCARD/Saves/lylOS/actualizacion.zip.tmp: No such file or directory
+Actualización 1.12 descargada. La consola se reiniciará para aplicarla.
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[transferencia] === Transferencia USB (MTP) — inicio 2027-01-01 09:27:29 ===
+[transferencia] tarjeta=/mnt/SDCARD gadget_dir=/sys/kernel/config/usb_gadget ffs=/dev/ffs-mtp simulacion=0
+[transferencia] estado encontrado: gadget=g1 UDC_enlazado=4100000.udc-controller funciones=[ffs.adb ]
+[transferencia]   enlace encontrado: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] huella inicial del sistema tomada (5529 lineas vigiladas en lylOS/, App/, spruce/ y .tmp_update/)
+[transferencia] pantalla de estado lanzada (pid 8842)
+[transferencia] UDC desligado (estaba en 4100000.udc-controller)
+[transferencia]   enlace quitado: configs/c.1/ffs.adb (era ffs.adb)
+[transferencia] instancia ffs.mtp creada
+[transferencia]   ffs.mtp enlazada en configs/c.1
+[transferencia] FunctionFS montado en /dev/ffs-mtp
+[transferencia] umtprd lanzado (pid 8879) con la tarjeta /mnt/SDCARD como almacenamiento
+[transferencia] UDC ligado a 4100000.udc-controller; estado: configured
+[transferencia] cable conectado (estado UDC: configured, conexion 1)
+[vigia-home] HOME pulsado (codigo 172) en /dev/input/event0 («sunxi-keyboard»)
+Terminated
+[transferencia] cierre de la sesion pedido (HOME o señal); conexiones en la sesion: 1
+[transferencia] AVISO: Transferencia USB terminada. El USB volvio a su estado normal.
+[transferencia] restaurando el gadget a su estado original
+[transferencia]   enlace ffs.mtp quitado de configs/c.1
+[transferencia]   instancia ffs.mtp borrada
+[transferencia]   enlace repuesto: configs/c.1/ffs.adb -> ffs.adb
+[transferencia]   UDC religado a 4100000.udc-controller
+[transferencia] restauracion VERIFICADA: el gadget quedo como se encontro
+[transferencia] restauracion terminada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+lylOS ya está al día (1.12)
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[vigia-home] HOME pulsado (codigo 172) en /dev/input/event0 («sunxi-keyboard»)
+./launch.sh: line 78: 11375 Aborted                 ./duckstation-nogui -fullscreen -scale "$SCALE" "$GAME" >> "$LOG" 2>&1
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[vigia-home] HOME pulsado (codigo 172) en /dev/input/event0 («sunxi-keyboard»)
+./launch.sh: line 78: 14152 Aborted                 ./duckstation-nogui -fullscreen -scale "$SCALE" "$GAME" >> "$LOG" 2>&1
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+
+
+================================================================
+REGISTRO: Saves/lylOS/energia.log
+================================================================
+[powerd] 2027-01-01 09:18:55 Reinicio tras USB: peticion de la pantalla; se espera su decision
+[powerd] 2027-01-01 09:19:25 Reinicio tras USB: la pantalla eligio «cancelar»
+[powerd] 2027-01-01 09:21:33 Reinicio tras USB: peticion de la pantalla; se espera su decision
+[powerd] 2027-01-01 09:21:33 Reinicio tras USB: la pantalla eligio «reiniciar»
+[powerd] 2027-01-01 09:21:33 Reinicio (elegido en el menu de energia)
+[powerd] 2027-01-01 09:22:03 === powerd de lylOS iniciado (etapa 4 v1.1) ===
+[powerd] 2027-01-01 09:22:03 Registros: energia=/mnt/SDCARD/Saves/lylOS/energia.log ventilador=/mnt/SDCARD/Saves/lylOS/ventilador.log
+[powerd] 2027-01-01 09:22:03 Ajustes restaurados: volumen=20 brillo=7 ventilador=automatico
+[powerd] 2027-01-01 09:22:03 Bateria al iniciar: 9% (Charging)
+[powerd] 2027-01-01 09:22:03 Ventilador: seccion iniciada y estado publicado en /tmp/lylos_ventilador
+[powerd] 2027-01-01 09:22:03 Boton de encendido (axp2202-pek): apropiacion exclusiva activada; ningun otro proceso recibira sus eventos
+[powerd] 2027-01-01 09:22:03 Dispositivos de entrada abiertos: 4
+[powerd] 2027-01-01 09:22:03 Audifonos al iniciar: no; altavoz encendido
+[powerd] 2027-01-01 09:33:01 Volumen: 19/20
+[powerd] 2027-01-01 09:33:01 Volumen: 18/20
+[powerd] 2027-01-01 09:33:01 Volumen: 17/20
+[powerd] 2027-01-01 09:33:01 Volumen: 16/20
+[powerd] 2027-01-01 09:33:01 Volumen: 15/20
+[powerd] 2027-01-01 09:33:02 Volumen: 14/20
+[powerd] 2027-01-01 09:33:02 Volumen: 13/20
+[powerd] 2027-01-01 09:33:02 Volumen: 12/20
+[powerd] 2027-01-01 09:33:02 Volumen: 11/20
+[powerd] 2027-01-01 09:33:03 Volumen: 10/20
+[powerd] 2027-01-01 09:33:03 Volumen: 9/20
+[powerd] 2027-01-01 09:33:03 Volumen: 8/20
+[powerd] 2027-01-01 09:33:03 Volumen: 7/20
+[powerd] 2027-01-01 09:33:03 Volumen: 6/20
+[powerd] 2027-01-01 09:33:03 Volumen: 5/20
+[powerd] 2027-01-01 09:33:04 Volumen: 4/20
+[powerd] 2027-01-01 09:33:04 Volumen: 3/20
+[powerd] 2027-01-01 09:33:04 Volumen: 2/20
+[powerd] 2027-01-01 09:33:04 Volumen: 1/20
+[powerd] 2027-01-01 09:33:04 Volumen: 0/20
+[powerd] 2027-01-01 09:33:05 Volumen: 0/20
+[powerd] 2027-01-01 09:33:05 Volumen: 0/20
+[powerd] 2027-01-01 09:33:05 Volumen: 0/20
+[powerd] 2027-01-01 09:33:05 Volumen: 0/20
+[powerd] 2027-01-01 09:33:05 Volumen: 0/20
+[powerd] 2027-01-01 09:33:06 Volumen: 0/20
+[powerd] 2027-01-01 09:33:06 Volumen: 0/20
+[powerd] 2027-01-01 09:33:06 Volumen: 0/20
+[powerd] 2027-01-01 09:33:06 Volumen: 0/20
+[powerd] 2027-01-01 09:33:06 Volumen: 0/20
+[powerd] 2027-01-01 09:33:07 Volumen: 0/20
+
+
+================================================================
+REGISTRO: Saves/lylOS/ventilador.log
+================================================================
+[fand] 2027-01-01 09:04:19 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:05:46 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:06:41 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:07:20 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:07:21 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:08:39 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:08:40 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:09:37 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:09:39 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:11:07 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:11:11 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:11:39 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:11:39 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:12:00 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:12:03 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:12:37 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:12:58 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:13:03 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:13:11 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:14:28 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:14:31 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:15:26 Ventilador: 25/31 (curva automatica, temp 56 C)
+[fand] 2027-01-01 09:15:57 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:16:19 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:16:20 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:17:07 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:17:17 Ventilador: 19/31 (curva automatica, temp 51 C)
+[fand] 2027-01-01 09:18:53 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:22:03 === Control del ventilador iniciado (etapa 4 v1.1) ===
+[fand] 2027-01-01 09:22:03 Perfil guardado: automatico
+[fand] 2027-01-01 09:22:03 Curva automatica: <40:0 40:8 45:13 50:19 55:25 >=60:31 (bajada con histeresis de 3 C)
+[fand] 2027-01-01 09:22:03 Tope de fabrica: nodo user_max_state no presente (glob rc=3; firmware sin capa)
+[fand] 2027-01-01 09:22:03 Arranque: nivel 0/31; temperatura 55 C (zonas 55/55/53)
+[fand] 2027-01-01 09:22:03 Estado inicial publicado en /tmp/lylos_ventilador
+[fand] 2027-01-01 09:22:03 Ventilador: 25/31 (curva automatica, temp 55 C)
+[fand] 2027-01-01 09:24:27 Perfil cambiado desde el menu: apagado
+[fand] 2027-01-01 09:24:27 Ventilador: 0/31 (perfil fijo, temp 56 C)
+[fand] 2027-01-01 09:24:28 Perfil cambiado desde el menu: medio
+[fand] 2027-01-01 09:24:28 Ventilador: 18/31 (perfil fijo, temp 56 C)
+[fand] 2027-01-01 09:24:29 Perfil cambiado desde el menu: alto
+[fand] 2027-01-01 09:24:29 Ventilador: 31/31 (perfil fijo, temp 56 C)
+
+
+================================================================
+REGISTRO: Saves/lylOS/red.log
+================================================================
+[redd] 2027-01-01 09:22:03 === redd de lylOS iniciado (etapa 8) ===
+[redd] 2027-01-01 09:22:03 cfg=/mnt/SDCARD/Saves/lylOS/red.cfg log=/mnt/SDCARD/Saves/lylOS/red.log wpa_conf=/mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf ctrl=/var/run/wpa_supplicant
+[redd] 2027-01-01 09:22:03 red.cfg dice wifi=on: reconexion automatica al arrancar
+[redd] 2027-01-01 09:22:03 Wi-Fi: sin rfkill en el PATH; se sigue sin desbloquear por rfkill
+[redd] 2027-01-01 09:22:03 Wi-Fi: ifconfig wlan0 up -> codigo 0
+[redd] 2027-01-01 09:22:03 Wi-Fi: lanzando el supplicant: /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf
+[redd] 2027-01-01 09:22:04 Wi-Fi: supplicant arrancado y respondiendo (conf /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf)
+[redd] 2027-01-01 09:22:04 Autoconexion: activada (supplicant recien arrancado); la consola se conectara sola a su red guardada, sin tocar nada
+[redd] 2027-01-01 09:22:06 Evento del supplicant: <3>CTRL-EVENT-SCAN-RESULTS 
+[redd] 2027-01-01 09:22:06 Evento del supplicant: <3>CTRL-EVENT-CONNECTED - Connection to e8:1e:92:a6:4c:f8 completed [id=0 id_str=]
+[redd] 2027-01-01 09:22:06 udhcpc -i wlan0 -n -q -> codigo 0
+[redd] 2027-01-01 09:22:06 IP obtenida: 192.168.3.84
+[redd] 2027-01-01 09:22:07 Evento del supplicant: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+[redd] 2027-01-01 09:22:10 El supplicant dejo de responder (2 STATUS seguidos sin respuesta): se relanza solo (autosanacion)
+[redd] 2027-01-01 09:22:12 Autosanacion: relanzando el supplicant (intento 1)
+[redd] 2027-01-01 09:22:12 Wi-Fi: sin rfkill en el PATH; se sigue sin desbloquear por rfkill
+[redd] 2027-01-01 09:22:12 Wi-Fi: ifconfig wlan0 up -> codigo 0
+[redd] 2027-01-01 09:22:12 Wi-Fi: lanzando el supplicant: /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf
+[redd] 2027-01-01 09:22:12 Wi-Fi: supplicant arrancado y respondiendo (conf /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf)
+[redd] 2027-01-01 09:22:12 Autoconexion: activada (supplicant recien arrancado); la consola se conectara sola a su red guardada, sin tocar nada
+[redd] 2027-01-01 09:22:12 Autosanacion: supplicant relanzado; la autoconexion reasocia sola
+[redd] 2027-01-01 09:22:14 Evento del supplicant: <3>CTRL-EVENT-SCAN-RESULTS 
+[redd] 2027-01-01 09:22:14 Evento del supplicant: <3>CTRL-EVENT-CONNECTED - Connection to e8:1e:92:a6:4c:f8 completed [id=0 id_str=]
+[redd] 2027-01-01 09:28:21 Mando recibido: wifi=off
+[redd] 2027-01-01 09:28:21 Wi-Fi: TERMINATE enviado al supplicant
+[redd] 2027-01-01 09:28:21 Wi-Fi apagado
+[redd] 2027-01-01 09:28:24 Mando recibido: wifi=on
+[redd] 2027-01-01 09:28:24 Wi-Fi: sin rfkill en el PATH; se sigue sin desbloquear por rfkill
+[redd] 2027-01-01 09:28:24 Wi-Fi: ifconfig wlan0 up -> codigo 0
+[redd] 2027-01-01 09:28:24 Wi-Fi: lanzando el supplicant: /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf
+[redd] 2027-01-01 09:28:24 Wi-Fi: supplicant arrancado y respondiendo (conf /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf)
+[redd] 2027-01-01 09:28:24 Autoconexion: activada (supplicant recien arrancado); la consola se conectara sola a su red guardada, sin tocar nada
+[redd] 2027-01-01 09:28:24 Autoconexion: intento 1 (REASSOCIATE con 1 red(es) guardada(s)) -> OK
+[redd] 2027-01-01 09:28:26 Evento del supplicant: <3>CTRL-EVENT-SCAN-RESULTS 
+[redd] 2027-01-01 09:28:26 Evento del supplicant: <3>CTRL-EVENT-CONNECTED - Connection to e8:1e:92:a6:4c:f8 completed [id=0 id_str=]
+[redd] 2027-01-01 09:28:27 udhcpc -i wlan0 -n -q -> codigo 0
+[redd] 2027-01-01 09:28:27 IP obtenida: 192.168.3.84
+[redd] 2027-01-01 09:28:27 Autoconexion: asociada a «Dormitorio» tras 1 intento(s)
+
+
+================================================================
+REGISTRO: Saves/lylOS/red-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/powerd-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda.log
+================================================================
+[tienda] 2027-01-01 09:22:03 ayudante de la tienda iniciado (catalogo: https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json)
+[tienda] 2027-01-01 09:28:16 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-01 09:28:16 catalogo: sin ruta de salida; sin conexion
+[tienda] 2027-01-01 09:28:37 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-01 09:28:37 catalogo: actualizado (1055 bytes)
+
+
+================================================================
+REGISTRO: Saves/lylOS/actualizacion.log
+================================================================
+[actualizar] 2027-01-01 09:21:25 version instalada: 1.11; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-01 09:21:26 pantalla de actualizacion activa (pid 18306)
+[actualizar] 2027-01-01 09:21:26 hay version nueva (1.11 -> 1.12); esperando la decision en pantalla
+[pantalla-actualizar] estado: modo=pregunta «» / «» progreso=-1
+[pantalla-actualizar] el dueño dijo SI; decision escrita
+[actualizar] 2027-01-01 09:21:27 el dueño acepto actualizar a 1.12
+[actualizar] 2027-01-01 09:21:27 actualizacion disponible: 1.11 -> 1.12; descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.12.zip
+[pantalla-actualizar] estado: modo=descargando «Descargando la actualización 1.12» / «Descargado: 0 B de 606 KB» progreso=0
+[actualizar] 2027-01-01 09:21:28 SHA-256 verificado
+[pantalla-actualizar] estado: modo=descargando «Verificando el paquete» / «Comprobando que lo descargado es íntegro» progreso=-1
+[actualizar] 2027-01-01 09:21:29 actualizacion 1.12 descargada y verificada; se ordena el reinicio para aplicarla
+[actualizar] 2027-01-01 09:21:29 Actualización 1.12 descargada. La consola se reiniciará para aplicarla.
+[pantalla-actualizar] estado: modo=final «Actualización 1.12 descargada» / «La consola se reiniciará para aplicarla» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+[actualizar] 2027-01-01 09:21:33 reinicio ordenado a powerd por su canal (peticion + comando «reiniciar»)
+[actualizar] 2027-01-01 09:27:01 version instalada: 1.12; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-01 09:27:01 pantalla de actualizacion activa (pid 8337)
+[actualizar] 2027-01-01 09:27:01 Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[pantalla-actualizar] estado: modo=error «Sin conexión» / «GitHub no responde; no se tocó nada» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+[actualizar] 2027-01-01 09:27:14 version instalada: 1.12; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-01 09:27:15 pantalla de actualizacion activa (pid 8516)
+[actualizar] 2027-01-01 09:27:15 Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[pantalla-actualizar] estado: modo=error «Sin conexión» / «GitHub no responde; no se tocó nada» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+[actualizar] 2027-01-01 09:27:20 version instalada: 1.12; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-01 09:27:20 pantalla de actualizacion activa (pid 8655)
+[actualizar] 2027-01-01 09:27:20 Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[pantalla-actualizar] estado: modo=error «Sin conexión» / «GitHub no responde; no se tocó nada» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+[actualizar] 2027-01-01 09:28:10 version instalada: 1.12; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-01 09:28:10 pantalla de actualizacion activa (pid 10799)
+[actualizar] 2027-01-01 09:28:10 Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[pantalla-actualizar] estado: modo=error «Sin conexión» / «GitHub no responde; no se tocó nada» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+[actualizar] 2027-01-01 09:28:31 version instalada: 1.12; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-01 09:28:31 pantalla de actualizacion activa (pid 11066)
+[actualizar] 2027-01-01 09:28:32 lylOS ya está al día (1.12)
+[pantalla-actualizar] estado: modo=final «Ya tienes la última versión» / «lylOS 1.12 es la versión más reciente» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-mtp.log
+================================================================
+[transferencia] 2027-01-01 09:04:16 === Transferencia USB (MTP) — inicio 2027-01-01 09:04:16 ===
+[transferencia] 2027-01-01 09:04:16 tarjeta=/mnt/SDCARD gadget_dir=/sys/kernel/config/usb_gadget ffs=/dev/ffs-mtp simulacion=0
+[transferencia] 2027-01-01 09:04:17 estado encontrado: gadget=g1 UDC_enlazado=4100000.udc-controller funciones=[ffs.adb ]
+[transferencia] 2027-01-01 09:04:17   enlace encontrado: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] 2027-01-01 09:04:18 huella inicial del sistema tomada (5543 lineas vigiladas en lylOS/, App/, spruce/ y .tmp_update/)
+[transferencia] 2027-01-01 09:04:18 pantalla de estado lanzada (pid 9332)
+[transferencia] 2027-01-01 09:04:18 UDC desligado (estaba en 4100000.udc-controller)
+[pantalla-usb] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-usb] renderer: opengles2
+[pantalla-usb] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-usb] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-usb] pantalla lista: estado=/tmp/lylos-usb/estado.txt
+[transferencia] 2027-01-01 09:04:18   enlace quitado: configs/c.1/ffs.adb (era ffs.adb)
+[transferencia] 2027-01-01 09:04:18 instancia ffs.mtp creada
+[transferencia] 2027-01-01 09:04:18   ffs.mtp enlazada en configs/c.1
+[transferencia] 2027-01-01 09:04:18 FunctionFS montado en /dev/ffs-mtp
+[uMTPrd - 09:04:18 - Error] get_message_queue : mq_open error 2 (No such file or directory)
+[uMTPrd - 09:04:18 - Info] uMTP Responder
+[uMTPrd - 09:04:18 - Info] Version: v2.0.0 compiled Dec 31 2026@19:28:56
+[uMTPrd - 09:04:18 - Info] (c) 2018 - 2026 Viveris Technologies
+[uMTPrd - 09:04:18 - Info] Using config file /tmp/lylos-usb/umtprd.conf
+[uMTPrd - 09:04:18 - Info] Add storage Tarjeta lylOS - Root Path: /mnt/SDCARD - UID: -1 - GID: -1 - Flags: 0x00000000
+[uMTPrd - 09:04:18 - Info] USB Device path : /dev/ffs-mtp/ep0
+[uMTPrd - 09:04:18 - Info] USB In End point path : /dev/ffs-mtp/ep1
+[uMTPrd - 09:04:18 - Info] USB Out End point path : /dev/ffs-mtp/ep2
+[uMTPrd - 09:04:18 - Info] USB Event End point path : /dev/ffs-mtp/ep3
+[uMTPrd - 09:04:18 - Info] USB Max packet size : 0x200 bytes
+[uMTPrd - 09:04:18 - Info] USB Max write buffer size : 0x2000 bytes
+[uMTPrd - 09:04:18 - Info] USB Max read buffer size : 0x2000 bytes
+[uMTPrd - 09:04:18 - Info] Read file buffer size : 0x100000 bytes
+[uMTPrd - 09:04:18 - Info] Manufacturer string : lylOS
+[uMTPrd - 09:04:18 - Info] Product string : lylOS
+[uMTPrd - 09:04:18 - Info] Serial string : LYLOS0001
+[uMTPrd - 09:04:18 - Info] Firmware Version string : lylOS 1.4
+[uMTPrd - 09:04:18 - Info] MTP Exstensions string : 
+[uMTPrd - 09:04:18 - Info] Synchronisation Partner string : 
+[uMTPrd - 09:04:18 - Info] Interface string : MTP
+[uMTPrd - 09:04:18 - Info] USB Vendor ID : 0x1D6B
+[uMTPrd - 09:04:18 - Info] USB Product ID : 0x0100
+[uMTPrd - 09:04:18 - Info] USB class ID : 0x06
+[uMTPrd - 09:04:18 - Info] USB subclass ID : 0x01
+[uMTPrd - 09:04:18 - Info] USB Protocol ID : 0x01
+[uMTPrd - 09:04:18 - Info] USB Device version : 0x3008
+[uMTPrd - 09:04:18 - Info] USB FunctionFS Mode
+[uMTPrd - 09:04:18 - Info] Wait for connection : 0
+[uMTPrd - 09:04:18 - Info] Loop on disconnect : 1
+[uMTPrd - 09:04:18 - Info] Show hidden files : 1
+[uMTPrd - 09:04:18 - Info] File creation umask : System default umask
+[uMTPrd - 09:04:18 - Info] Default UID : 0
+[uMTPrd - 09:04:18 - Info] Default GID : 0
+[uMTPrd - 09:04:18 - Info] inotify : yes
+[uMTPrd - 09:04:18 - Info] Sync when close : yes
+[transferencia] 2027-01-01 09:04:18 umtprd lanzado (pid 9370) con la tarjeta /mnt/SDCARD como almacenamiento
+[transferencia] 2027-01-01 09:04:21 UDC ligado a 4100000.udc-controller; estado: configured
+[transferencia] 2027-01-01 09:04:21 cable conectado (estado UDC: configured, conexion 1)
+[pantalla-usb] estado en pantalla: «Transferencia USB activa» / «Conecta el cable USB a la computadora»
+[pantalla-usb] estado en pantalla: «Conectado a la computadora» / «Ya puedes copiar archivos entre la PC y la tarjeta»
+[uMTPrd - 09:05:44 - Info] Received shutdown signal 15, initiating graceful shutdown
+[uMTPrd - 09:05:44 - Info] uMTP Responder : Disconnected
+[transferencia] 2027-01-01 09:05:44 cierre de la sesion pedido (HOME o señal); conexiones en la sesion: 1
+[transferencia] 2027-01-01 09:05:44 AVISO: Transferencia USB terminada. El USB volvio a su estado normal.
+[transferencia] 2027-01-01 09:05:44 restaurando el gadget a su estado original
+[pantalla-usb] señal recibida; se suelta la pantalla y se sale
+[pantalla-usb] pantalla soltada y cerrada
+[transferencia] 2027-01-01 09:05:44   enlace ffs.mtp quitado de configs/c.1
+[transferencia] 2027-01-01 09:05:44   instancia ffs.mtp borrada
+[transferencia] 2027-01-01 09:05:44   enlace repuesto: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] 2027-01-01 09:05:44   UDC religado a 4100000.udc-controller
+[transferencia] 2027-01-01 09:05:45 restauracion VERIFICADA: el gadget quedo como se encontro
+[transferencia] 2027-01-01 09:05:45 restauracion terminada
+[transferencia] 2027-01-01 09:06:24 === Transferencia USB (MTP) — inicio 2027-01-01 09:06:24 ===
+[transferencia] 2027-01-01 09:06:24 tarjeta=/mnt/SDCARD gadget_dir=/sys/kernel/config/usb_gadget ffs=/dev/ffs-mtp simulacion=0
+[transferencia] 2027-01-01 09:06:24 estado encontrado: gadget=g1 UDC_enlazado=4100000.udc-controller funciones=[ffs.adb ]
+[transferencia] 2027-01-01 09:06:24   enlace encontrado: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] 2027-01-01 09:06:24 huella inicial del sistema tomada (5543 lineas vigiladas en lylOS/, App/, spruce/ y .tmp_update/)
+[transferencia] 2027-01-01 09:06:24 pantalla de estado lanzada (pid 11780)
+[transferencia] 2027-01-01 09:06:24 UDC desligado (estaba en 4100000.udc-controller)
+[pantalla-usb] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-usb] renderer: opengles2
+[pantalla-usb] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-usb] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-usb] pantalla lista: estado=/tmp/lylos-usb/estado.txt
+[transferencia] 2027-01-01 09:06:25   enlace quitado: configs/c.1/ffs.adb (era ffs.adb)
+[transferencia] 2027-01-01 09:06:25 instancia ffs.mtp creada
+[transferencia] 2027-01-01 09:06:25   ffs.mtp enlazada en configs/c.1
+[transferencia] 2027-01-01 09:06:25 FunctionFS montado en /dev/ffs-mtp
+[uMTPrd - 09:06:25 - Error] get_message_queue : mq_open error 2 (No such file or directory)
+[uMTPrd - 09:06:25 - Info] uMTP Responder
+[uMTPrd - 09:06:25 - Info] Version: v2.0.0 compiled Dec 31 2026@19:28:56
+[uMTPrd - 09:06:25 - Info] (c) 2018 - 2026 Viveris Technologies
+[uMTPrd - 09:06:25 - Info] Using config file /tmp/lylos-usb/umtprd.conf
+[uMTPrd - 09:06:25 - Info] Add storage Tarjeta lylOS - Root Path: /mnt/SDCARD - UID: -1 - GID: -1 - Flags: 0x00000000
+[uMTPrd - 09:06:25 - Info] USB Device path : /dev/ffs-mtp/ep0
+[uMTPrd - 09:06:25 - Info] USB In End point path : /dev/ffs-mtp/ep1
+[uMTPrd - 09:06:25 - Info] USB Out End point path : /dev/ffs-mtp/ep2
+[uMTPrd - 09:06:25 - Info] USB Event End point path : /dev/ffs-mtp/ep3
+[uMTPrd - 09:06:25 - Info] USB Max packet size : 0x200 bytes
+[uMTPrd - 09:06:25 - Info] USB Max write buffer size : 0x2000 bytes
+[uMTPrd - 09:06:25 - Info] USB Max read buffer size : 0x2000 bytes
+[uMTPrd - 09:06:25 - Info] Read file buffer size : 0x100000 bytes
+[uMTPrd - 09:06:25 - Info] Manufacturer string : lylOS
+[uMTPrd - 09:06:25 - Info] Product string : lylOS
+[uMTPrd - 09:06:25 - Info] Serial string : LYLOS0001
+[uMTPrd - 09:06:25 - Info] Firmware Version string : lylOS 1.4
+[uMTPrd - 09:06:25 - Info] MTP Exstensions string : 
+[uMTPrd - 09:06:25 - Info] Synchronisation Partner string : 
+[uMTPrd - 09:06:25 - Info] Interface string : MTP
+[uMTPrd - 09:06:25 - Info] USB Vendor ID : 0x1D6B
+[uMTPrd - 09:06:25 - Info] USB Product ID : 0x0100
+[uMTPrd - 09:06:25 - Info] USB class ID : 0x06
+[uMTPrd - 09:06:25 - Info] USB subclass ID : 0x01
+[uMTPrd - 09:06:25 - Info] USB Protocol ID : 0x01
+[uMTPrd - 09:06:25 - Info] USB Device version : 0x3008
+[uMTPrd - 09:06:25 - Info] USB FunctionFS Mode
+[uMTPrd - 09:06:25 - Info] Wait for connection : 0
+[uMTPrd - 09:06:25 - Info] Loop on disconnect : 1
+[uMTPrd - 09:06:25 - Info] Show hidden files : 1
+[uMTPrd - 09:06:25 - Info] File creation umask : System default umask
+[uMTPrd - 09:06:25 - Info] Default UID : 0
+[uMTPrd - 09:06:25 - Info] Default GID : 0
+[uMTPrd - 09:06:25 - Info] inotify : yes
+[uMTPrd - 09:06:25 - Info] Sync when close : yes
+[transferencia] 2027-01-01 09:06:25 umtprd lanzado (pid 11818) con la tarjeta /mnt/SDCARD como almacenamiento
+[transferencia] 2027-01-01 09:06:28 UDC ligado a 4100000.udc-controller; estado: configured
+[pantalla-usb] estado en pantalla: «Transferencia USB activa» / «Conecta el cable USB a la computadora»
+[transferencia] 2027-01-01 09:06:28 cable conectado (estado UDC: configured, conexion 1)
+[pantalla-usb] estado en pantalla: «Conectado a la computadora» / «Ya puedes copiar archivos entre la PC y la tarjeta»
+[transferencia] 2027-01-01 09:06:37 se detectaron cambios en las carpetas del sistema durante la sesion (al volver se preguntara si reiniciar)
+[uMTPrd - 09:18:50 - Info] Received shutdown signal 15, initiating graceful shutdown
+[uMTPrd - 09:18:50 - Info] uMTP Responder : Disconnected
+[transferencia] 2027-01-01 09:18:50 cierre de la sesion pedido (HOME o señal); conexiones en la sesion: 1
+[transferencia] 2027-01-01 09:18:50 AVISO: Transferencia USB terminada. El USB volvio a su estado normal.
+[transferencia] 2027-01-01 09:18:50 marca de reinicio dejada en /tmp/lylos_pedir_reinicio (la pantalla preguntara al volver)
+[transferencia] 2027-01-01 09:18:50 restaurando el gadget a su estado original
+[pantalla-usb] señal recibida; se suelta la pantalla y se sale
+[pantalla-usb] pantalla soltada y cerrada
+[transferencia] 2027-01-01 09:18:50   enlace ffs.mtp quitado de configs/c.1
+[transferencia] 2027-01-01 09:18:51   instancia ffs.mtp borrada
+[transferencia] 2027-01-01 09:18:51   enlace repuesto: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] 2027-01-01 09:18:51   UDC religado a 4100000.udc-controller
+[transferencia] 2027-01-01 09:18:51 restauracion VERIFICADA: el gadget quedo como se encontro
+[transferencia] 2027-01-01 09:18:51 restauracion terminada
+[transferencia] 2027-01-01 09:27:29 === Transferencia USB (MTP) — inicio 2027-01-01 09:27:29 ===
+[transferencia] 2027-01-01 09:27:29 tarjeta=/mnt/SDCARD gadget_dir=/sys/kernel/config/usb_gadget ffs=/dev/ffs-mtp simulacion=0
+[transferencia] 2027-01-01 09:27:29 estado encontrado: gadget=g1 UDC_enlazado=4100000.udc-controller funciones=[ffs.adb ]
+[transferencia] 2027-01-01 09:27:29   enlace encontrado: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] 2027-01-01 09:27:30 huella inicial del sistema tomada (5529 lineas vigiladas en lylOS/, App/, spruce/ y .tmp_update/)
+[transferencia] 2027-01-01 09:27:30 pantalla de estado lanzada (pid 8842)
+[transferencia] 2027-01-01 09:27:30 UDC desligado (estaba en 4100000.udc-controller)
+[pantalla-usb] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-usb] renderer: opengles2
+[pantalla-usb] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-usb] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/TransferenciaUSB/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-usb] pantalla lista: estado=/tmp/lylos-usb/estado.txt
+[transferencia] 2027-01-01 09:27:31   enlace quitado: configs/c.1/ffs.adb (era ffs.adb)
+[transferencia] 2027-01-01 09:27:31 instancia ffs.mtp creada
+[transferencia] 2027-01-01 09:27:31   ffs.mtp enlazada en configs/c.1
+[transferencia] 2027-01-01 09:27:31 FunctionFS montado en /dev/ffs-mtp
+[uMTPrd - 09:27:31 - Error] get_message_queue : mq_open error 2 (No such file or directory)
+[uMTPrd - 09:27:31 - Info] uMTP Responder
+[uMTPrd - 09:27:31 - Info] Version: v2.0.0 compiled Dec 31 2026@19:28:56
+[uMTPrd - 09:27:31 - Info] (c) 2018 - 2026 Viveris Technologies
+[uMTPrd - 09:27:31 - Info] Using config file /tmp/lylos-usb/umtprd.conf
+[uMTPrd - 09:27:31 - Info] Add storage Tarjeta lylOS - Root Path: /mnt/SDCARD - UID: -1 - GID: -1 - Flags: 0x00000000
+[uMTPrd - 09:27:31 - Info] USB Device path : /dev/ffs-mtp/ep0
+[uMTPrd - 09:27:31 - Info] USB In End point path : /dev/ffs-mtp/ep1
+[uMTPrd - 09:27:31 - Info] USB Out End point path : /dev/ffs-mtp/ep2
+[uMTPrd - 09:27:31 - Info] USB Event End point path : /dev/ffs-mtp/ep3
+[uMTPrd - 09:27:31 - Info] USB Max packet size : 0x200 bytes
+[uMTPrd - 09:27:31 - Info] USB Max write buffer size : 0x2000 bytes
+[uMTPrd - 09:27:31 - Info] USB Max read buffer size : 0x2000 bytes
+[uMTPrd - 09:27:31 - Info] Read file buffer size : 0x100000 bytes
+[uMTPrd - 09:27:31 - Info] Manufacturer string : lylOS
+[uMTPrd - 09:27:31 - Info] Product string : lylOS
+[uMTPrd - 09:27:31 - Info] Serial string : LYLOS0001
+[uMTPrd - 09:27:31 - Info] Firmware Version string : lylOS 1.4
+[uMTPrd - 09:27:31 - Info] MTP Exstensions string : 
+[uMTPrd - 09:27:31 - Info] Synchronisation Partner string : 
+[uMTPrd - 09:27:31 - Info] Interface string : MTP
+[uMTPrd - 09:27:31 - Info] USB Vendor ID : 0x1D6B
+[uMTPrd - 09:27:31 - Info] USB Product ID : 0x0100
+[uMTPrd - 09:27:31 - Info] USB class ID : 0x06
+[uMTPrd - 09:27:31 - Info] USB subclass ID : 0x01
+[uMTPrd - 09:27:31 - Info] USB Protocol ID : 0x01
+[uMTPrd - 09:27:31 - Info] USB Device version : 0x3008
+[uMTPrd - 09:27:31 - Info] USB FunctionFS Mode
+[uMTPrd - 09:27:31 - Info] Wait for connection : 0
+[uMTPrd - 09:27:31 - Info] Loop on disconnect : 1
+[uMTPrd - 09:27:31 - Info] Show hidden files : 1
+[uMTPrd - 09:27:31 - Info] File creation umask : System default umask
+[uMTPrd - 09:27:31 - Info] Default UID : 0
+[uMTPrd - 09:27:31 - Info] Default GID : 0
+[uMTPrd - 09:27:31 - Info] inotify : yes
+[uMTPrd - 09:27:31 - Info] Sync when close : yes
+[transferencia] 2027-01-01 09:27:31 umtprd lanzado (pid 8879) con la tarjeta /mnt/SDCARD como almacenamiento
+[transferencia] 2027-01-01 09:27:34 UDC ligado a 4100000.udc-controller; estado: configured
+[transferencia] 2027-01-01 09:27:34 cable conectado (estado UDC: configured, conexion 1)
+[pantalla-usb] estado en pantalla: «Conectado a la computadora» / «Ya puedes copiar archivos entre la PC y la tarjeta»
+[uMTPrd - 09:27:57 - Info] Received shutdown signal 15, initiating graceful shutdown
+[uMTPrd - 09:27:57 - Info] uMTP Responder : Disconnected
+[transferencia] 2027-01-01 09:27:57 cierre de la sesion pedido (HOME o señal); conexiones en la sesion: 1
+[transferencia] 2027-01-01 09:27:57 AVISO: Transferencia USB terminada. El USB volvio a su estado normal.
+[transferencia] 2027-01-01 09:27:57 restaurando el gadget a su estado original
+[pantalla-usb] señal recibida; se suelta la pantalla y se sale
+[pantalla-usb] pantalla soltada y cerrada
+[transferencia] 2027-01-01 09:27:57   enlace ffs.mtp quitado de configs/c.1
+[transferencia] 2027-01-01 09:27:57   instancia ffs.mtp borrada
+[transferencia] 2027-01-01 09:27:57   enlace repuesto: configs/c.1/ffs.adb -> ffs.adb
+[transferencia] 2027-01-01 09:27:57   UDC religado a 4100000.udc-controller
+[transferencia] 2027-01-01 09:27:58 restauracion VERIFICADA: el gadget quedo como se encontro
+[transferencia] 2027-01-01 09:27:58 restauracion terminada
+
+
+================================================================
+REGISTRO: Saves/lylOS/enviar-registros.log
+================================================================
+[enviar-registros] 2027-01-01 08:59:16 envio confirmado: registros/registros-2027-01-01-085909.txt (HTTP 201)
+[enviar-registros] limpieza tras ese envio: 13 vaciados, 1 borrados, 76380 bytes en total
+[enviar-registros]   borrado: Saves/lylOS/actualizacion.log (9262 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/app.log (4278 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/arranque.log (44160 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/capas-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/energia.log (2982 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos.log (2029 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red.log (6501 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda.log (1162 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/usb-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/ventilador.log (2001 bytes)
+[enviar-registros]   vaciado: Saves/spruce/spruce.log (4005 bytes)
+[enviar-registros] 2027-01-01 08:59:16 limpieza hecha: 13 vaciados, 1 borrados, 76380 bytes; el siguiente paquete empieza fresco
+[enviar-registros] 2027-01-01 08:59:16 Registros enviados: registros/registros-2027-01-01-085909.txt
+[pantalla-enviar] estado final en pantalla: «Registros enviados: registros/registros-2027-01-01-085909.txt»
+[pantalla-enviar] fin de la espera; se suelta la pantalla
+[pantalla-enviar] pantalla soltada y cerrada
+[enviar-registros] 2027-01-01 09:36:10 inicio (version local: 1.12)
+[enviar-registros] 2027-01-01 09:36:10 pantalla de espera lanzada (pid 16337)
+[enviar-registros] 2027-01-01 09:36:10 incluido: Saves/lylOS/arranque.log (36086 bytes)
+[pantalla-enviar] SDL iniciado, video=KMSDRM
+[enviar-registros] 2027-01-01 09:36:10 incluido: Saves/lylOS/lanzamientos.log (3909 bytes)
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-enviar] renderer: opengles2
+[pantalla-enviar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-enviar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/app.log (10986 bytes)
+[pantalla-enviar] pantalla lista: estado=/tmp/lylos-enviar-registros/estado.txt
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/energia.log (2506 bytes)
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/ventilador.log (3094 bytes)
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/red.log (3703 bytes)
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/red-error.log (0 bytes)
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/tienda.log (535 bytes)
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/actualizacion.log (8245 bytes)
+[enviar-registros] 2027-01-01 09:36:11 incluido: Saves/lylOS/usb-mtp.log (15540 bytes)
+
+
+================================================================
+REGISTRO: Saves/spruce/spruce.log
+================================================================
+2027-01-01 09:21:46 - ---------Starting up---------
+2027-01-01 09:21:46 - Performing read-only check
+2027-01-01 09:21:46 - mount line for SD card: /dev/mmcblk1p1 on /mnt/sdcard/mmcblk1p1 type vfat (rw,noatime,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=utf8,shortname=mixed,errors=continue)
+2027-01-01 09:21:46 - SD card does not appear to be read only
+2027-01-01 09:21:47 - DS firmware boot entries that exist and will be shown: BootMenu.nds, BootMenuDSi.nds
+2027-01-01 09:21:47 - set_performance called
+2027-01-01 09:21:47 - Setting cores online: 4567
+2027-01-01 09:21:47 - CPU Mode now locked to PERFORMANCE: 4567 @ 1992000
+2027-01-01 09:21:47 - Panel timing set to 60 Hz
+2027-01-01 09:21:47 - Started /mnt/SDCARD/spruce/smartpros/inputd/trimui_inputd
+2027-01-01 09:21:47 - Started ./trimui_scened
+2027-01-01 09:21:47 - Started ./trimui_btmanager
+2027-01-01 09:21:47 - Started ./hardwareservice
+2027-01-01 09:21:47 - Mounted a tmpfs at /dev/shm (stock firmware had none)
+2027-01-01 09:21:47 - apply-switch-action: switch action cleared (selected '')
+2027-01-01 09:21:47 - json: can't update /mnt/SDCARD/App/-FirmwareUpdate-/config.json: no such file
+2027-01-01 09:21:47 - Auto Resume skipped (no save_active flag)
+2027-01-01 09:21:47 - Launching common startup watchdogs
+2027-01-01 09:21:47 - json: can't update /mnt/SDCARD/App/-Updater/config.json: no such file
+2027-01-01 09:21:47 - No update file found; hiding Updater app
+2027-01-01 09:21:47 - Selected boot action is .
+2027-01-01 09:21:47 - Starting main loop
+2027-01-01 09:21:47 - NACIMIENTO-SPRUCE: principal.sh copiado a la RAM; se sigue desde ahi
+2027-01-01 09:21:47 - No swapfile requested by user settings.
+2027-01-01 09:21:47 - NACIMIENTO-SPRUCE: ACTUALIZACION: aplicando el paquete descargado por Actualizar lylOS
+2027-01-01 09:21:47 - ZRAM enabled: 504864768 bytes
+2027-01-01 09:21:47 - wifi_watchdog.sh: started
+2027-01-01 09:21:47 - menubutton_watchdog.sh: Started up.
+2027-01-01 09:21:47 - power_button_watchdog.sh: Started up.
+2027-01-01 09:21:47 - power_button_watchdog.sh: Monitoring power button events on /dev/input/event2
+2027-01-01 09:21:48 - volume_sync_watchdog.sh: Started up.
+2027-01-01 09:21:48 - NACIMIENTO-SPRUCE: ACTUALIZACION APLICADA
+2027-01-01 09:21:48 - NACIMIENTO-SPRUCE: principal.sh sustituido por el traspaso a lylOS; apagando los vigilantes de SpruceOS
+2027-01-01 09:21:48 - NACIMIENTO-SPRUCE: detenido: menubutton_watchdog (pid 1645)
+2027-01-01 09:21:48 - NACIMIENTO-SPRUCE: detenido: menubutton_watchdog (pid 1702)
+2027-01-01 09:21:49 - bluetooth.sh: off
+2027-01-01 09:21:49 - NACIMIENTO-SPRUCE: detenido: battery_level_watchdog (pid 1647)
+2027-01-01 09:21:51 - NACIMIENTO-SPRUCE: detenido: power_button_watchdog (pid 1648)
+2027-01-01 09:21:52 - NACIMIENTO-SPRUCE: detenido: buttons_watchdog (pid 1649)
+2027-01-01 09:21:52 - NACIMIENTO-SPRUCE: detenido: buttons_watchdog (pid 1740)
+2027-01-01 09:21:53 - NACIMIENTO-SPRUCE: detenido: wifi_watchdog (pid 1656)
+2027-01-01 09:21:54 - NACIMIENTO-SPRUCE: detenido: volume_sync_watchdog (pid 1704)
+2027-01-01 09:21:54 - NACIMIENTO-SPRUCE: detenido: volume_sync_watchdog (pid 1746)
+2027-01-01 09:21:59 - NACIMIENTO-SPRUCE: detenido: inotifywait (pid 1745)
+2027-01-01 09:22:02 - NACIMIENTO-SPRUCE: traspaso: exec al supervisor de lylOS (LYLOS_NACIMIENTO_SPRUCE=1)
+2027-01-01 09:22:07 - Starting WiFi and RAOfflineProxy (no first frame after 20 s)
+2027-01-01 09:22:07 - RAOfflineProxy: stop-proxy failed: 
+2027-01-01 09:22:07 - WiFi turned off
+2027-01-01 09:22:07 - Missing device_wifi_power_off function
+2027-01-01 09:22:12 - Update Check: Waiting for network connection (attempt 1 of 3)...
+2027-01-01 09:22:32 - Update Check: Waiting for network connection (attempt 2 of 3)...
+2027-01-01 09:22:52 - Update Check: Failed to establish network connection after 3 attempts.
+
+
+================================================================
+REGISTRO: Saves/lylOS/capas-info.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-info.log
+================================================================
+
