@@ -1,7 +1,6 @@
-VERSION=1.12
-PAQUETE=lylos-1.12.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.12.zip
-SHA256=1bc19538d86200377ac039bcedf1d4c54604c079d9fc75e2e5e3f0ea8ccc0d10
-CAMBIO=El Wi-Fi ya se conecta solo a tu red guardada al prender la consola, y si el supplicant se cae a media sesión, se recupera solo
-CAMBIO=El icono de Bluetooth solo se ve cuando el Bluetooth está encendido
-CAMBIO=Las carpetas de los sistemas se reconocen sin importar las mayúsculas: tu FBNEO ya aparece con todos sus juegos
+VERSION=1.13
+PAQUETE=lylos-1.13.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.13.zip
+SHA256=3b3d3e68e3208fa6640f333efa1fdcc06da454005041fda63831356cbe1abee5
+CAMBIO=El Wi-Fi ya queda conectado de verdad tras recuperarse solo: al reconectar corre su DHCP y el «conectado» ya trae IP, sin apagar y encender a mano
+CAMBIO=Tus ROMs .7z de FBNeo ya se ven en Juegos y se lanzan como las .zip (y las de NES, SNES y GBA también)
