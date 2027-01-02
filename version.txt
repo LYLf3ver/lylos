@@ -1,6 +1,6 @@
-VERSION=1.23
-PAQUETE=lylos-1.23.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.23.zip
-SHA256=e2803f7125b14e3eb97116514837a47024417a067b5c2698497bf3b29738329d
-CAMBIO=Wi-Fi tras suspender: al despertar, la conexión se comprueba de verdad y se reconecta sola si el punto de acceso olvidó la sesión (ya no marca conectado sin cargar nada)
-CAMBIO=Si vienes de la 1.21 o anterior, también quita el experimento del menú HOME dentro del juego, como la 1.22
+VERSION=1.24
+PAQUETE=lylos-1.24.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.24.zip
+SHA256=bc74b3232d38705e1c0b792999112c1a1140f80cb5be60dbbf5d210a7f02ed4c
+CAMBIO=La Tienda gana el botón «Refrescar apps»: descarga el catálogo de nuevo sin salir de la página y reconstruye la lista en el acto
+CAMBIO=El refresco se ve: «Actualizando…» mientras descarga, «Tienda actualizada» al terminar y aviso honesto si falla, conservando siempre la lista anterior
