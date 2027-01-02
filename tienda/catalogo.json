@@ -38,13 +38,5 @@
     "tamano": 5101,
     "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/ProbadorBotones.zip",
     "version": "1.0"
-  },
-  {
-    "id": "BootLogo",
-    "nombre": "BootLogo (logo de arranque)",
-    "descripcion": "Cambia el logo de arranque de la consola por el logo de lylOS. Primero verifica la partición interna y respalda el logo original en Saves/BootLogo/ antes de escribir; si algo no cuadra, no escribe nada. Si dejas tu propio bootlogo.bmp en Saves/BootLogo/ instala ese, y con un archivo RESTAURAR.txt ahí mismo vuelve el original.",
-    "version": "1.0",
-    "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/BootLogo.zip",
-    "tamano": 64393
   }
 ]
