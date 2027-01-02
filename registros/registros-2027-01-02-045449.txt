@@ -1,0 +1,916 @@
+lylOS — paquete de registros
+Fecha: 2027-01-02 04:54:49
+Version de lylOS: 1.22
+Archivo en el repo: registros/registros-2027-01-02-045449.txt
+Manifiesto de fuentes: Saves/lylOS/registros-fuentes.txt
+
+================================================================
+RESUMEN DE FUENTES
+================================================================
+fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+fuente incluida: sistema-actualizacion -> Saves/lylOS/actualizacion.log (de lista interna)
+fuente sin archivo: Saves/lylOS/usb-mtp.log
+fuente sin archivo: Saves/lylOS/retroarch.log
+fuente sin archivo: Saves/lylOS/retroarch-app.log
+fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+fuente incluida: sistema-enviar-registros -> Saves/lylOS/enviar-registros.log (de lista interna)
+fuente incluida: sistema-spruce -> Saves/spruce/spruce.log (de lista interna)
+fuente sin archivo: Saves/DuckStationPrueba/prueba.log
+fuente duplicada (omitida): sistema-arranque -> Saves/lylOS/arranque.log
+fuente duplicada (omitida): sistema-lanzamientos -> Saves/lylOS/lanzamientos.log
+fuente duplicada (omitida): sistema-aplicaciones -> Saves/lylOS/app.log
+fuente duplicada (omitida): sistema-energia -> Saves/lylOS/energia.log
+fuente duplicada (omitida): sistema-ventilador -> Saves/lylOS/ventilador.log
+fuente duplicada (omitida): sistema-red -> Saves/lylOS/red.log
+fuente duplicada (omitida): sistema-red-error -> Saves/lylOS/red-error.log
+fuente duplicada (omitida): sistema-powerd-error -> Saves/lylOS/powerd-error.log
+fuente duplicada (omitida): sistema-tienda -> Saves/lylOS/tienda.log
+fuente duplicada (omitida): sistema-actualizacion -> Saves/lylOS/actualizacion.log
+fuente duplicada (omitida): sistema-usb-mtp -> Saves/lylOS/usb-mtp.log
+fuente duplicada (omitida): sistema-retroarch -> Saves/lylOS/retroarch.log
+fuente duplicada (omitida): sistema-retroarch-app -> Saves/lylOS/retroarch-app.log
+fuente duplicada (omitida): sistema-duckstation -> Saves/lylOS/duckstation/arranque.log
+fuente duplicada (omitida): sistema-enviar-registros -> Saves/lylOS/enviar-registros.log
+fuente duplicada (omitida): sistema-spruce -> Saves/spruce/spruce.log
+fuente duplicada (omitida): duckstation-prueba -> Saves/DuckStationPrueba/prueba.log
+fuente sin archivo: Saves/DuckStationActual2/prueba.log
+fuente incluida: ProbadorBotones -> Saves/ProbadorBotones/prueba.log (de manifiesto)
+fuente incluida: Mupen64Plus -> Saves/Mupen64Plus/prueba.log (de manifiesto)
+fuente incluida: barrido -> Saves/lylOS/capas-info.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/lanzamientos-emu.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/tienda-error.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/usb-info.log (de barrido de Saves/lylOS)
+
+================================================================
+REGISTRO: Saves/lylOS/arranque.log
+================================================================
+[lylOS] 2027-01-02 04:18:23 regreso: el vigia de HOME de la app (pid 23877) recogido en 1s
+[lylOS] 2027-01-02 04:18:23 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 04:18:23 La aplicacion cerro: «EnviarRegistros» codigo 0 tras 7s
+[lylOS] 2027-01-02 04:18:23 regreso: la sesion de la aplicacion «EnviarRegistros» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 04:18:23 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6475)
+xmb: aviso del supervisor al volver: Registros enviados: registros/registros-2027-01-02-041816.txt
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (78,120,158) presentes
+xmb: rendimiento medido: 62.7 fps · 15.96 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 63.0 fps · 15.86 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.7 fps · 15.94 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a redd: wifi=off
+xmb: rendimiento medido: 62.9 fps · 15.90 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a redd: wifi=on
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+pantalla: orden a la tienda: instalar ProbadorBotones
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: aplicaciones instaladas: 7 (mas la Tienda)
+xmb: app «Actualizar lylOS» (ActualizarLylOS)
+xmb: app «DuckStation (el nuevo)» (DuckStationActual2)
+xmb: app «Enviar registros» (EnviarRegistros)
+xmb: app «Mupen64Plus (N64)» (Mupen64Plus)
+xmb: app «Probador de botones» (ProbadorBotones)
+xmb: app «RetroArch» (RetroArch)
+xmb: app «Transferencia USB» (TransferenciaUSB)
+pantalla: orden a la tienda: instalar Mupen64Plus
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 04:42:36 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 04:42:37 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-02 04:42:37 APP: vigia de HOME armado=si (pid 27614); el detalle va en el registro de la app
+[lylOS] 2027-01-02 04:43:13 === Arranque lylOS etapa 9 (paquete final hibrido: nacimiento SpruceOS, pantalla residente, red, aplicaciones y tienda) ===
+[lylOS] 2027-01-02 04:43:13 Firmware interno: 1.0.1
+[lylOS] 2027-01-02 04:43:13 Segundos desde el prendido al entrar el supervisor: 22.92
+[lylOS] 2027-01-02 04:43:13 Fabrica: trimui_scened ya corria (pid 1382)
+[lylOS] 2027-01-02 04:43:13 Fabrica: trimui_btmanager ya corria (pid 1414)
+[lylOS] 2027-01-02 04:43:13 Fabrica: hardwareservice ya corria (pid 1422)
+[lylOS] 2027-01-02 04:43:14 Prep pantalla: el modeset temprano de SpruceOS termino (codigo 0)
+[lylOS] 2027-01-02 04:43:14 Prep pantalla: tiempos del panel puestos a 60 Hz, como hace SpruceOS
+[lylOS] 2027-01-02 04:43:14 powerd iniciado (pid 6452)
+[lylOS] 2027-01-02 04:43:14 redd iniciado (pid 6455)
+[lylOS] 2027-01-02 04:43:14 ayudante de la tienda iniciado (pid 6461)
+[lylOS] 2027-01-02 04:43:14 Abriendo la pantalla de lylOS (residente desde la v1.5)
+xmb: raiz de la tarjeta: /mnt/sdcard/mmcblk1p1 (ejecutable: /mnt/sdcard/mmcblk1p1/lylOS/bin/pantalla-etapa8 | argumento: /mnt/SDCARD | directorio de trabajo: /tmp)
+xmb: OJO: el argumento de raiz (/mnt/SDCARD) no coincide con la del ejecutable (/mnt/sdcard/mmcblk1p1); se usa la del ejecutable
+xmb: versión instalada (lylOS/VERSION.txt): 1.22
+xmb: aplicaciones instaladas al arrancar: 7 (mas la Tienda)
+xmb: sistemas: tabla de /mnt/sdcard/mmcblk1p1/lylOS/sistemas.txt: 8 sistemas (8 de la casa + 0 de datos)
+xmb: escaneando la biblioteca con raiz: /mnt/sdcard/mmcblk1p1
+xmb: FBNeo: /mnt/sdcard/mmcblk1p1/Roms/FBNEO -> 53 juegos (firma -7224205187627112141, de cache, 54 entradas, 1 subcarpetas)
+xmb: NES: /mnt/sdcard/mmcblk1p1/Roms/NES -> 10 juegos (firma -731091755368415675, de cache, 11 entradas, 1 subcarpetas)
+xmb: SNES: /mnt/sdcard/mmcblk1p1/Roms/SNES -> 11 juegos (firma 4080464857727780424, de cache, 12 entradas, 1 subcarpetas)
+xmb: GBA: /mnt/sdcard/mmcblk1p1/Roms/GBA -> 18 juegos (firma 4241777664832836660, de cache, 19 entradas, 1 subcarpetas)
+xmb: PS: /mnt/sdcard/mmcblk1p1/Roms/PS -> 2 juegos (firma 4128507005326704194, de cache, 3 entradas, 1 subcarpetas)
+xmb: PSP: /mnt/sdcard/mmcblk1p1/Roms/PSP -> 69 juegos (firma 8847044141477376257, de cache, 69 entradas, 0 subcarpetas)
+xmb: NDS: /mnt/sdcard/mmcblk1p1/Roms/NDS -> 19 juegos (firma -7118204648167101762, de cache, 20 entradas, 1 subcarpetas)
+xmb: N64: /mnt/sdcard/mmcblk1p1/Roms/N64 -> 9 juegos (firma 5649260505573664741, de cache, 10 entradas, 1 subcarpetas)
+xmb: biblioteca FBNeo=53 NES=10 SNES=11 GBA=18 PS=2 PSP=69 NDS=19 N64=9 Musica=1 Fotos=1 | carga 552 ms (de cache: 10 listas, reescaneadas: 0)
+xmb: títulos de FBNeo cargados: 53
+xmb: posición restaurada tras el juego (columna 4, carpeta 7, renglón 1)
+xmb: aviso del supervisor al volver: Actualización 1.22 descargada. La consola se reiniciará para aplicarla.
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: tema del XMB: XMB Classic Blue (primario 0,18,189 · secundario 47,224,254)
+pantalla: tema elegido: Azul (de fábrica)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (43,87,126) presentes
+xmb: rendimiento medido: 59.4 fps · 16.85 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ProbadorBotones» (/mnt/sdcard/mmcblk1p1/App/ProbadorBotones) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 04:43:42 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 04:43:42 Lanzando la aplicacion «ProbadorBotones» (/mnt/SDCARD/App/ProbadorBotones)
+[lylOS] 2027-01-02 04:43:42 APP: vigia de HOME armado=si (pid 8084); el detalle va en el registro de la app
+[lylOS] 2027-01-02 04:43:44 regreso: el vigia de HOME de la app (pid 8084) recogido en 1s
+[lylOS] 2027-01-02 04:43:44 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 04:43:44 La aplicacion cerro: «ProbadorBotones» codigo 0 tras 2s
+[lylOS] 2027-01-02 04:43:44 regreso: la sesion de la aplicacion «ProbadorBotones» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 04:43:44 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6477)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (29,127,214) presentes
+xmb: lanzando la aplicacion «ProbadorBotones» (/mnt/sdcard/mmcblk1p1/App/ProbadorBotones) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 04:43:49 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 04:43:49 Lanzando la aplicacion «ProbadorBotones» (/mnt/SDCARD/App/ProbadorBotones)
+[lylOS] 2027-01-02 04:43:49 APP: vigia de HOME armado=si (pid 8252); el detalle va en el registro de la app
+[lylOS] 2027-01-02 04:43:51 regreso: el vigia de HOME de la app (pid 8252) recogido en 1s
+[lylOS] 2027-01-02 04:43:51 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 04:43:51 La aplicacion cerro: «ProbadorBotones» codigo 0 tras 2s
+[lylOS] 2027-01-02 04:43:51 regreso: la sesion de la aplicacion «ProbadorBotones» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 04:43:51 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6477)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6477)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (40,139,227) presentes
+xmb: rendimiento medido: 59.9 fps · 16.69 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 59.4 fps · 16.83 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 59.8 fps · 16.72 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+pantalla: powerd pidio el menu de energia; se muestra el panel
+pantalla: menu de energia: el usuario eligio «cancelar»
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.6 fps · 16.51 ms/cuadro (GPU: Mali-G57)
+pantalla: powerd pidio el menu de energia; se muestra el panel
+pantalla: menu de energia: el usuario eligio «reiniciar»
+[lylOS] 2027-01-02 04:45:27 === Arranque lylOS etapa 9 (paquete final hibrido: nacimiento SpruceOS, pantalla residente, red, aplicaciones y tienda) ===
+[lylOS] 2027-01-02 04:45:27 Firmware interno: 1.0.1
+[lylOS] 2027-01-02 04:45:27 Segundos desde el prendido al entrar el supervisor: 23.19
+[lylOS] 2027-01-02 04:45:27 Fabrica: trimui_scened ya corria (pid 1384)
+[lylOS] 2027-01-02 04:45:27 Fabrica: trimui_btmanager ya corria (pid 1415)
+[lylOS] 2027-01-02 04:45:27 Fabrica: hardwareservice ya corria (pid 1424)
+[lylOS] 2027-01-02 04:45:28 Prep pantalla: el modeset temprano de SpruceOS termino (codigo 0)
+[lylOS] 2027-01-02 04:45:28 Prep pantalla: tiempos del panel puestos a 60 Hz, como hace SpruceOS
+[lylOS] 2027-01-02 04:45:28 powerd iniciado (pid 6494)
+[lylOS] 2027-01-02 04:45:28 redd iniciado (pid 6498)
+[lylOS] 2027-01-02 04:45:28 ayudante de la tienda iniciado (pid 6503)
+[lylOS] 2027-01-02 04:45:28 Abriendo la pantalla de lylOS (residente desde la v1.5)
+xmb: raiz de la tarjeta: /mnt/sdcard/mmcblk1p1 (ejecutable: /mnt/sdcard/mmcblk1p1/lylOS/bin/pantalla-etapa8 | argumento: /mnt/SDCARD | directorio de trabajo: /tmp)
+xmb: OJO: el argumento de raiz (/mnt/SDCARD) no coincide con la del ejecutable (/mnt/sdcard/mmcblk1p1); se usa la del ejecutable
+xmb: versión instalada (lylOS/VERSION.txt): 1.22
+xmb: aplicaciones instaladas al arrancar: 7 (mas la Tienda)
+xmb: sistemas: tabla de /mnt/sdcard/mmcblk1p1/lylOS/sistemas.txt: 8 sistemas (8 de la casa + 0 de datos)
+xmb: escaneando la biblioteca con raiz: /mnt/sdcard/mmcblk1p1
+xmb: FBNeo: /mnt/sdcard/mmcblk1p1/Roms/FBNEO -> 53 juegos (firma -7224205187627112141, de cache, 54 entradas, 1 subcarpetas)
+xmb: NES: /mnt/sdcard/mmcblk1p1/Roms/NES -> 10 juegos (firma -731091755368415675, de cache, 11 entradas, 1 subcarpetas)
+xmb: SNES: /mnt/sdcard/mmcblk1p1/Roms/SNES -> 11 juegos (firma 4080464857727780424, de cache, 12 entradas, 1 subcarpetas)
+xmb: GBA: /mnt/sdcard/mmcblk1p1/Roms/GBA -> 18 juegos (firma 4241777664832836660, de cache, 19 entradas, 1 subcarpetas)
+xmb: PS: /mnt/sdcard/mmcblk1p1/Roms/PS -> 2 juegos (firma 4128507005326704194, de cache, 3 entradas, 1 subcarpetas)
+xmb: PSP: /mnt/sdcard/mmcblk1p1/Roms/PSP -> 69 juegos (firma 8847044141477376257, de cache, 69 entradas, 0 subcarpetas)
+xmb: NDS: /mnt/sdcard/mmcblk1p1/Roms/NDS -> 19 juegos (firma -7118204648167101762, de cache, 20 entradas, 1 subcarpetas)
+xmb: N64: /mnt/sdcard/mmcblk1p1/Roms/N64 -> 9 juegos (firma 5649260505573664741, de cache, 10 entradas, 1 subcarpetas)
+xmb: biblioteca FBNeo=53 NES=10 SNES=11 GBA=18 PS=2 PSP=69 NDS=19 N64=9 Musica=1 Fotos=1 | carga 556 ms (de cache: 10 listas, reescaneadas: 0)
+xmb: títulos de FBNeo cargados: 53
+xmb: posición restaurada tras el juego (columna 4, carpeta 7, renglón 5)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: tema del XMB: XMB Classic Blue (primario 0,18,189 · secundario 47,224,254)
+pantalla: tema elegido: Azul (de fábrica)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (39,138,226) presentes
+xmb: rendimiento medido: 60.2 fps · 16.62 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ProbadorBotones» (/mnt/sdcard/mmcblk1p1/App/ProbadorBotones) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 04:50:53 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 04:50:53 Lanzando la aplicacion «ProbadorBotones» (/mnt/SDCARD/App/ProbadorBotones)
+[lylOS] 2027-01-02 04:50:53 APP: vigia de HOME armado=si (pid 9706); el detalle va en el registro de la app
+[lylOS] 2027-01-02 04:50:55 regreso: el vigia de HOME de la app (pid 9706) recogido en 1s
+[lylOS] 2027-01-02 04:50:55 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 04:50:55 La aplicacion cerro: «ProbadorBotones» codigo 0 tras 2s
+[lylOS] 2027-01-02 04:50:55 regreso: la sesion de la aplicacion «ProbadorBotones» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 04:50:55 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6518)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (54,147,229) presentes
+xmb: rendimiento medido: 59.9 fps · 16.69 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 59.8 fps · 16.72 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «EnviarRegistros» (/mnt/sdcard/mmcblk1p1/App/EnviarRegistros) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 04:54:49 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 04:54:49 Lanzando la aplicacion «EnviarRegistros» (/mnt/SDCARD/App/EnviarRegistros)
+[lylOS] 2027-01-02 04:54:49 APP: vigia de HOME armado=si (pid 11034); el detalle va en el registro de la app
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos.log
+================================================================
+[lanzador] 2027-01-02 04:18:23 REGRESO tipo=APP app=«EnviarRegistros» codigo=0 duracion=7s
+[lanzador] 2027-01-02 04:42:37 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=04:42:37
+[lanzador] 2027-01-02 04:43:42 LANZANDO tipo=APP app=«ProbadorBotones» ruta=/mnt/SDCARD/App/ProbadorBotones hora=04:43:42
+[lanzador] 2027-01-02 04:43:44 REGRESO tipo=APP app=«ProbadorBotones» codigo=0 duracion=2s
+[lanzador] 2027-01-02 04:43:49 LANZANDO tipo=APP app=«ProbadorBotones» ruta=/mnt/SDCARD/App/ProbadorBotones hora=04:43:49
+[lanzador] 2027-01-02 04:43:51 REGRESO tipo=APP app=«ProbadorBotones» codigo=0 duracion=2s
+[lanzador] 2027-01-02 04:50:53 LANZANDO tipo=APP app=«ProbadorBotones» ruta=/mnt/SDCARD/App/ProbadorBotones hora=04:50:53
+[lanzador] 2027-01-02 04:50:55 REGRESO tipo=APP app=«ProbadorBotones» codigo=0 duracion=2s
+[lanzador] 2027-01-02 04:54:49 LANZANDO tipo=APP app=«EnviarRegistros» ruta=/mnt/SDCARD/App/EnviarRegistros hora=04:54:49
+
+
+================================================================
+REGISTRO: Saves/lylOS/app.log
+================================================================
+Registros enviados: registros/registros-2027-01-02-041816.txt
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+/mnt/SDCARD/App/ActualizarLylOS/actualizar.sh: line 360: /mnt/SDCARD/Saves/lylOS/actualizacion.zip.tmp: No such file or directory
+Actualización 1.22 descargada. La consola se reiniciará para aplicarla.
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+./launch.sh: line 55:  8095 Segmentation fault      python3 "$DIR/sonda.py" "$SDL_SIS" "sistema" "$LOG" 120
+./launch.sh: line 66:  8096 Segmentation fault      LD_LIBRARY_PATH="$SD/App/Mupen64Plus/libsdl:$SD/App/Mupen64Plus/libs${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" python3 "$DIR/sonda.py" "$SDL_EMP" "empacada" "$LOG" 120
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+./launch.sh: line 55:  8263 Segmentation fault      python3 "$DIR/sonda.py" "$SDL_SIS" "sistema" "$LOG" 120
+./launch.sh: line 66:  8264 Segmentation fault      LD_LIBRARY_PATH="$SD/App/Mupen64Plus/libsdl:$SD/App/Mupen64Plus/libs${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" python3 "$DIR/sonda.py" "$SDL_EMP" "empacada" "$LOG" 120
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+./launch.sh: line 55:  9718 Segmentation fault      python3 "$DIR/sonda.py" "$SDL_SIS" "sistema" "$LOG" 120
+./launch.sh: line 66:  9720 Segmentation fault      LD_LIBRARY_PATH="$SD/App/Mupen64Plus/libsdl:$SD/App/Mupen64Plus/libs${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" python3 "$DIR/sonda.py" "$SDL_EMP" "empacada" "$LOG" 120
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+
+
+================================================================
+REGISTRO: Saves/lylOS/energia.log
+================================================================
+[powerd] 2027-01-02 04:18:32 Suspendiendo (toque corto de encendido)
+[powerd] 2027-01-02 04:34:43 Desperto de la suspension
+[powerd] 2027-01-02 04:34:43 Bateria al despertar: 87% (Charging)
+[powerd] 2027-01-02 04:42:44 Reinicio tras USB: peticion de la pantalla; se espera su decision
+[powerd] 2027-01-02 04:42:44 Reinicio tras USB: la pantalla eligio «reiniciar»
+[powerd] 2027-01-02 04:42:44 Reinicio (elegido en el menu de energia)
+[powerd] 2027-01-02 04:43:14 === powerd de lylOS iniciado (etapa 4 v1.1) ===
+[powerd] 2027-01-02 04:43:14 Registros: energia=/mnt/SDCARD/Saves/lylOS/energia.log ventilador=/mnt/SDCARD/Saves/lylOS/ventilador.log
+[powerd] 2027-01-02 04:43:14 Ajustes restaurados: volumen=0 brillo=7 ventilador=alto
+[powerd] 2027-01-02 04:43:14 Bateria al iniciar: 87% (Charging)
+[powerd] 2027-01-02 04:43:14 Ventilador: seccion iniciada y estado publicado en /tmp/lylos_ventilador
+[powerd] 2027-01-02 04:43:14 Boton de encendido (axp2202-pek): apropiacion exclusiva activada; ningun otro proceso recibira sus eventos
+[powerd] 2027-01-02 04:43:14 Dispositivos de entrada abiertos: 4
+[powerd] 2027-01-02 04:43:14 Audifonos al iniciar: no; altavoz encendido
+[powerd] 2027-01-02 04:44:44 Menu de energia pedido a la pantalla (mantener POWER con el XMB vivo)
+[powerd] 2027-01-02 04:44:46 Menu de energia: la pantalla eligio «cancelar»
+[powerd] 2027-01-02 04:44:46 Menu de energia: cancelado; la pulsacion queda sin efecto
+[powerd] 2027-01-02 04:44:50 Suspendiendo (toque corto de encendido)
+[powerd] 2027-01-02 04:44:53 Desperto de la suspension
+[powerd] 2027-01-02 04:44:53 Bateria al despertar: 87% (Charging)
+[powerd] 2027-01-02 04:44:57 Menu de energia pedido a la pantalla (mantener POWER con el XMB vivo)
+[powerd] 2027-01-02 04:44:58 Menu de energia: la pantalla eligio «reiniciar»
+[powerd] 2027-01-02 04:44:58 Reinicio (elegido en el menu de energia)
+[powerd] 2027-01-02 04:45:28 === powerd de lylOS iniciado (etapa 4 v1.1) ===
+[powerd] 2027-01-02 04:45:28 Registros: energia=/mnt/SDCARD/Saves/lylOS/energia.log ventilador=/mnt/SDCARD/Saves/lylOS/ventilador.log
+[powerd] 2027-01-02 04:45:28 Ajustes restaurados: volumen=0 brillo=7 ventilador=alto
+[powerd] 2027-01-02 04:45:28 Bateria al iniciar: 87% (Charging)
+[powerd] 2027-01-02 04:45:28 Ventilador: seccion iniciada y estado publicado en /tmp/lylos_ventilador
+[powerd] 2027-01-02 04:45:28 Boton de encendido (axp2202-pek): apropiacion exclusiva activada; ningun otro proceso recibira sus eventos
+[powerd] 2027-01-02 04:45:28 Dispositivos de entrada abiertos: 4
+[powerd] 2027-01-02 04:45:28 Audifonos al iniciar: no; altavoz encendido
+
+
+================================================================
+REGISTRO: Saves/lylOS/ventilador.log
+================================================================
+[fand] 2027-01-02 04:43:14 === Control del ventilador iniciado (etapa 4 v1.1) ===
+[fand] 2027-01-02 04:43:14 Perfil guardado: alto
+[fand] 2027-01-02 04:43:14 Curva automatica: <40:0 40:8 45:13 50:19 55:25 >=60:31 (bajada con histeresis de 3 C)
+[fand] 2027-01-02 04:43:14 Tope de fabrica: nodo user_max_state no presente (glob rc=3; firmware sin capa)
+[fand] 2027-01-02 04:43:14 Arranque: nivel 0/31; temperatura 53 C (zonas 53/53/51)
+[fand] 2027-01-02 04:43:14 Estado inicial publicado en /tmp/lylos_ventilador
+[fand] 2027-01-02 04:43:14 Ventilador: 31/31 (perfil fijo, temp 53 C)
+[fand] 2027-01-02 04:45:28 === Control del ventilador iniciado (etapa 4 v1.1) ===
+[fand] 2027-01-02 04:45:28 Perfil guardado: alto
+[fand] 2027-01-02 04:45:28 Curva automatica: <40:0 40:8 45:13 50:19 55:25 >=60:31 (bajada con histeresis de 3 C)
+[fand] 2027-01-02 04:45:28 Tope de fabrica: nodo user_max_state no presente (glob rc=3; firmware sin capa)
+[fand] 2027-01-02 04:45:28 Arranque: nivel 0/31; temperatura 55 C (zonas 55/54/53)
+[fand] 2027-01-02 04:45:28 Estado inicial publicado en /tmp/lylos_ventilador
+[fand] 2027-01-02 04:45:28 Ventilador: 31/31 (perfil fijo, temp 55 C)
+
+
+================================================================
+REGISTRO: Saves/lylOS/red.log
+================================================================
+2027-01-02 04:34:44 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 04:34:46 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:37:54 evento: <3>CTRL-EVENT-BSS-REMOVED 9 ac:a7:f1:03:52:fe
+2027-01-02 04:42:15 mando recibido: wifi=off
+2027-01-02 04:42:15 supplicant nuestro detenido (pid 15226)
+2027-01-02 04:42:15 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 04:42:15 Wi-Fi apagado
+2027-01-02 04:42:17 mando recibido: wifi=on
+2027-01-02 04:42:17 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:42:17 supplicant nuestro en marcha (pid 26889), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:42:19 evento: <3>CTRL-EVENT-SCAN-STARTED 
+2027-01-02 04:42:19 pidiendo la IP con udhcpc
+2027-01-02 04:42:19 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:42:19 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:43:14 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 04:43:14 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:43:15 supplicant nuestro en marcha (pid 6601), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:43:15 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 04:43:17 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:43:17 pidiendo la IP con udhcpc
+2027-01-02 04:43:17 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:43:17 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:43:19 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 04:43:21 el supplicant (pid 6601) ya no existe: murio tras 6328 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 04:43:21 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 04:43:21 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 04:43:27 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:43:27 supplicant nuestro en marcha (pid 7936), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:43:27 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 04:43:29 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:43:29 pidiendo la IP con udhcpc
+2027-01-02 04:43:29 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:43:29 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:44:54 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 04:44:56 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:45:28 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 04:45:28 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:45:29 supplicant nuestro en marcha (pid 6642), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:45:29 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 04:45:31 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:45:31 pidiendo la IP con udhcpc
+2027-01-02 04:45:31 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:45:31 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:45:33 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 04:45:35 el supplicant (pid 6642) ya no existe: murio tras 6356 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 04:45:35 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 04:45:35 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 04:45:41 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:45:41 supplicant nuestro en marcha (pid 7971), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:45:41 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 04:45:43 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:45:43 pidiendo la IP con udhcpc
+2027-01-02 04:45:43 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:45:43 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:48:52 evento: <3>CTRL-EVENT-BSS-REMOVED 1 ac:a7:f1:03:52:fe
+
+
+================================================================
+REGISTRO: Saves/lylOS/red-error.log
+================================================================
+2027-01-02 04:34:44 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 04:34:46 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:37:54 evento: <3>CTRL-EVENT-BSS-REMOVED 9 ac:a7:f1:03:52:fe
+2027-01-02 04:42:15 mando recibido: wifi=off
+2027-01-02 04:42:15 supplicant nuestro detenido (pid 15226)
+2027-01-02 04:42:15 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 04:42:15 Wi-Fi apagado
+2027-01-02 04:42:17 mando recibido: wifi=on
+2027-01-02 04:42:17 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:42:17 supplicant nuestro en marcha (pid 26889), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:42:19 evento: <3>CTRL-EVENT-SCAN-STARTED 
+2027-01-02 04:42:19 pidiendo la IP con udhcpc
+2027-01-02 04:42:19 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:42:19 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:43:14 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 04:43:14 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:43:15 supplicant nuestro en marcha (pid 6601), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:43:15 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 04:43:17 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:43:17 pidiendo la IP con udhcpc
+2027-01-02 04:43:17 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:43:17 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:43:19 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 04:43:21 el supplicant (pid 6601) ya no existe: murio tras 6328 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 04:43:21 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 04:43:21 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 04:43:27 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:43:27 supplicant nuestro en marcha (pid 7936), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:43:27 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 04:43:29 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:43:29 pidiendo la IP con udhcpc
+2027-01-02 04:43:29 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:43:29 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:44:54 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 04:44:56 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:45:28 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 04:45:28 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:45:29 supplicant nuestro en marcha (pid 6642), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:45:29 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 04:45:31 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:45:31 pidiendo la IP con udhcpc
+2027-01-02 04:45:31 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:45:31 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:45:33 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 04:45:35 el supplicant (pid 6642) ya no existe: murio tras 6356 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 04:45:35 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 04:45:35 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 04:45:41 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 04:45:41 supplicant nuestro en marcha (pid 7971), ctrl propio en /var/run/lylos_wpa
+2027-01-02 04:45:41 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 04:45:43 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 04:45:43 pidiendo la IP con udhcpc
+2027-01-02 04:45:43 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 04:45:43 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:48:52 evento: <3>CTRL-EVENT-BSS-REMOVED 1 ac:a7:f1:03:52:fe
+
+
+================================================================
+REGISTRO: Saves/lylOS/powerd-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda.log
+================================================================
+[tienda] 2027-01-02 04:42:09 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 04:42:09 catalogo: sin ruta de salida; sin conexion
+[tienda] 2027-01-02 04:42:22 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 04:42:23 catalogo: actualizado (3196 bytes)
+[tienda] 2027-01-02 04:42:25 instalar ProbadorBotones: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/ProbadorBotones.zip
+[tienda] 2027-01-02 04:42:26 manifiesto: retiradas las fuentes anotadas por «ProbadorBotones»
+[tienda] 2027-01-02 04:42:26 manifiesto: agregada la fuente «ProbadorBotones» (Saves/ProbadorBotones/prueba.log)
+[tienda] 2027-01-02 04:42:26 registro: instalada «ProbadorBotones» en su version «1.0»
+[tienda] 2027-01-02 04:42:26 instalar ProbadorBotones: instalada en App/ProbadorBotones
+[tienda] 2027-01-02 04:42:28 instalar Mupen64Plus: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/Mupen64Plus.zip
+[tienda] 2027-01-02 04:42:29 manifiesto: retiradas las fuentes anotadas por «Mupen64Plus»
+[tienda] 2027-01-02 04:42:30 manifiesto: agregada la fuente «Mupen64Plus» (Saves/Mupen64Plus/prueba.log)
+[tienda] 2027-01-02 04:42:30 registro: instalada «Mupen64Plus» en su version «1.4»
+[tienda] 2027-01-02 04:42:30 instalar Mupen64Plus: instalada en App/Mupen64Plus
+[tienda] 2027-01-02 04:43:17 ayudante de la tienda iniciado (catalogo: https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json)
+[tienda] 2027-01-02 04:43:22 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 04:43:27 catalogo: sin ruta de salida; sin conexion
+[tienda] 2027-01-02 04:44:34 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 04:44:35 catalogo: actualizado (3196 bytes)
+[tienda] 2027-01-02 04:45:31 ayudante de la tienda iniciado (catalogo: https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json)
+[tienda] 2027-01-02 04:51:23 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 04:51:24 catalogo: actualizado (3754 bytes)
+[tienda] 2027-01-02 04:52:34 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 04:52:34 catalogo: actualizado (3754 bytes)
+
+
+================================================================
+REGISTRO: Saves/lylOS/actualizacion.log
+================================================================
+[actualizar] 2027-01-02 04:42:37 version instalada: 1.21; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-02 04:42:37 pantalla de actualizacion activa (pid 27635)
+[actualizar] 2027-01-02 04:42:37 hay version nueva (1.21 -> 1.22); esperando la decision en pantalla
+[pantalla-actualizar] estado: modo=pregunta «» / «» progreso=-1
+[pantalla-actualizar] el dueño dijo SI; decision escrita
+[actualizar] 2027-01-02 04:42:39 el dueño acepto actualizar a 1.22
+[actualizar] 2027-01-02 04:42:39 actualizacion disponible: 1.21 -> 1.22; descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.22.zip
+[pantalla-actualizar] estado: modo=descargando «Descargando la actualización 1.22» / «Descargado: 0 B de 53 KB» progreso=0
+[actualizar] 2027-01-02 04:42:40 SHA-256 verificado
+[actualizar] 2027-01-02 04:42:40 actualizacion 1.22 descargada y verificada; se ordena el reinicio para aplicarla
+[actualizar] 2027-01-02 04:42:40 Actualización 1.22 descargada. La consola se reiniciará para aplicarla.
+[pantalla-actualizar] estado: modo=descargando «Verificando el paquete» / «Comprobando que lo descargado es íntegro» progreso=-1
+[pantalla-actualizar] estado: modo=final «Actualización 1.22 descargada» / «La consola se reiniciará para aplicarla» progreso=-1
+[actualizar] 2027-01-02 04:42:44 reinicio ordenado a powerd por su canal (peticion + comando «reiniciar»)
+
+
+================================================================
+REGISTRO: Saves/lylOS/enviar-registros.log
+================================================================
+[enviar-registros] 2027-01-02 04:18:19 envio confirmado: registros/registros-2027-01-02-041816.txt (HTTP 201)
+[enviar-registros] limpieza tras ese envio: 15 vaciados, 0 borrados, 14157 bytes en total
+[enviar-registros]   vaciado: Saves/Mupen64Plus/prueba.log (7514 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/app.log (938 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/arranque.log (3699 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/capas-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/energia.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos-emu.log (714 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos.log (1292 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/usb-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/ventilador.log (0 bytes)
+[enviar-registros]   vaciado: Saves/spruce/spruce.log (0 bytes)
+[enviar-registros] 2027-01-02 04:18:19 limpieza hecha: 15 vaciados, 0 borrados, 14157 bytes; el siguiente paquete empieza fresco
+[enviar-registros] 2027-01-02 04:18:19 Registros enviados: registros/registros-2027-01-02-041816.txt
+[pantalla-enviar] estado final en pantalla: «Registros enviados: registros/registros-2027-01-02-041816.txt»
+[pantalla-enviar] fin de la espera; se suelta la pantalla
+[pantalla-enviar] pantalla soltada y cerrada
+[enviar-registros] 2027-01-02 04:54:49 inicio (version local: 1.22)
+[enviar-registros] 2027-01-02 04:54:49 pantalla de espera lanzada (pid 11056)
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/arranque.log (29351 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+[pantalla-enviar] SDL iniciado, video=KMSDRM
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/lanzamientos.log (992 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/app.log (3198 bytes)
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-enviar] renderer: opengles2
+[pantalla-enviar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-enviar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+[pantalla-enviar] pantalla lista: estado=/tmp/lylos-enviar-registros/estado.txt
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/energia.log (2610 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/ventilador.log (1162 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/red.log (4765 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/red-error.log (4765 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/tienda.log (2494 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+[enviar-registros] 2027-01-02 04:54:49 incluido: Saves/lylOS/actualizacion.log (2119 bytes)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente incluida: sistema-actualizacion -> Saves/lylOS/actualizacion.log (de lista interna)
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente sin archivo: Saves/lylOS/usb-mtp.log
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente sin archivo: Saves/lylOS/retroarch.log
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente sin archivo: Saves/lylOS/retroarch-app.log
+[enviar-registros] 2027-01-02 04:54:49 fuentes: fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+
+
+================================================================
+REGISTRO: Saves/spruce/spruce.log
+================================================================
+2027-01-02 04:45:12 - ---------Starting up---------
+2027-01-02 04:45:12 - Performing read-only check
+2027-01-02 04:45:12 - mount line for SD card: /dev/mmcblk1p1 on /mnt/sdcard/mmcblk1p1 type vfat (rw,noatime,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=utf8,shortname=mixed,errors=continue)
+2027-01-02 04:45:12 - SD card does not appear to be read only
+2027-01-02 04:45:12 - DS firmware boot entries that exist and will be shown: BootMenu.nds, BootMenuDSi.nds
+2027-01-02 04:45:12 - set_performance called
+2027-01-02 04:45:12 - Setting cores online: 4567
+2027-01-02 04:45:12 - CPU Mode now locked to PERFORMANCE: 4567 @ 1992000
+2027-01-02 04:45:12 - Panel timing set to 60 Hz
+2027-01-02 04:45:12 - Started /mnt/SDCARD/spruce/smartpros/inputd/trimui_inputd
+2027-01-02 04:45:12 - Started ./trimui_scened
+2027-01-02 04:45:12 - Started ./trimui_btmanager
+2027-01-02 04:45:12 - Started ./hardwareservice
+2027-01-02 04:45:12 - Mounted a tmpfs at /dev/shm (stock firmware had none)
+2027-01-02 04:45:12 - apply-switch-action: switch action cleared (selected '')
+2027-01-02 04:45:12 - json: can't update /mnt/SDCARD/App/-FirmwareUpdate-/config.json: no such file
+2027-01-02 04:45:12 - Auto Resume skipped (no save_active flag)
+2027-01-02 04:45:12 - Launching common startup watchdogs
+2027-01-02 04:45:12 - Selected boot action is .
+2027-01-02 04:45:12 - json: can't update /mnt/SDCARD/App/-Updater/config.json: no such file
+2027-01-02 04:45:12 - Starting main loop
+2027-01-02 04:45:12 - No update file found; hiding Updater app
+2027-01-02 04:45:12 - NACIMIENTO-SPRUCE: principal.sh copiado a la RAM; se sigue desde ahi
+2027-01-02 04:45:12 - No swapfile requested by user settings.
+2027-01-02 04:45:12 - NACIMIENTO-SPRUCE: principal.sh sustituido por el traspaso a lylOS; apagando los vigilantes de SpruceOS
+2027-01-02 04:45:12 - ZRAM enabled: 504864768 bytes
+2027-01-02 04:45:12 - menubutton_watchdog.sh: Started up.
+2027-01-02 04:45:12 - wifi_watchdog.sh: started
+2027-01-02 04:45:12 - power_button_watchdog.sh: Started up.
+2027-01-02 04:45:12 - power_button_watchdog.sh: Monitoring power button events on /dev/input/event2
+2027-01-02 04:45:12 - volume_sync_watchdog.sh: Started up.
+2027-01-02 04:45:14 - bluetooth.sh: off
+2027-01-02 04:45:14 - NACIMIENTO-SPRUCE: detenido: battery_level_watchdog (pid 1666)
+2027-01-02 04:45:15 - NACIMIENTO-SPRUCE: detenido: power_button_watchdog (pid 1667)
+2027-01-02 04:45:17 - NACIMIENTO-SPRUCE: detenido: buttons_watchdog (pid 1669)
+2027-01-02 04:45:17 - NACIMIENTO-SPRUCE: detenido: buttons_watchdog (pid 1814)
+2027-01-02 04:45:18 - NACIMIENTO-SPRUCE: detenido: wifi_watchdog (pid 1681)
+2027-01-02 04:45:19 - NACIMIENTO-SPRUCE: detenido: volume_sync_watchdog (pid 1734)
+2027-01-02 04:45:19 - NACIMIENTO-SPRUCE: detenido: volume_sync_watchdog (pid 1821)
+2027-01-02 04:45:23 - NACIMIENTO-SPRUCE: detenido: getevent (pid 1751)
+2027-01-02 04:45:24 - NACIMIENTO-SPRUCE: detenido: inotifywait (pid 1820)
+2027-01-02 04:45:27 - NACIMIENTO-SPRUCE: traspaso: exec al supervisor de lylOS (LYLOS_NACIMIENTO_SPRUCE=1)
+2027-01-02 04:45:32 - Starting WiFi and RAOfflineProxy (no first frame after 20 s)
+2027-01-02 04:45:32 - RAOfflineProxy: stop-proxy failed: 
+2027-01-02 04:45:32 - WiFi turned off
+2027-01-02 04:45:32 - Missing device_wifi_power_off function
+2027-01-02 04:45:35 - Update Check: Waiting for network connection (attempt 1 of 3)...
+2027-01-02 04:45:56 - Performing read-only check
+2027-01-02 04:45:56 - mount line for SD card: /dev/mmcblk1p1 on /mnt/sdcard/mmcblk1p1 type vfat (rw,noatime,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=utf8,shortname=mixed,errors=continue)
+2027-01-02 04:45:56 - SD card does not appear to be read only
+2027-01-02 04:45:56 - Update Check: Current version: 4.7.1
+2027-01-02 04:45:56 - Update Check: Comparing versions: 4.7.0 vs 4.7.1
+2027-01-02 04:45:56 - Update Check: Current version is up to date
+
+
+================================================================
+REGISTRO: Saves/ProbadorBotones/prueba.log
+================================================================
+============================================================
+ProbadorBotones - sonda de botones del mando
+Fecha: 2027-01-02 04:43:42
+Dos rondas de 120 s: SDL del sistema y SDL empacada.
+============================================================
+----- RONDA 1: SDL DEL SISTEMA: /usr/lib/libSDL2-2.0.so.0 -----
+sonda: cargando SDL (sistema): /usr/lib/libSDL2-2.0.so.0
+sonda: version de esta SDL: 2.32.6
+sonda: joysticks detectados: 1
+----- RONDA 2: SDL EMPACADA de Mupen64Plus: /mnt/SDCARD/App/Mupen64Plus/libsdl/libSDL2-2.0.so.0 -----
+sonda: cargando SDL (empacada): /mnt/SDCARD/App/Mupen64Plus/libsdl/libSDL2-2.0.so.0
+sonda: version de esta SDL: 2.32.6
+sonda: joysticks detectados: 1
+ProbadorBotones termino. Registro completo en Saves/ProbadorBotones/prueba.log
+============================================================
+ProbadorBotones - sonda de botones del mando
+Fecha: 2027-01-02 04:43:49
+Dos rondas de 120 s: SDL del sistema y SDL empacada.
+============================================================
+----- RONDA 1: SDL DEL SISTEMA: /usr/lib/libSDL2-2.0.so.0 -----
+sonda: cargando SDL (sistema): /usr/lib/libSDL2-2.0.so.0
+sonda: version de esta SDL: 2.32.6
+sonda: joysticks detectados: 1
+----- RONDA 2: SDL EMPACADA de Mupen64Plus: /mnt/SDCARD/App/Mupen64Plus/libsdl/libSDL2-2.0.so.0 -----
+sonda: cargando SDL (empacada): /mnt/SDCARD/App/Mupen64Plus/libsdl/libSDL2-2.0.so.0
+sonda: version de esta SDL: 2.32.6
+sonda: joysticks detectados: 1
+ProbadorBotones termino. Registro completo en Saves/ProbadorBotones/prueba.log
+============================================================
+ProbadorBotones - sonda de botones del mando
+Fecha: 2027-01-02 04:50:53
+Dos rondas de 120 s: SDL del sistema y SDL empacada.
+============================================================
+----- RONDA 1: SDL DEL SISTEMA: /usr/lib/libSDL2-2.0.so.0 -----
+sonda: cargando SDL (sistema): /usr/lib/libSDL2-2.0.so.0
+sonda: version de esta SDL: 2.32.6
+sonda: joysticks detectados: 1
+----- RONDA 2: SDL EMPACADA de Mupen64Plus: /mnt/SDCARD/App/Mupen64Plus/libsdl/libSDL2-2.0.so.0 -----
+sonda: cargando SDL (empacada): /mnt/SDCARD/App/Mupen64Plus/libsdl/libSDL2-2.0.so.0
+sonda: version de esta SDL: 2.32.6
+sonda: joysticks detectados: 1
+ProbadorBotones termino. Registro completo en Saves/ProbadorBotones/prueba.log
+
+
+================================================================
+REGISTRO: Saves/Mupen64Plus/prueba.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/capas-info.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos-emu.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-info.log
+================================================================
+
