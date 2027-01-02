@@ -24,11 +24,11 @@
     "version": "1.3"
   },
   {
-    "descripcion": "Emulador de Nintendo 64 independiente: Mupen64Plus 2.6.0 con GLideN64 4.0 y Rice. v1.3: Rice queda como camino principal, con su ini oficial incluido (RiceVideoLinux.ini, ajustes por juego) y una configuración ligera sembrada contra la muerte por OOM de la v1.2 (sin emulación de framebuffer global, sin render-a-textura, framebuffers en resolución nativa y sin mejora de texturas); el lanzador agrega esa sección al cfg existente sin tocar lo demás. GLideN64 abre la cascada solo como diagnóstico (con el PTY, su error por fin queda en el registro) y el intento bueno anota su memoria residente cada 10 s en el registro.",
+    "descripcion": "Emulador de Nintendo 64 independiente: Mupen64Plus 2.6.0 con GLideN64 4.0 y Rice. v1.4: bajada de resolucion para ganar fluidez — el modo de video pasa de 1280x720 a 640x480 (el 75% por lado, ~44% menos pixeles por cuadro; la pantalla de la consola lo escala a sus 1280x720 fisicos), impuesto por el lanzador en el cfg del usuario en cada arranque sin tocar nada mas, y la semilla ya nace en 640x480. Sobre la v1.3 confirmada en consola: Rice + SDL empacada como camino principal, con su ini oficial y la configuracion ligera contra la muerte por OOM; GLideN64 abre la cascada solo como diagnostico; el intento bueno anota su memoria residente cada 10 s en el registro (medidor corregido: ahora mide al emulador, no al corredor).",
     "id": "Mupen64Plus",
     "nombre": "Mupen64Plus (N64)",
-    "tamano": 4863987,
+    "tamano": 4865812,
     "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/Mupen64Plus.zip",
-    "version": "1.3"
+    "version": "1.4"
   }
 ]
