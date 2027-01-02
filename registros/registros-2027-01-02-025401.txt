@@ -1,0 +1,621 @@
+lylOS — paquete de registros
+Fecha: 2027-01-02 02:54:01
+Version de lylOS: 1.21
+Archivo en el repo: registros/registros-2027-01-02-025401.txt
+Manifiesto de fuentes: Saves/lylOS/registros-fuentes.txt
+
+================================================================
+RESUMEN DE FUENTES
+================================================================
+fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+fuente incluida: sistema-actualizacion -> Saves/lylOS/actualizacion.log (de lista interna)
+fuente sin archivo: Saves/lylOS/usb-mtp.log
+fuente sin archivo: Saves/lylOS/retroarch.log
+fuente sin archivo: Saves/lylOS/retroarch-app.log
+fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+fuente incluida: sistema-enviar-registros -> Saves/lylOS/enviar-registros.log (de lista interna)
+fuente incluida: sistema-spruce -> Saves/spruce/spruce.log (de lista interna)
+fuente sin archivo: Saves/DuckStationPrueba/prueba.log
+fuente duplicada (omitida): sistema-arranque -> Saves/lylOS/arranque.log
+fuente duplicada (omitida): sistema-lanzamientos -> Saves/lylOS/lanzamientos.log
+fuente duplicada (omitida): sistema-aplicaciones -> Saves/lylOS/app.log
+fuente duplicada (omitida): sistema-energia -> Saves/lylOS/energia.log
+fuente duplicada (omitida): sistema-ventilador -> Saves/lylOS/ventilador.log
+fuente duplicada (omitida): sistema-red -> Saves/lylOS/red.log
+fuente duplicada (omitida): sistema-red-error -> Saves/lylOS/red-error.log
+fuente duplicada (omitida): sistema-powerd-error -> Saves/lylOS/powerd-error.log
+fuente duplicada (omitida): sistema-tienda -> Saves/lylOS/tienda.log
+fuente duplicada (omitida): sistema-actualizacion -> Saves/lylOS/actualizacion.log
+fuente duplicada (omitida): sistema-usb-mtp -> Saves/lylOS/usb-mtp.log
+fuente duplicada (omitida): sistema-retroarch -> Saves/lylOS/retroarch.log
+fuente duplicada (omitida): sistema-retroarch-app -> Saves/lylOS/retroarch-app.log
+fuente duplicada (omitida): sistema-duckstation -> Saves/lylOS/duckstation/arranque.log
+fuente duplicada (omitida): sistema-enviar-registros -> Saves/lylOS/enviar-registros.log
+fuente duplicada (omitida): sistema-spruce -> Saves/spruce/spruce.log
+fuente duplicada (omitida): duckstation-prueba -> Saves/DuckStationPrueba/prueba.log
+fuente sin archivo: Saves/DuckStationActual2/prueba.log
+fuente incluida: Mupen64Plus -> Saves/Mupen64Plus/prueba.log (de manifiesto)
+fuente incluida: barrido -> Saves/lylOS/capas-info.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/tienda-error.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/usb-info.log (de barrido de Saves/lylOS)
+
+================================================================
+REGISTRO: Saves/lylOS/arranque.log
+================================================================
+[lylOS] 2027-01-02 02:30:22 regreso: el vigia de HOME de la app (pid 8897) recogido en 1s
+[lylOS] 2027-01-02 02:30:22 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 02:30:22 La aplicacion cerro: «EnviarRegistros» codigo 0 tras 13s
+[lylOS] 2027-01-02 02:30:22 regreso: la sesion de la aplicacion «EnviarRegistros» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 02:30:22 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6575)
+xmb: aviso del supervisor al volver: Registros enviados: registros/registros-2027-01-02-023009.txt
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (62,112,156) presentes
+xmb: rendimiento medido: 62.6 fps · 15.97 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+pantalla: powerd pidio el menu de energia; se muestra el panel
+pantalla: menu de energia: el usuario eligio «apagar»
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+[lylOS] 2027-01-02 02:50:44 === Arranque lylOS etapa 9 (paquete final hibrido: nacimiento SpruceOS, pantalla residente, red, aplicaciones y tienda) ===
+[lylOS] 2027-01-02 02:50:44 Firmware interno: 1.0.1
+[lylOS] 2027-01-02 02:50:44 Segundos desde el prendido al entrar el supervisor: 22.41
+[lylOS] 2027-01-02 02:50:45 Fabrica: trimui_scened ya corria (pid 1381)
+[lylOS] 2027-01-02 02:50:45 Fabrica: trimui_btmanager ya corria (pid 1413)
+[lylOS] 2027-01-02 02:50:45 Fabrica: hardwareservice ya corria (pid 1421)
+[lylOS] 2027-01-02 02:50:46 Prep pantalla: el modeset temprano de SpruceOS termino (codigo 0)
+[lylOS] 2027-01-02 02:50:46 Prep pantalla: tiempos del panel puestos a 60 Hz, como hace SpruceOS
+[lylOS] 2027-01-02 02:50:46 powerd iniciado (pid 6510)
+[lylOS] 2027-01-02 02:50:46 redd iniciado (pid 6513)
+[lylOS] 2027-01-02 02:50:46 ayudante de la tienda iniciado (pid 6519)
+[lylOS] 2027-01-02 02:50:46 Abriendo la pantalla de lylOS (residente desde la v1.5)
+xmb: raiz de la tarjeta: /mnt/sdcard/mmcblk1p1 (ejecutable: /mnt/sdcard/mmcblk1p1/lylOS/bin/pantalla-etapa8 | argumento: /mnt/SDCARD | directorio de trabajo: /tmp)
+xmb: OJO: el argumento de raiz (/mnt/SDCARD) no coincide con la del ejecutable (/mnt/sdcard/mmcblk1p1); se usa la del ejecutable
+xmb: versión instalada (lylOS/VERSION.txt): 1.20
+xmb: aplicaciones instaladas al arrancar: 6 (mas la Tienda)
+xmb: sistemas: tabla de /mnt/sdcard/mmcblk1p1/lylOS/sistemas.txt: 8 sistemas (8 de la casa + 0 de datos)
+xmb: escaneando la biblioteca con raiz: /mnt/sdcard/mmcblk1p1
+xmb: FBNeo: /mnt/sdcard/mmcblk1p1/Roms/FBNEO -> 53 juegos (firma -7224205187627112141, de cache, 54 entradas, 1 subcarpetas)
+xmb: NES: /mnt/sdcard/mmcblk1p1/Roms/NES -> 10 juegos (firma -731091755368415675, de cache, 11 entradas, 1 subcarpetas)
+xmb: SNES: /mnt/sdcard/mmcblk1p1/Roms/SNES -> 11 juegos (firma 4080464857727780424, de cache, 12 entradas, 1 subcarpetas)
+xmb: GBA: /mnt/sdcard/mmcblk1p1/Roms/GBA -> 18 juegos (firma 4241777664832836660, de cache, 19 entradas, 1 subcarpetas)
+xmb: PS: /mnt/sdcard/mmcblk1p1/Roms/PS -> 2 juegos (firma 4128507005326704194, de cache, 3 entradas, 1 subcarpetas)
+xmb: PSP: /mnt/sdcard/mmcblk1p1/Roms/PSP -> 69 juegos (firma 8847044141477376257, de cache, 69 entradas, 0 subcarpetas)
+xmb: NDS: /mnt/sdcard/mmcblk1p1/Roms/NDS -> 19 juegos (firma -7118204648167101762, de cache, 20 entradas, 1 subcarpetas)
+xmb: N64: /mnt/sdcard/mmcblk1p1/Roms/N64 -> 9 juegos (firma 5649260505573664741, de cache, 10 entradas, 1 subcarpetas)
+xmb: biblioteca FBNeo=53 NES=10 SNES=11 GBA=18 PS=2 PSP=69 NDS=19 N64=9 Musica=1 Fotos=1 | carga 560 ms (de cache: 10 listas, reescaneadas: 0)
+xmb: títulos de FBNeo cargados: 53
+xmb: posición restaurada tras el juego (columna 4, carpeta 7, renglón 3)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: tema del XMB: XMB Classic Blue (primario 0,18,189 · secundario 47,224,254)
+pantalla: tema elegido: Azul (de fábrica)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (63,113,156) presentes
+xmb: rendimiento medido: 59.5 fps · 16.79 ms/cuadro (GPU: Mali-G57)
+xmb: gameboot de «Mario Kart 64»
+xmb: lanzando «Mario Kart 64 (USA).z64» (N64) con app:Mupen64Plus — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 02:50:57 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 02:50:57 Lanzando «Mario Kart 64 (USA).z64» (N64) con app:Mupen64Plus
+[lylOS] 2027-01-02 02:50:57 APP: vigia de HOME armado=si (pid 8109); el detalle va en el registro de la app
+[lylOS] 2027-01-02 02:51:01 regreso: el vigia de HOME de la app (pid 8109) recogido en 1s
+[lylOS] 2027-01-02 02:51:01 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 02:51:01 El emulador cerro: «Mario Kart 64 (USA).z64» codigo 139 tras 4s
+[lylOS] 2027-01-02 02:51:01 regreso: la sesion de «Mario Kart 64 (USA).z64» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 02:51:01 residente: sesion terminada (codigo 139); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 139); recreando el video en el mismo proceso (pid 6539)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (67,114,157) presentes
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 59.2 fps · 16.89 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: instalar Mupen64Plus
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 02:51:12 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 02:51:12 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-02 02:51:12 APP: vigia de HOME armado=si (pid 8633); el detalle va en el registro de la app
+[lylOS] 2027-01-02 02:51:56 === Arranque lylOS etapa 9 (paquete final hibrido: nacimiento SpruceOS, pantalla residente, red, aplicaciones y tienda) ===
+[lylOS] 2027-01-02 02:51:56 Firmware interno: 1.0.1
+[lylOS] 2027-01-02 02:51:56 Segundos desde el prendido al entrar el supervisor: 22.61
+[lylOS] 2027-01-02 02:51:56 Fabrica: trimui_scened ya corria (pid 1390)
+[lylOS] 2027-01-02 02:51:56 Fabrica: trimui_btmanager ya corria (pid 1422)
+[lylOS] 2027-01-02 02:51:56 Fabrica: hardwareservice ya corria (pid 1430)
+[lylOS] 2027-01-02 02:51:57 Prep pantalla: el modeset temprano de SpruceOS termino (codigo 0)
+[lylOS] 2027-01-02 02:51:57 Prep pantalla: tiempos del panel puestos a 60 Hz, como hace SpruceOS
+[lylOS] 2027-01-02 02:51:57 powerd iniciado (pid 6428)
+[lylOS] 2027-01-02 02:51:57 redd iniciado (pid 6432)
+[lylOS] 2027-01-02 02:51:57 ayudante de la tienda iniciado (pid 6437)
+[lylOS] 2027-01-02 02:51:57 Abriendo la pantalla de lylOS (residente desde la v1.5)
+xmb: raiz de la tarjeta: /mnt/sdcard/mmcblk1p1 (ejecutable: /mnt/sdcard/mmcblk1p1/lylOS/bin/pantalla-etapa8 | argumento: /mnt/SDCARD | directorio de trabajo: /tmp)
+xmb: OJO: el argumento de raiz (/mnt/SDCARD) no coincide con la del ejecutable (/mnt/sdcard/mmcblk1p1); se usa la del ejecutable
+xmb: versión instalada (lylOS/VERSION.txt): 1.21
+xmb: aplicaciones instaladas al arrancar: 6 (mas la Tienda)
+xmb: sistemas: tabla de /mnt/sdcard/mmcblk1p1/lylOS/sistemas.txt: 8 sistemas (8 de la casa + 0 de datos)
+xmb: escaneando la biblioteca con raiz: /mnt/sdcard/mmcblk1p1
+xmb: FBNeo: /mnt/sdcard/mmcblk1p1/Roms/FBNEO -> 53 juegos (firma -7224205187627112141, de cache, 54 entradas, 1 subcarpetas)
+xmb: NES: /mnt/sdcard/mmcblk1p1/Roms/NES -> 10 juegos (firma -731091755368415675, de cache, 11 entradas, 1 subcarpetas)
+xmb: SNES: /mnt/sdcard/mmcblk1p1/Roms/SNES -> 11 juegos (firma 4080464857727780424, de cache, 12 entradas, 1 subcarpetas)
+xmb: GBA: /mnt/sdcard/mmcblk1p1/Roms/GBA -> 18 juegos (firma 4241777664832836660, de cache, 19 entradas, 1 subcarpetas)
+xmb: PS: /mnt/sdcard/mmcblk1p1/Roms/PS -> 2 juegos (firma 4128507005326704194, de cache, 3 entradas, 1 subcarpetas)
+xmb: PSP: /mnt/sdcard/mmcblk1p1/Roms/PSP -> 69 juegos (firma 8847044141477376257, de cache, 69 entradas, 0 subcarpetas)
+xmb: NDS: /mnt/sdcard/mmcblk1p1/Roms/NDS -> 19 juegos (firma -7118204648167101762, de cache, 20 entradas, 1 subcarpetas)
+xmb: N64: /mnt/sdcard/mmcblk1p1/Roms/N64 -> 9 juegos (firma 5649260505573664741, de cache, 10 entradas, 1 subcarpetas)
+xmb: biblioteca FBNeo=53 NES=10 SNES=11 GBA=18 PS=2 PSP=69 NDS=19 N64=9 Musica=1 Fotos=1 | carga 569 ms (de cache: 10 listas, reescaneadas: 0)
+xmb: títulos de FBNeo cargados: 53
+xmb: posición restaurada tras el juego (columna 4, carpeta 7, renglón 1)
+xmb: aviso del supervisor al volver: Actualización 1.21 descargada. La consola se reiniciará para aplicarla.
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: tema del XMB: XMB Classic Blue (primario 0,18,189 · secundario 47,224,254)
+pantalla: tema elegido: Azul (de fábrica)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (43,87,126) presentes
+xmb: rendimiento medido: 59.1 fps · 16.91 ms/cuadro (GPU: Mali-G57)
+xmb: gameboot de «Super Mario 64»
+xmb: rendimiento medido: 59.2 fps · 16.89 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando «Super Mario 64 (Europe) (En,Fr,De).z64» (N64) con app:Mupen64Plus — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 02:52:11 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 02:52:11 Lanzando «Super Mario 64 (Europe) (En,Fr,De).z64» (N64) con app:Mupen64Plus
+[lylOS] 2027-01-02 02:52:11 APP: vigia de HOME armado=si (pid 8084); el detalle va en el registro de la app
+[lylOS] 2027-01-02 02:53:46 regreso: el vigia de HOME de la app (pid 8084) recogido en 1s
+[lylOS] 2027-01-02 02:53:46 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 02:53:46 El emulador cerro: «Super Mario 64 (Europe) (En,Fr,De).z64» codigo 137 tras 95s
+[lylOS] 2027-01-02 02:53:46 regreso: la sesion de «Super Mario 64 (Europe) (En,Fr,De).z64» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 02:53:46 residente: sesion terminada (codigo 137); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 137); recreando el video en el mismo proceso (pid 6452)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (18,73,121) presentes
+xmb: rendimiento medido: 60.2 fps · 16.62 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «EnviarRegistros» (/mnt/sdcard/mmcblk1p1/App/EnviarRegistros) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 02:54:01 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 02:54:01 Lanzando la aplicacion «EnviarRegistros» (/mnt/SDCARD/App/EnviarRegistros)
+[lylOS] 2027-01-02 02:54:01 APP: vigia de HOME armado=si (pid 8618); el detalle va en el registro de la app
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos.log
+================================================================
+[lanzador] 2027-01-02 02:30:22 REGRESO tipo=APP app=«EnviarRegistros» codigo=0 duracion=13s
+[lanzador] 2027-01-02 02:50:57 LANZANDO juego=«Mario Kart 64 (USA).z64» sistema=N64 emulador=app:Mupen64Plus hora=02:50:57
+[lanzador] 2027-01-02 02:51:01 REGRESO juego=«Mario Kart 64 (USA).z64» sistema=N64 emulador=app:Mupen64Plus codigo=139 duracion=4s
+[lanzador] 2027-01-02 02:51:12 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=02:51:12
+[lanzador] 2027-01-02 02:52:11 LANZANDO juego=«Super Mario 64 (Europe) (En,Fr,De).z64» sistema=N64 emulador=app:Mupen64Plus hora=02:52:11
+[lanzador] 2027-01-02 02:53:46 REGRESO juego=«Super Mario 64 (Europe) (En,Fr,De).z64» sistema=N64 emulador=app:Mupen64Plus codigo=137 duracion=95s
+[lanzador] 2027-01-02 02:54:01 LANZANDO tipo=APP app=«EnviarRegistros» ruta=/mnt/SDCARD/App/EnviarRegistros hora=02:54:01
+
+
+================================================================
+REGISTRO: Saves/lylOS/app.log
+================================================================
+Registros enviados: registros/registros-2027-01-02-023009.txt
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+./launch.sh: line 78:  8167 Segmentation fault      ./mupen64plus --configdir "$SAVE_DIR" --datadir "$APP_DIR" --plugindir "$APP_DIR/plugins" --gfx "$APP_DIR/plugins/mupen64plus-video-GLideN64.so" --audio "$APP_DIR/plugins/mupen64plus-audio-sdl.so" --input "$APP_DIR/plugins/mupen64plus-input-sdl.so" --rsp "$APP_DIR/plugins/mupen64plus-rsp-hle.so" "$GAME" >> "$LOG" 2>&1
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+/mnt/SDCARD/App/ActualizarLylOS/actualizar.sh: line 360: /mnt/SDCARD/Saves/lylOS/actualizacion.zip.tmp: No such file or directory
+Actualización 1.21 descargada. La consola se reiniciará para aplicarla.
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+./launch.sh: line 80:  8145 Segmentation fault      $STDBUF ./mupen64plus --configdir "$SAVE_DIR" --datadir "$APP_DIR" --plugindir "$APP_DIR/plugins" --gfx "$_gfx" --audio "$APP_DIR/plugins/mupen64plus-audio-sdl.so" --input "$APP_DIR/plugins/mupen64plus-input-sdl.so" --rsp "$APP_DIR/plugins/mupen64plus-rsp-hle.so" "$GAME" >> "$LOG" 2>&1
+./launch.sh: line 80:  8196 Segmentation fault      $STDBUF ./mupen64plus --configdir "$SAVE_DIR" --datadir "$APP_DIR" --plugindir "$APP_DIR/plugins" --gfx "$_gfx" --audio "$APP_DIR/plugins/mupen64plus-audio-sdl.so" --input "$APP_DIR/plugins/mupen64plus-input-sdl.so" --rsp "$APP_DIR/plugins/mupen64plus-rsp-hle.so" "$GAME" >> "$LOG" 2>&1
+./launch.sh: line 80:  8264 Killed                  $STDBUF ./mupen64plus --configdir "$SAVE_DIR" --datadir "$APP_DIR" --plugindir "$APP_DIR/plugins" --gfx "$_gfx" --audio "$APP_DIR/plugins/mupen64plus-audio-sdl.so" --input "$APP_DIR/plugins/mupen64plus-input-sdl.so" --rsp "$APP_DIR/plugins/mupen64plus-rsp-hle.so" "$GAME" >> "$LOG" 2>&1
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+
+
+================================================================
+REGISTRO: Saves/lylOS/energia.log
+================================================================
+[powerd] 2027-01-02 02:30:46 Menu de energia pedido a la pantalla (mantener POWER con el XMB vivo)
+[powerd] 2027-01-02 02:30:47 Menu de energia: la pantalla eligio «apagar»
+[powerd] 2027-01-02 02:30:47 Apagado (encendido mantenido)
+[powerd] 2027-01-02 02:50:46 === powerd de lylOS iniciado (etapa 4 v1.1) ===
+[powerd] 2027-01-02 02:50:46 Registros: energia=/mnt/SDCARD/Saves/lylOS/energia.log ventilador=/mnt/SDCARD/Saves/lylOS/ventilador.log
+[powerd] 2027-01-02 02:50:46 Ajustes restaurados: volumen=0 brillo=7 ventilador=alto
+[powerd] 2027-01-02 02:50:46 Bateria al iniciar: 100% (Discharging)
+[powerd] 2027-01-02 02:50:46 Ventilador: seccion iniciada y estado publicado en /tmp/lylos_ventilador
+[powerd] 2027-01-02 02:50:46 Boton de encendido (axp2202-pek): apropiacion exclusiva activada; ningun otro proceso recibira sus eventos
+[powerd] 2027-01-02 02:50:46 Dispositivos de entrada abiertos: 4
+[powerd] 2027-01-02 02:50:46 Audifonos al iniciar: no; altavoz encendido
+[powerd] 2027-01-02 02:51:26 Reinicio tras USB: peticion de la pantalla; se espera su decision
+[powerd] 2027-01-02 02:51:26 Reinicio tras USB: la pantalla eligio «reiniciar»
+[powerd] 2027-01-02 02:51:26 Reinicio (elegido en el menu de energia)
+[powerd] 2027-01-02 02:51:57 === powerd de lylOS iniciado (etapa 4 v1.1) ===
+[powerd] 2027-01-02 02:51:57 Registros: energia=/mnt/SDCARD/Saves/lylOS/energia.log ventilador=/mnt/SDCARD/Saves/lylOS/ventilador.log
+[powerd] 2027-01-02 02:51:57 Ajustes restaurados: volumen=0 brillo=7 ventilador=alto
+[powerd] 2027-01-02 02:51:57 Bateria al iniciar: 98% (Discharging)
+[powerd] 2027-01-02 02:51:57 Ventilador: seccion iniciada y estado publicado en /tmp/lylos_ventilador
+[powerd] 2027-01-02 02:51:57 Boton de encendido (axp2202-pek): apropiacion exclusiva activada; ningun otro proceso recibira sus eventos
+[powerd] 2027-01-02 02:51:57 Dispositivos de entrada abiertos: 4
+[powerd] 2027-01-02 02:51:57 Audifonos al iniciar: no; altavoz encendido
+
+
+================================================================
+REGISTRO: Saves/lylOS/ventilador.log
+================================================================
+[fand] 2027-01-02 02:50:46 === Control del ventilador iniciado (etapa 4 v1.1) ===
+[fand] 2027-01-02 02:50:46 Perfil guardado: alto
+[fand] 2027-01-02 02:50:46 Curva automatica: <40:0 40:8 45:13 50:19 55:25 >=60:31 (bajada con histeresis de 3 C)
+[fand] 2027-01-02 02:50:46 Tope de fabrica: nodo user_max_state no presente (glob rc=3; firmware sin capa)
+[fand] 2027-01-02 02:50:46 Arranque: nivel 0/31; temperatura 34 C (zonas 34/34/33)
+[fand] 2027-01-02 02:50:46 Estado inicial publicado en /tmp/lylos_ventilador
+[fand] 2027-01-02 02:50:46 Ventilador: 31/31 (perfil fijo, temp 34 C)
+[fand] 2027-01-02 02:51:57 === Control del ventilador iniciado (etapa 4 v1.1) ===
+[fand] 2027-01-02 02:51:57 Perfil guardado: alto
+[fand] 2027-01-02 02:51:57 Curva automatica: <40:0 40:8 45:13 50:19 55:25 >=60:31 (bajada con histeresis de 3 C)
+[fand] 2027-01-02 02:51:57 Tope de fabrica: nodo user_max_state no presente (glob rc=3; firmware sin capa)
+[fand] 2027-01-02 02:51:57 Arranque: nivel 0/31; temperatura 40 C (zonas 39/40/38)
+[fand] 2027-01-02 02:51:57 Estado inicial publicado en /tmp/lylos_ventilador
+[fand] 2027-01-02 02:51:57 Ventilador: 31/31 (perfil fijo, temp 40 C)
+
+
+================================================================
+REGISTRO: Saves/lylOS/red.log
+================================================================
+2027-01-02 02:50:46 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 02:50:46 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 02:50:46 supplicant nuestro en marcha (pid 6663), ctrl propio en /var/run/lylos_wpa
+2027-01-02 02:50:46 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 02:50:48 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 02:50:48 pidiendo la IP con udhcpc
+2027-01-02 02:50:48 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 02:50:48 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 02:50:50 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 02:50:52 el supplicant (pid 6663) ya no existe: murio tras 6320 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 02:50:52 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 02:50:52 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 02:50:59 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 02:50:59 supplicant nuestro en marcha (pid 8179), ctrl propio en /var/run/lylos_wpa
+2027-01-02 02:50:59 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 02:51:01 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 02:51:01 pidiendo la IP con udhcpc
+2027-01-02 02:51:01 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 02:51:01 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 02:51:57 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 02:51:57 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 02:51:57 supplicant nuestro en marcha (pid 6573), ctrl propio en /var/run/lylos_wpa
+2027-01-02 02:51:57 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 02:51:59 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 02:51:59 pidiendo la IP con udhcpc
+2027-01-02 02:51:59 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 02:51:59 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 02:52:01 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 02:52:03 el supplicant (pid 6573) ya no existe: murio tras 6339 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 02:52:03 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 02:52:03 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 02:52:10 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 02:52:10 supplicant nuestro en marcha (pid 7935), ctrl propio en /var/run/lylos_wpa
+2027-01-02 02:52:10 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 02:52:12 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 02:52:12 pidiendo la IP con udhcpc
+2027-01-02 02:52:12 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 02:52:12 conectado: red=Dormitorio ip=192.168.3.84
+
+
+================================================================
+REGISTRO: Saves/lylOS/red-error.log
+================================================================
+2027-01-02 02:50:46 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 02:50:46 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 02:50:46 supplicant nuestro en marcha (pid 6663), ctrl propio en /var/run/lylos_wpa
+2027-01-02 02:50:46 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 02:50:48 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 02:50:48 pidiendo la IP con udhcpc
+2027-01-02 02:50:48 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 02:50:48 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 02:50:50 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 02:50:52 el supplicant (pid 6663) ya no existe: murio tras 6320 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 02:50:52 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 02:50:52 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 02:50:59 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 02:50:59 supplicant nuestro en marcha (pid 8179), ctrl propio en /var/run/lylos_wpa
+2027-01-02 02:50:59 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 02:51:01 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 02:51:01 pidiendo la IP con udhcpc
+2027-01-02 02:51:01 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 02:51:01 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 02:51:57 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 02:51:57 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 02:51:57 supplicant nuestro en marcha (pid 6573), ctrl propio en /var/run/lylos_wpa
+2027-01-02 02:51:57 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 02:51:59 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 02:51:59 pidiendo la IP con udhcpc
+2027-01-02 02:51:59 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 02:51:59 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 02:52:01 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 02:52:03 el supplicant (pid 6573) ya no existe: murio tras 6339 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 02:52:03 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 02:52:03 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 02:52:10 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 02:52:10 supplicant nuestro en marcha (pid 7935), ctrl propio en /var/run/lylos_wpa
+2027-01-02 02:52:10 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 02:52:12 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 02:52:12 pidiendo la IP con udhcpc
+2027-01-02 02:52:12 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 02:52:12 conectado: red=Dormitorio ip=192.168.3.84
+
+
+================================================================
+REGISTRO: Saves/lylOS/powerd-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda.log
+================================================================
+[tienda] 2027-01-02 02:50:49 ayudante de la tienda iniciado (catalogo: https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json)
+[tienda] 2027-01-02 02:51:05 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 02:51:05 catalogo: actualizado (1911 bytes)
+[tienda] 2027-01-02 02:51:08 instalar Mupen64Plus: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/Mupen64Plus.zip
+[tienda] 2027-01-02 02:51:09 manifiesto: retiradas las fuentes anotadas por «Mupen64Plus»
+[tienda] 2027-01-02 02:51:10 manifiesto: agregada la fuente «Mupen64Plus» (Saves/Mupen64Plus/prueba.log)
+[tienda] 2027-01-02 02:51:10 registro: instalada «Mupen64Plus» en su version «1.1»
+[tienda] 2027-01-02 02:51:10 instalar Mupen64Plus: instalada en App/Mupen64Plus
+[tienda] 2027-01-02 02:52:00 ayudante de la tienda iniciado (catalogo: https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json)
+
+
+================================================================
+REGISTRO: Saves/lylOS/actualizacion.log
+================================================================
+[actualizar] 2027-01-02 02:51:12 version instalada: 1.20; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-02 02:51:12 pantalla de actualizacion activa (pid 8654)
+[actualizar] 2027-01-02 02:51:12 hay version nueva (1.20 -> 1.21); esperando la decision en pantalla
+[pantalla-actualizar] estado: modo=pregunta «» / «» progreso=-1
+[pantalla-actualizar] el dueño dijo SI; decision escrita
+[actualizar] 2027-01-02 02:51:21 el dueño acepto actualizar a 1.21
+[actualizar] 2027-01-02 02:51:21 actualizacion disponible: 1.20 -> 1.21; descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.21.zip
+[pantalla-actualizar] estado: modo=descargando «Descargando la actualización 1.21» / «Descargado: 0 B de 639 KB» progreso=0
+[pantalla-actualizar] estado: modo=descargando «Verificando el paquete» / «Comprobando que lo descargado es íntegro» progreso=-1
+[actualizar] 2027-01-02 02:51:22 SHA-256 verificado
+[actualizar] 2027-01-02 02:51:22 actualizacion 1.21 descargada y verificada; se ordena el reinicio para aplicarla
+[actualizar] 2027-01-02 02:51:22 Actualización 1.21 descargada. La consola se reiniciará para aplicarla.
+[pantalla-actualizar] estado: modo=final «Actualización 1.21 descargada» / «La consola se reiniciará para aplicarla» progreso=-1
+[actualizar] 2027-01-02 02:51:26 reinicio ordenado a powerd por su canal (peticion + comando «reiniciar»)
+
+
+================================================================
+REGISTRO: Saves/lylOS/enviar-registros.log
+================================================================
+[enviar-registros] 2027-01-02 02:30:18 envio confirmado: registros/registros-2027-01-02-023009.txt (HTTP 201)
+[enviar-registros] limpieza tras ese envio: 14 vaciados, 1 borrados, 205882 bytes en total
+[enviar-registros]   borrado: Saves/DuckStationActual2/prueba.log (179518 bytes)
+[enviar-registros]   vaciado: Saves/Mupen64Plus/prueba.log (4014 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/app.log (454 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/arranque.log (7947 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/capas-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/energia.log (1157 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos.log (218 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red-error.log (3495 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red.log (3495 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda.log (1443 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/usb-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/ventilador.log (581 bytes)
+[enviar-registros]   vaciado: Saves/spruce/spruce.log (3560 bytes)
+[enviar-registros] 2027-01-02 02:30:18 limpieza hecha: 14 vaciados, 1 borrados, 205882 bytes; el siguiente paquete empieza fresco
+[enviar-registros] 2027-01-02 02:30:18 Registros enviados: registros/registros-2027-01-02-023009.txt
+[pantalla-enviar] estado final en pantalla: «Registros enviados: registros/registros-2027-01-02-023009.txt»
+[pantalla-enviar] fin de la espera; se suelta la pantalla
+[pantalla-enviar] pantalla soltada y cerrada
+[enviar-registros] 2027-01-02 02:54:01 inicio (version local: 1.21)
+[enviar-registros] 2027-01-02 02:54:01 pantalla de espera lanzada (pid 8640)
+[enviar-registros] 2027-01-02 02:54:01 incluido: Saves/lylOS/arranque.log (12465 bytes)
+[enviar-registros] 2027-01-02 02:54:01 fuentes: fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+[enviar-registros] 2027-01-02 02:54:01 incluido: Saves/lylOS/lanzamientos.log (889 bytes)
+[enviar-registros] 2027-01-02 02:54:01 fuentes: fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+[enviar-registros] 2027-01-02 02:54:01 incluido: Saves/lylOS/app.log (3223 bytes)
+[enviar-registros] 2027-01-02 02:54:01 fuentes: fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+[enviar-registros] 2027-01-02 02:54:02 incluido: Saves/lylOS/energia.log (1959 bytes)
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+[enviar-registros] 2027-01-02 02:54:02 incluido: Saves/lylOS/ventilador.log (1162 bytes)
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+[enviar-registros] 2027-01-02 02:54:02 incluido: Saves/lylOS/red.log (3466 bytes)
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+[enviar-registros] 2027-01-02 02:54:02 incluido: Saves/lylOS/red-error.log (3466 bytes)
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+[enviar-registros] 2027-01-02 02:54:02 incluido: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+[pantalla-enviar] SDL iniciado, video=KMSDRM
+[enviar-registros] 2027-01-02 02:54:02 incluido: Saves/lylOS/tienda.log (990 bytes)
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-enviar] renderer: opengles2
+[pantalla-enviar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-enviar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-enviar] pantalla lista: estado=/tmp/lylos-enviar-registros/estado.txt
+[enviar-registros] 2027-01-02 02:54:02 incluido: Saves/lylOS/actualizacion.log (2119 bytes)
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente incluida: sistema-actualizacion -> Saves/lylOS/actualizacion.log (de lista interna)
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente sin archivo: Saves/lylOS/usb-mtp.log
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente sin archivo: Saves/lylOS/retroarch.log
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente sin archivo: Saves/lylOS/retroarch-app.log
+[enviar-registros] 2027-01-02 02:54:02 fuentes: fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+
+
+================================================================
+REGISTRO: Saves/spruce/spruce.log
+================================================================
+2027-01-02 02:51:40 - ---------Starting up---------
+2027-01-02 02:51:40 - Performing read-only check
+2027-01-02 02:51:40 - mount line for SD card: /dev/mmcblk1p1 on /mnt/sdcard/mmcblk1p1 type vfat (rw,noatime,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=utf8,shortname=mixed,errors=continue)
+2027-01-02 02:51:40 - SD card does not appear to be read only
+2027-01-02 02:51:41 - DS firmware boot entries that exist and will be shown: BootMenu.nds, BootMenuDSi.nds
+2027-01-02 02:51:41 - set_performance called
+2027-01-02 02:51:41 - Setting cores online: 4567
+2027-01-02 02:51:41 - CPU Mode now locked to PERFORMANCE: 4567 @ 1992000
+2027-01-02 02:51:41 - Panel timing set to 60 Hz
+2027-01-02 02:51:41 - Started /mnt/SDCARD/spruce/smartpros/inputd/trimui_inputd
+2027-01-02 02:51:41 - Started ./trimui_scened
+2027-01-02 02:51:41 - Started ./trimui_btmanager
+2027-01-02 02:51:41 - Started ./hardwareservice
+2027-01-02 02:51:41 - Mounted a tmpfs at /dev/shm (stock firmware had none)
+2027-01-02 02:51:41 - apply-switch-action: switch action cleared (selected '')
+2027-01-02 02:51:41 - json: can't update /mnt/SDCARD/App/-FirmwareUpdate-/config.json: no such file
+2027-01-02 02:51:41 - Auto Resume skipped (no save_active flag)
+2027-01-02 02:51:41 - Launching common startup watchdogs
+2027-01-02 02:51:41 - json: can't update /mnt/SDCARD/App/-Updater/config.json: no such file
+2027-01-02 02:51:41 - Selected boot action is .
+2027-01-02 02:51:41 - No update file found; hiding Updater app
+2027-01-02 02:51:41 - Starting main loop
+2027-01-02 02:51:41 - NACIMIENTO-SPRUCE: principal.sh copiado a la RAM; se sigue desde ahi
+2027-01-02 02:51:41 - NACIMIENTO-SPRUCE: ACTUALIZACION: aplicando el paquete descargado por Actualizar lylOS
+2027-01-02 02:51:41 - No swapfile requested by user settings.
+2027-01-02 02:51:41 - wifi_watchdog.sh: started
+2027-01-02 02:51:41 - power_button_watchdog.sh: Started up.
+2027-01-02 02:51:41 - menubutton_watchdog.sh: Started up.
+2027-01-02 02:51:41 - ZRAM enabled: 504864768 bytes
+2027-01-02 02:51:41 - power_button_watchdog.sh: Monitoring power button events on /dev/input/event2
+2027-01-02 02:51:41 - volume_sync_watchdog.sh: Started up.
+2027-01-02 02:51:42 - NACIMIENTO-SPRUCE: ACTUALIZACION APLICADA
+2027-01-02 02:51:42 - NACIMIENTO-SPRUCE: principal.sh sustituido por el traspaso a lylOS; apagando los vigilantes de SpruceOS
+2027-01-02 02:51:42 - NACIMIENTO-SPRUCE: detenido: menubutton_watchdog (pid 1630)
+2027-01-02 02:51:42 - NACIMIENTO-SPRUCE: detenido: menubutton_watchdog (pid 1692)
+2027-01-02 02:51:43 - bluetooth.sh: off
+2027-01-02 02:51:43 - NACIMIENTO-SPRUCE: detenido: battery_level_watchdog (pid 1632)
+2027-01-02 02:51:45 - NACIMIENTO-SPRUCE: detenido: power_button_watchdog (pid 1633)
+2027-01-02 02:51:46 - NACIMIENTO-SPRUCE: detenido: buttons_watchdog (pid 1634)
+2027-01-02 02:51:46 - NACIMIENTO-SPRUCE: detenido: buttons_watchdog (pid 1733)
+2027-01-02 02:51:47 - NACIMIENTO-SPRUCE: detenido: wifi_watchdog (pid 1644)
+2027-01-02 02:51:48 - NACIMIENTO-SPRUCE: detenido: volume_sync_watchdog (pid 1700)
+2027-01-02 02:51:48 - NACIMIENTO-SPRUCE: detenido: volume_sync_watchdog (pid 1739)
+2027-01-02 02:51:53 - NACIMIENTO-SPRUCE: detenido: inotifywait (pid 1738)
+2027-01-02 02:51:55 - NACIMIENTO-SPRUCE: traspaso: exec al supervisor de lylOS (LYLOS_NACIMIENTO_SPRUCE=1)
+2027-01-02 02:52:01 - Starting WiFi and RAOfflineProxy (no first frame after 20 s)
+2027-01-02 02:52:01 - RAOfflineProxy: stop-proxy failed: 
+2027-01-02 02:52:01 - Performing read-only check
+2027-01-02 02:52:01 - mount line for SD card: /dev/mmcblk1p1 on /mnt/sdcard/mmcblk1p1 type vfat (rw,noatime,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=utf8,shortname=mixed,errors=continue)
+2027-01-02 02:52:01 - WiFi turned off
+2027-01-02 02:52:01 - Missing device_wifi_power_off function
+2027-01-02 02:52:01 - SD card does not appear to be read only
+2027-01-02 02:52:01 - Update Check: Current version: 4.7.1
+2027-01-02 02:52:14 - Update Check: Comparing versions: 4.7.0 vs 4.7.1
+2027-01-02 02:52:14 - Update Check: Current version is up to date
+
+
+================================================================
+REGISTRO: Saves/Mupen64Plus/prueba.log
+================================================================
+=== arranque Mupen64Plus 2.6.0 + GLideN64 4.0 Sat Jan  2 02:50:57 UTC 2027 ===
+[mupen] /sys/devices/system/cpu/cpufreq/policy0/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpufreq/policy4/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu7/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/class/devfreq/1800000.gpu/governor: performance -> performance
+[mupen] /sys/class/devfreq/3120000.dmcfreq/governor: performance -> performance
+[vigia-mando] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] 1 fuente(s) con SELECT+START; esperando el combo (ambos mantenidos 400 ms)
+codigo de salida: 139
+=== arranque Mupen64Plus 2.6.0 (v1.1, cascada) Sat Jan  2 02:52:11 UTC 2027 ===
+[mupen] /sys/devices/system/cpu/cpufreq/policy0/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpufreq/policy4/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu7/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/class/devfreq/1800000.gpu/governor: performance -> performance
+[mupen] /sys/class/devfreq/3120000.dmcfreq/governor: performance -> performance
+--- intento: video=mupen64plus-video-GLideN64.so sdl=sistema ---
+[vigia-mando] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] 1 fuente(s) con SELECT+START; esperando el combo (ambos mantenidos 400 ms)
+[mupen] intento fallido (codigo 139)
+--- intento: video=mupen64plus-video-GLideN64.so sdl=empacada ---
+[vigia-mando] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] 1 fuente(s) con SELECT+START; esperando el combo (ambos mantenidos 400 ms)
+[mupen] intento fallido (codigo 139)
+--- intento: video=mupen64plus-video-rice.so sdl=sistema ---
+[vigia-mando] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] 1 fuente(s) con SELECT+START; esperando el combo (ambos mantenidos 400 ms)
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+[mupen] combo bueno: Rice:sistema (queda recordado)
+codigo de salida: 137
+
+
+================================================================
+REGISTRO: Saves/lylOS/capas-info.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-info.log
+================================================================
+
