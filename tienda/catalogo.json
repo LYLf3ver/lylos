@@ -42,9 +42,9 @@
   {
     "id": "BootLogo",
     "nombre": "Boot Logo",
-    "descripcion": "Pone el logo de lylOS al encender la consola, por la ruta verificada de la app de SpruceOS para esta misma consola, con respaldo del original y verificación completa. También instala tu imagen si la dejas como BMP en App/BootLogo.",
-    "version": "1.0",
+    "descripcion": "Elige el logo de arranque VIENDO: abre su pantalla con una galería de 10 imágenes sobre fondo negro (PSP, lylOS, PlayStation, el monograma de PS1, TRIMUI, Smart Pro S, SpruceOS, PortalOS, un mando y las olas del XMB) en vista previa a pantalla completa; ←/→ cambia, A instala la que se ve, HOME sale sin cambiar. Tu imagen en App/BootLogo va primero como «Tu imagen». Instalación por la ruta verificada de SpruceOS para esta consola, con respaldo del original y verificación byte a byte.",
+    "version": "1.1",
     "url": "https://github.com/LYLf3ver/lylos/raw/main/tienda/BootLogo.zip",
-    "tamano": 65416
+    "tamano": 515730
   }
 ]
