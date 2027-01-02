@@ -24,11 +24,11 @@
     "version": "1.3"
   },
   {
-    "descripcion": "Emulador de Nintendo 64 independiente: Mupen64Plus 2.6.0 con GLideN64 4.0 (y Rice de repuesto). v1.1: cascada de arranque — prueba combinaciones de video y SDL hasta que una levanta, la recuerda, y anota en su registro en qué librería muere cada intento.",
+    "descripcion": "Emulador de Nintendo 64 independiente: Mupen64Plus 2.6.0 con GLideN64 4.0 (y Rice de repuesto). v1.2: orden nuevo de la cascada (Rice con la SDL empacada primero, la combinación que faltaba por probar), la salida del emulador se captura por PTY (correr.py) para que sus mensajes queden en el registro aunque caiga, y el dmesg se anota en cada caída — incluida una sesión buena muerta por señal, por si fue el OOM.",
     "id": "Mupen64Plus",
     "nombre": "Mupen64Plus (N64)",
-    "tamano": 4847987,
+    "tamano": 4851137,
     "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/Mupen64Plus.zip",
-    "version": "1.1"
+    "version": "1.2"
   }
 ]
