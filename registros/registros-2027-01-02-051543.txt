@@ -1,0 +1,230 @@
+lylOS — paquete de registros
+Fecha: 2027-01-02 05:15:43
+Version de lylOS: 1.23
+Archivo en el repo: registros/registros-2027-01-02-051543.txt
+Manifiesto de fuentes: Saves/lylOS/registros-fuentes.txt
+
+================================================================
+RESUMEN DE FUENTES
+================================================================
+fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+fuente sin archivo: Saves/lylOS/actualizacion.log
+fuente sin archivo: Saves/lylOS/usb-mtp.log
+fuente sin archivo: Saves/lylOS/retroarch.log
+fuente sin archivo: Saves/lylOS/retroarch-app.log
+fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+fuente incluida: sistema-enviar-registros -> Saves/lylOS/enviar-registros.log (de lista interna)
+fuente incluida: sistema-spruce -> Saves/spruce/spruce.log (de lista interna)
+fuente sin archivo: Saves/DuckStationPrueba/prueba.log
+fuente duplicada (omitida): sistema-arranque -> Saves/lylOS/arranque.log
+fuente duplicada (omitida): sistema-lanzamientos -> Saves/lylOS/lanzamientos.log
+fuente duplicada (omitida): sistema-aplicaciones -> Saves/lylOS/app.log
+fuente duplicada (omitida): sistema-energia -> Saves/lylOS/energia.log
+fuente duplicada (omitida): sistema-ventilador -> Saves/lylOS/ventilador.log
+fuente duplicada (omitida): sistema-red -> Saves/lylOS/red.log
+fuente duplicada (omitida): sistema-red-error -> Saves/lylOS/red-error.log
+fuente duplicada (omitida): sistema-powerd-error -> Saves/lylOS/powerd-error.log
+fuente duplicada (omitida): sistema-tienda -> Saves/lylOS/tienda.log
+fuente duplicada (omitida): sistema-actualizacion -> Saves/lylOS/actualizacion.log
+fuente duplicada (omitida): sistema-usb-mtp -> Saves/lylOS/usb-mtp.log
+fuente duplicada (omitida): sistema-retroarch -> Saves/lylOS/retroarch.log
+fuente duplicada (omitida): sistema-retroarch-app -> Saves/lylOS/retroarch-app.log
+fuente duplicada (omitida): sistema-duckstation -> Saves/lylOS/duckstation/arranque.log
+fuente duplicada (omitida): sistema-enviar-registros -> Saves/lylOS/enviar-registros.log
+fuente duplicada (omitida): sistema-spruce -> Saves/spruce/spruce.log
+fuente duplicada (omitida): duckstation-prueba -> Saves/DuckStationPrueba/prueba.log
+fuente sin archivo: Saves/DuckStationActual2/prueba.log
+fuente incluida: Mupen64Plus -> Saves/Mupen64Plus/prueba.log (de manifiesto)
+fuente incluida: ProbadorBotones -> Saves/ProbadorBotones/prueba.log (de manifiesto)
+fuente incluida: BootLogo -> Saves/BootLogo/prueba.log (de manifiesto)
+fuente incluida: barrido -> Saves/lylOS/capas-info.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/lanzamientos-emu.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/tienda-error.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/usb-info.log (de barrido de Saves/lylOS)
+
+================================================================
+REGISTRO: Saves/lylOS/arranque.log
+================================================================
+[lylOS] 2027-01-02 05:14:53 regreso: el vigia de HOME de la app (pid 13376) recogido en 1s
+[lylOS] 2027-01-02 05:14:53 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 05:14:53 La aplicacion cerro: «EnviarRegistros» codigo 0 tras 7s
+[lylOS] 2027-01-02 05:14:53 regreso: la sesion de la aplicacion «EnviarRegistros» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 05:14:53 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6580)
+xmb: aviso del supervisor al volver: Registros enviados: registros/registros-2027-01-02-051446.txt
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6580)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (72,118,157) presentes
+xmb: rendimiento medido: 59.6 fps · 16.79 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «EnviarRegistros» (/mnt/sdcard/mmcblk1p1/App/EnviarRegistros) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 05:15:43 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 05:15:43 Lanzando la aplicacion «EnviarRegistros» (/mnt/SDCARD/App/EnviarRegistros)
+[lylOS] 2027-01-02 05:15:43 APP: vigia de HOME armado=si (pid 14254); el detalle va en el registro de la app
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos.log
+================================================================
+[lanzador] 2027-01-02 05:14:53 REGRESO tipo=APP app=«EnviarRegistros» codigo=0 duracion=7s
+[lanzador] 2027-01-02 05:15:43 LANZANDO tipo=APP app=«EnviarRegistros» ruta=/mnt/SDCARD/App/EnviarRegistros hora=05:15:43
+
+
+================================================================
+REGISTRO: Saves/lylOS/app.log
+================================================================
+Registros enviados: registros/registros-2027-01-02-051446.txt
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+
+
+================================================================
+REGISTRO: Saves/lylOS/energia.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/ventilador.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/red.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/red-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/powerd-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/enviar-registros.log
+================================================================
+[enviar-registros] 2027-01-02 05:14:49 envio confirmado: registros/registros-2027-01-02-051446.txt (HTTP 201)
+[enviar-registros] limpieza tras ese envio: 17 vaciados, 0 borrados, 8302 bytes en total
+[enviar-registros]   vaciado: Saves/BootLogo/prueba.log (1040 bytes)
+[enviar-registros]   vaciado: Saves/Mupen64Plus/prueba.log (0 bytes)
+[enviar-registros]   vaciado: Saves/ProbadorBotones/prueba.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/app.log (1073 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/arranque.log (5113 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/capas-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/energia.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos-emu.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos.log (415 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda.log (661 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/usb-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/ventilador.log (0 bytes)
+[enviar-registros]   vaciado: Saves/spruce/spruce.log (0 bytes)
+[enviar-registros] 2027-01-02 05:14:49 limpieza hecha: 17 vaciados, 0 borrados, 8302 bytes; el siguiente paquete empieza fresco
+[enviar-registros] 2027-01-02 05:14:49 Registros enviados: registros/registros-2027-01-02-051446.txt
+[pantalla-enviar] estado final en pantalla: «Registros enviados: registros/registros-2027-01-02-051446.txt»
+[pantalla-enviar] fin de la espera; se suelta la pantalla
+[pantalla-enviar] pantalla soltada y cerrada
+[enviar-registros] 2027-01-02 05:15:43 inicio (version local: 1.23)
+[enviar-registros] 2027-01-02 05:15:43 pantalla de espera lanzada (pid 14276)
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/arranque.log (2229 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+[pantalla-enviar] SDL iniciado, video=KMSDRM
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/lanzamientos.log (217 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-enviar] renderer: opengles2
+[pantalla-enviar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-enviar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-enviar] pantalla lista: estado=/tmp/lylos-enviar-registros/estado.txt
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/app.log (454 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/energia.log (0 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/ventilador.log (0 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/red.log (0 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/red-error.log (0 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+[enviar-registros] 2027-01-02 05:15:43 incluido: Saves/lylOS/tienda.log (0 bytes)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente sin archivo: Saves/lylOS/actualizacion.log
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente sin archivo: Saves/lylOS/usb-mtp.log
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente sin archivo: Saves/lylOS/retroarch.log
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente sin archivo: Saves/lylOS/retroarch-app.log
+[enviar-registros] 2027-01-02 05:15:43 fuentes: fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+
+
+================================================================
+REGISTRO: Saves/spruce/spruce.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/Mupen64Plus/prueba.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/ProbadorBotones/prueba.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/BootLogo/prueba.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/capas-info.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos-emu.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-info.log
+================================================================
+
