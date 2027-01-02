@@ -1,9 +1,7 @@
-VERSION=1.25
-PAQUETE=lylos-1.25.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.25.zip
-SHA256=018a6075b2b545b41b74ac6bbb1c560e1c598d72f8c1576de11244c5f613cab8
-CAMBIO=El brillo y el volumen de Ajustes ya se aplican de verdad: powerd ahora lee las órdenes de la pantalla, y el botón físico de volumen sigue desde el valor nuevo, no desde uno viejo
-CAMBIO=El Wi-Fi tras reiniciar se cura solo: la revalidación que ya corría al despertar ahora corre también al arrancar, y cualquier desconexión estando «conectado» dispara la misma curación
-CAMBIO=El reloj se pone en hora solo cada vez que el Wi-Fi conecta (la consola vivía unas 6 horas adelantada)
-CAMBIO=Nueva página «Luces de los sticks» en Ajustes: encendidas o apagadas, color (los colores de los temas), brillo y efecto, todo aplicado al momento y guardado
-CAMBIO=El botón MENU por fin abre el menú rápido: la pantalla ya escucha el botón físico del mando, que era el camino que faltaba
+VERSION=1.26
+PAQUETE=lylos-1.26.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.26.zip
+SHA256=88195ae9d5bdfd75c8112e62552434400f661f19f835c4ab38b4a183d0b7492b
+CAMBIO=Las luces de los sticks, segunda vuelta: los ciclos del efecto van a -1, el «sin fin» probado de SpruceOS (con 0 el driver no corría ciclos, y Respiración, Subida y Parpadeo nunca se movían)
+CAMBIO=El brillo de las luces sube de verdad: la escala pasa de nivel×6 con tope 60 (el porcentaje prestado de PortalOS) a nivel×10, y el 10/10 ahora escribe 100
+CAMBIO=powerd ya no escribe los nodos de las luces a ciegas: tras cada aplicación los lee de vuelta y los anota en el registro de energía («Luces verificadas»), y al arrancar anota una vez el estado que el nacimiento dejó en los nodos
