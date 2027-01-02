@@ -1,0 +1,1943 @@
+lylOS — paquete de registros
+Fecha: 2027-01-02 04:09:55
+Version de lylOS: 1.21
+Archivo en el repo: registros/registros-2027-01-02-040955.txt
+Manifiesto de fuentes: Saves/lylOS/registros-fuentes.txt
+
+================================================================
+RESUMEN DE FUENTES
+================================================================
+fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+fuente incluida: sistema-actualizacion -> Saves/lylOS/actualizacion.log (de lista interna)
+fuente sin archivo: Saves/lylOS/usb-mtp.log
+fuente sin archivo: Saves/lylOS/retroarch.log
+fuente sin archivo: Saves/lylOS/retroarch-app.log
+fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+fuente incluida: sistema-enviar-registros -> Saves/lylOS/enviar-registros.log (de lista interna)
+fuente incluida: sistema-spruce -> Saves/spruce/spruce.log (de lista interna)
+fuente sin archivo: Saves/DuckStationPrueba/prueba.log
+fuente duplicada (omitida): sistema-arranque -> Saves/lylOS/arranque.log
+fuente duplicada (omitida): sistema-lanzamientos -> Saves/lylOS/lanzamientos.log
+fuente duplicada (omitida): sistema-aplicaciones -> Saves/lylOS/app.log
+fuente duplicada (omitida): sistema-energia -> Saves/lylOS/energia.log
+fuente duplicada (omitida): sistema-ventilador -> Saves/lylOS/ventilador.log
+fuente duplicada (omitida): sistema-red -> Saves/lylOS/red.log
+fuente duplicada (omitida): sistema-red-error -> Saves/lylOS/red-error.log
+fuente duplicada (omitida): sistema-powerd-error -> Saves/lylOS/powerd-error.log
+fuente duplicada (omitida): sistema-tienda -> Saves/lylOS/tienda.log
+fuente duplicada (omitida): sistema-actualizacion -> Saves/lylOS/actualizacion.log
+fuente duplicada (omitida): sistema-usb-mtp -> Saves/lylOS/usb-mtp.log
+fuente duplicada (omitida): sistema-retroarch -> Saves/lylOS/retroarch.log
+fuente duplicada (omitida): sistema-retroarch-app -> Saves/lylOS/retroarch-app.log
+fuente duplicada (omitida): sistema-duckstation -> Saves/lylOS/duckstation/arranque.log
+fuente duplicada (omitida): sistema-enviar-registros -> Saves/lylOS/enviar-registros.log
+fuente duplicada (omitida): sistema-spruce -> Saves/spruce/spruce.log
+fuente duplicada (omitida): duckstation-prueba -> Saves/DuckStationPrueba/prueba.log
+fuente sin archivo: Saves/DuckStationActual2/prueba.log
+fuente incluida: Mupen64Plus -> Saves/Mupen64Plus/prueba.log (de manifiesto)
+fuente incluida: barrido -> Saves/lylOS/capas-info.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/lanzamientos-emu.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/tienda-error.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/usb-info.log (de barrido de Saves/lylOS)
+
+================================================================
+REGISTRO: Saves/lylOS/arranque.log
+================================================================
+[lylOS] 2027-01-02 03:43:28 regreso: el vigia de HOME de la app (pid 13429) recogido en 1s
+[lylOS] 2027-01-02 03:43:28 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 03:43:28 La aplicacion cerro: «EnviarRegistros» codigo 0 tras 12s
+[lylOS] 2027-01-02 03:43:28 regreso: la sesion de la aplicacion «EnviarRegistros» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 03:43:28 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6475)
+xmb: aviso del supervisor al volver: Registros enviados: registros/registros-2027-01-02-034316.txt
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (59,108,151) presentes
+xmb: rendimiento medido: 59.7 fps · 16.75 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 03:43:37 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 03:43:37 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-02 03:43:37 APP: vigia de HOME armado=si (pid 14109); el detalle va en el registro de la app
+[lylOS] 2027-01-02 03:43:41 regreso: el vigia de HOME de la app (pid 14109) recogido en 1s
+[lylOS] 2027-01-02 03:43:41 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 03:43:41 La aplicacion cerro: «ActualizarLylOS» codigo 0 tras 4s
+[lylOS] 2027-01-02 03:43:41 regreso: la sesion de la aplicacion «ActualizarLylOS» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 03:43:41 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6475)
+xmb: aviso del supervisor al volver: lylOS ya está al día (1.21)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (47,90,127) presentes
+xmb: rendimiento medido: 59.7 fps · 16.75 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 62.1 fps · 16.10 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.90 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 03:58:44 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 03:58:45 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-02 03:58:45 APP: vigia de HOME armado=si (pid 14863); el detalle va en el registro de la app
+[lylOS] 2027-01-02 03:58:49 regreso: el vigia de HOME de la app (pid 14863) recogido en 1s
+[lylOS] 2027-01-02 03:58:49 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 03:58:49 La aplicacion cerro: «ActualizarLylOS» codigo 1 tras 4s
+[lylOS] 2027-01-02 03:58:49 regreso: la sesion de la aplicacion «ActualizarLylOS» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 03:58:49 residente: sesion terminada (codigo 1); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 1); recreando el video en el mismo proceso (pid 6475)
+xmb: aviso del supervisor al volver: Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (35,134,221) presentes
+pantalla: orden a redd: escanear
+xmb: rendimiento medido: 62.7 fps · 15.96 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «ActualizarLylOS» (/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 03:59:02 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 03:59:02 Lanzando la aplicacion «ActualizarLylOS» (/mnt/SDCARD/App/ActualizarLylOS)
+[lylOS] 2027-01-02 03:59:02 APP: vigia de HOME armado=si (pid 15081); el detalle va en el registro de la app
+[lylOS] 2027-01-02 03:59:05 regreso: el vigia de HOME de la app (pid 15081) recogido en 1s
+[lylOS] 2027-01-02 03:59:05 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 03:59:05 La aplicacion cerro: «ActualizarLylOS» codigo 1 tras 3s
+[lylOS] 2027-01-02 03:59:05 regreso: la sesion de la aplicacion «ActualizarLylOS» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 03:59:05 residente: sesion terminada (codigo 1); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 1); recreando el video en el mismo proceso (pid 6475)
+xmb: aviso del supervisor al volver: Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (239,246,253) presentes
+pantalla: orden a redd: wifi=off
+xmb: rendimiento medido: 62.7 fps · 15.95 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a redd: wifi=on
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+pantalla: orden a la tienda: instalar Mupen64Plus
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.5 fps · 15.99 ms/cuadro (GPU: Mali-G57)
+xmb: gameboot de «Donkey Kong 64»
+xmb: lanzando «Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» (N64) con app:Mupen64Plus — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 03:59:36 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 03:59:36 Lanzando «Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» (N64) con app:Mupen64Plus
+[lylOS] 2027-01-02 03:59:36 APP: vigia de HOME armado=si (pid 15800); el detalle va en el registro de la app
+[lylOS] 2027-01-02 04:08:28 regreso:  (pid 17713) ya habia terminado; recogido sin esperar
+[lylOS] 2027-01-02 04:08:28 APP sin vigia de HOME: el vigia se detuvo (codigo 0); la aplicacion sigue sin el
+[lylOS] 2027-01-02 04:09:31 regreso:  (pid 17983) recogido en 1s
+[lylOS] 2027-01-02 04:09:31 APP: HOME (menu de sesion): cierre seguro de la aplicacion
+[lylOS] 2027-01-02 04:09:36 regreso: el grupo del emulador murio tras el SIGTERM en 1s (gracia de 2s; no hizo falta SIGKILL)
+[lylOS] 2027-01-02 04:09:36 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 04:09:36 El emulador cerro: «Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» codigo 0 tras 600s
+[lylOS] 2027-01-02 04:09:36 regreso: la sesion de «Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 04:09:36 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6475)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: rendimiento medido: 62.5 fps · 15.99 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (32,130,218) presentes
+xmb: rendimiento medido: 63.0 fps · 15.88 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «EnviarRegistros» (/mnt/sdcard/mmcblk1p1/App/EnviarRegistros) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 04:09:54 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 04:09:55 Lanzando la aplicacion «EnviarRegistros» (/mnt/SDCARD/App/EnviarRegistros)
+[lylOS] 2027-01-02 04:09:55 APP: vigia de HOME armado=si (pid 19718); el detalle va en el registro de la app
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos.log
+================================================================
+[lanzador] 2027-01-02 03:43:28 REGRESO tipo=APP app=«EnviarRegistros» codigo=0 duracion=12s
+[lanzador] 2027-01-02 03:43:37 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=03:43:37
+[lanzador] 2027-01-02 03:43:41 REGRESO tipo=APP app=«ActualizarLylOS» codigo=0 duracion=4s
+[lanzador] 2027-01-02 03:58:45 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=03:58:45
+[lanzador] 2027-01-02 03:58:49 REGRESO tipo=APP app=«ActualizarLylOS» codigo=1 duracion=4s
+[lanzador] 2027-01-02 03:59:02 LANZANDO tipo=APP app=«ActualizarLylOS» ruta=/mnt/SDCARD/App/ActualizarLylOS hora=03:59:02
+[lanzador] 2027-01-02 03:59:05 REGRESO tipo=APP app=«ActualizarLylOS» codigo=1 duracion=3s
+[lanzador] 2027-01-02 03:59:36 LANZANDO juego=«Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» sistema=N64 emulador=app:Mupen64Plus hora=03:59:36
+[lanzador] 2027-01-02 04:08:26 MENU-RETOMA: HOME con el juego vivo: precaptura, detencion del grupo y retoma de la pantalla
+[lanzador] 2027-01-02 04:08:26 MENU-RETOMA: precaptura de fb0 escrita en Saves/lylOS/capturas/captura-20270102-040826.bmp (queda solo si se elige «Tomar captura»)
+[lanzador] 2027-01-02 04:08:26 MENU-RETOMA: grupo del emulador detenido (SIGSTOP); lanzando bin/menu-retoma
+[lanzador] 2027-01-02 04:08:28 MENU-RETOMA: resultado del menu: seguir
+[lanzador] 2027-01-02 04:08:28 MENU-RETOMA: pantalla devuelta y grupo despertado (SIGCONT); el emulador sigue vivo tras la devolucion
+[lanzador] 2027-01-02 04:08:28 MENU-RETOMA: seguir en el emulador de la tienda; se rearma el vigia de HOME
+[lanzador] 2027-01-02 04:09:27 MENU-RETOMA: HOME con el juego vivo: precaptura, detencion del grupo y retoma de la pantalla
+[lanzador] 2027-01-02 04:09:28 MENU-RETOMA: precaptura de fb0 escrita en Saves/lylOS/capturas/captura-20270102-040928.bmp (queda solo si se elige «Tomar captura»)
+[lanzador] 2027-01-02 04:09:28 MENU-RETOMA: grupo del emulador detenido (SIGSTOP); lanzando bin/menu-retoma
+[lanzador] 2027-01-02 04:09:30 MENU-RETOMA: resultado del menu: salir
+[lanzador] 2027-01-02 04:09:31 MENU-RETOMA: pantalla devuelta y grupo despertado (SIGCONT); el emulador sigue vivo tras la devolucion
+[lanzador] 2027-01-02 04:09:36 SALIDA-POR-SUPERVISOR juego=«Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» sistema=N64 emulador=app:Mupen64Plus (causa: HOME (menu de sesion: salir))
+[lanzador] 2027-01-02 04:09:36 REGRESO juego=«Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» sistema=N64 emulador=app:Mupen64Plus codigo=0 duracion=600s
+[lanzador] 2027-01-02 04:09:55 LANZANDO tipo=APP app=«EnviarRegistros» ruta=/mnt/SDCARD/App/EnviarRegistros hora=04:09:55
+
+
+================================================================
+REGISTRO: Saves/lylOS/app.log
+================================================================
+Registros enviados: registros/registros-2027-01-02-034316.txt
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+lylOS ya está al día (1.21)
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[vigia-home] HOME pulsado (codigo 172) en /dev/input/event0 («sunxi-keyboard»)
+Terminated
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+
+
+================================================================
+REGISTRO: Saves/lylOS/energia.log
+================================================================
+[powerd] 2027-01-02 03:44:48 Suspendiendo (toque corto de encendido)
+[powerd] 2027-01-02 03:58:16 Desperto de la suspension
+[powerd] 2027-01-02 03:58:16 Bateria al despertar: 83% (Charging)
+
+
+================================================================
+REGISTRO: Saves/lylOS/ventilador.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/red.log
+================================================================
+2027-01-02 03:58:16 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 03:58:18 evento: <3>CTRL-EVENT-BSS-REMOVED 1 e8:1e:92:a6:4c:f8
+2027-01-02 03:58:52 mando recibido: escanear
+2027-01-02 03:58:52 evento: <3>CTRL-EVENT-SCAN-STARTED 
+2027-01-02 03:58:54 evento: <3>CTRL-EVENT-BSS-ADDED 21 1e:92:f9:21:d6:d0
+2027-01-02 03:58:54 evento: <3>CTRL-EVENT-SCAN-RESULTS 
+2027-01-02 03:58:55 escaneo publicado
+2027-01-02 03:59:09 mando recibido: wifi=off
+2027-01-02 03:59:09 supplicant nuestro detenido (pid 7958)
+2027-01-02 03:59:10 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 03:59:10 Wi-Fi apagado
+2027-01-02 03:59:12 mando recibido: wifi=on
+2027-01-02 03:59:12 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 03:59:12 supplicant nuestro en marcha (pid 15226), ctrl propio en /var/run/lylos_wpa
+2027-01-02 03:59:14 evento: <3>CTRL-EVENT-SCAN-STARTED 
+2027-01-02 03:59:14 pidiendo la IP con udhcpc
+2027-01-02 03:59:14 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 03:59:15 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:02:23 evento: <3>CTRL-EVENT-BSS-REMOVED 1 ce:a7:f1:03:52:fe
+
+
+================================================================
+REGISTRO: Saves/lylOS/red-error.log
+================================================================
+2027-01-02 03:58:16 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 03:58:18 evento: <3>CTRL-EVENT-BSS-REMOVED 1 e8:1e:92:a6:4c:f8
+2027-01-02 03:58:52 mando recibido: escanear
+2027-01-02 03:58:52 evento: <3>CTRL-EVENT-SCAN-STARTED 
+2027-01-02 03:58:54 evento: <3>CTRL-EVENT-BSS-ADDED 21 1e:92:f9:21:d6:d0
+2027-01-02 03:58:54 evento: <3>CTRL-EVENT-SCAN-RESULTS 
+2027-01-02 03:58:55 escaneo publicado
+2027-01-02 03:59:09 mando recibido: wifi=off
+2027-01-02 03:59:09 supplicant nuestro detenido (pid 7958)
+2027-01-02 03:59:10 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 03:59:10 Wi-Fi apagado
+2027-01-02 03:59:12 mando recibido: wifi=on
+2027-01-02 03:59:12 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 03:59:12 supplicant nuestro en marcha (pid 15226), ctrl propio en /var/run/lylos_wpa
+2027-01-02 03:59:14 evento: <3>CTRL-EVENT-SCAN-STARTED 
+2027-01-02 03:59:14 pidiendo la IP con udhcpc
+2027-01-02 03:59:14 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 03:59:15 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 04:02:23 evento: <3>CTRL-EVENT-BSS-REMOVED 1 ce:a7:f1:03:52:fe
+
+
+================================================================
+REGISTRO: Saves/lylOS/powerd-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda.log
+================================================================
+[tienda] 2027-01-02 03:43:35 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 03:43:35 catalogo: actualizado (2072 bytes)
+[tienda] 2027-01-02 03:58:18 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 03:58:18 catalogo: sin ruta de salida; sin conexion
+[tienda] 2027-01-02 03:58:30 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 03:58:30 catalogo: sin ruta de salida; sin conexion
+[tienda] 2027-01-02 03:58:39 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 03:58:39 catalogo: sin ruta de salida; sin conexion
+[tienda] 2027-01-02 03:58:59 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 03:58:59 catalogo: sin ruta de salida; sin conexion
+[tienda] 2027-01-02 03:59:19 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 03:59:19 catalogo: actualizado (2279 bytes)
+[tienda] 2027-01-02 03:59:21 instalar Mupen64Plus: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/Mupen64Plus.zip
+[tienda] 2027-01-02 03:59:23 manifiesto: retiradas las fuentes anotadas por «Mupen64Plus»
+[tienda] 2027-01-02 03:59:23 manifiesto: agregada la fuente «Mupen64Plus» (Saves/Mupen64Plus/prueba.log)
+[tienda] 2027-01-02 03:59:23 registro: instalada «Mupen64Plus» en su version «1.3»
+[tienda] 2027-01-02 03:59:24 instalar Mupen64Plus: instalada en App/Mupen64Plus
+
+
+================================================================
+REGISTRO: Saves/lylOS/actualizacion.log
+================================================================
+[actualizar] 2027-01-02 03:43:37 version instalada: 1.21; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-02 03:43:38 pantalla de actualizacion activa (pid 14130)
+[actualizar] 2027-01-02 03:43:38 lylOS ya está al día (1.21)
+[pantalla-actualizar] estado: modo=final «Ya tienes la última versión» / «lylOS 1.21 es la versión más reciente» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+[actualizar] 2027-01-02 03:58:45 version instalada: 1.21; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-02 03:58:45 pantalla de actualizacion activa (pid 14884)
+[actualizar] 2027-01-02 03:58:45 Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[pantalla-actualizar] estado: modo=error «Sin conexión» / «GitHub no responde; no se tocó nada» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+[actualizar] 2027-01-02 03:59:02 version instalada: 1.21; consultando https://raw.githubusercontent.com/LYLf3ver/lylos/main/version.txt
+[pantalla-actualizar] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-actualizar] renderer: opengles2
+[pantalla-actualizar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-actualizar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/ActualizarLylOS/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-actualizar] entrada: 5 dispositivos /dev/input abiertos
+[pantalla-actualizar] pantalla lista: estado=/tmp/lylos-actualizar/estado.txt decision=/tmp/lylos-actualizar/decision.txt
+[pantalla-actualizar] primer cuadro presentado; marca creada
+[actualizar] 2027-01-02 03:59:02 pantalla de actualizacion activa (pid 15103)
+[actualizar] 2027-01-02 03:59:02 Actualizar lylOS: sin conexión o GitHub no responde; no se tocó nada
+[pantalla-actualizar] estado: modo=error «Sin conexión» / «GitHub no responde; no se tocó nada» progreso=-1
+[pantalla-actualizar] boton en modo final; se sale
+[pantalla-actualizar] pantalla soltada y cerrada
+
+
+================================================================
+REGISTRO: Saves/lylOS/enviar-registros.log
+================================================================
+[enviar-registros] 2027-01-02 03:43:24 envio confirmado: registros/registros-2027-01-02-034316.txt (HTTP 201)
+[enviar-registros] limpieza tras ese envio: 15 vaciados, 1 borrados, 57538 bytes en total
+[enviar-registros]   borrado: Saves/DuckStationActual2/prueba.log (14206 bytes)
+[enviar-registros]   vaciado: Saves/Mupen64Plus/prueba.log (5998 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/app.log (1319 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/arranque.log (19218 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/capas-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/energia.log (973 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos-emu.log (2862 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos.log (4116 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red-error.log (1807 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red.log (1807 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda.log (843 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/usb-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/ventilador.log (581 bytes)
+[enviar-registros]   vaciado: Saves/spruce/spruce.log (3808 bytes)
+[enviar-registros] 2027-01-02 03:43:24 limpieza hecha: 15 vaciados, 1 borrados, 57538 bytes; el siguiente paquete empieza fresco
+[enviar-registros] 2027-01-02 03:43:24 Registros enviados: registros/registros-2027-01-02-034316.txt
+[pantalla-enviar] estado final en pantalla: «Registros enviados: registros/registros-2027-01-02-034316.txt»
+[pantalla-enviar] fin de la espera; se suelta la pantalla
+[pantalla-enviar] pantalla soltada y cerrada
+[enviar-registros] 2027-01-02 04:09:55 inicio (version local: 1.21)
+[enviar-registros] 2027-01-02 04:09:55 pantalla de espera lanzada (pid 19740)
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/arranque.log (10763 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+[pantalla-enviar] SDL iniciado, video=KMSDRM
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/lanzamientos.log (2653 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-enviar] renderer: opengles2
+[pantalla-enviar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-enviar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-enviar] pantalla lista: estado=/tmp/lylos-enviar-registros/estado.txt
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/app.log (2286 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/energia.log (190 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/ventilador.log (0 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/red.log (1286 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/red-error.log (1286 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/tienda.log (1678 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+[enviar-registros] 2027-01-02 04:09:55 incluido: Saves/lylOS/actualizacion.log (3608 bytes)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente incluida: sistema-actualizacion -> Saves/lylOS/actualizacion.log (de lista interna)
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente sin archivo: Saves/lylOS/usb-mtp.log
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente sin archivo: Saves/lylOS/retroarch.log
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente sin archivo: Saves/lylOS/retroarch-app.log
+[enviar-registros] 2027-01-02 04:09:55 fuentes: fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+
+
+================================================================
+REGISTRO: Saves/spruce/spruce.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/Mupen64Plus/prueba.log
+================================================================
+=== arranque Mupen64Plus 2.6.0 (v1.3, cascada) Sat Jan  2 03:59:36 UTC 2027 ===
+[mupen] /sys/devices/system/cpu/cpufreq/policy0/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpufreq/policy4/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu7/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/class/devfreq/1800000.gpu/governor: performance -> performance
+[mupen] /sys/class/devfreq/3120000.dmcfreq/governor: performance -> performance
+--- intento: video=mupen64plus-video-GLideN64.so sdl=empacada ---
+ __  __                         __   _  _   ____  _             
+|  \/  |_   _ _ __   ___ _ __  / /_ | || | |  _ \| |_   _ ___ 
+| |\/| | | | | '_ \ / _ \ '_ \| '_ \| || |_| |_) | | | | / __|  
+| |  | | |_| | |_) |  __/ | | | (_) |__   _|  __/| | |_| \__ \  
+|_|  |_|\__,_| .__/ \___|_| |_|\___/   |_| |_|   |_|\__,_|___/  
+             |_|         https://mupen64plus.org/               
+Mupen64Plus Console User-Interface Version 2.6.0
+
+UI-Console Error: dlopen('/usr/local/lib/libmupen64plus.so.2') failed: /usr/local/lib/libmupen64plus.so.2: cannot open shared object file: No such file or directory
+UI-Console: attached to core library 'Mupen64Plus Core' version 2.6.0
+UI-Console:             Includes support for Dynamic Recompiler.
+[vigia-mando] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] 1 fuente(s) con SELECT+START; esperando el combo (ambos mantenidos 400 ms)
+Core: Using full mem base
+Core: Goodname: Donkey Kong 64 (E) (M4) [!]
+Core: Name: DONKEY KONG 64      
+Core: MD5: 118E9CE360B97A6F8DAB2C9F30660BF5
+Core: CRC: 11936D8C 6F2C4B43
+Core: Imagetype: .z64 (native)
+Core: Rom size: 33554432 bytes (or 32 Mb or 256 Megabits)
+Core: Version: 1449
+Core: Manufacturer: Nintendo
+Core: Country: Europe (0x50)
+UI-Console Status: Cheat codes disabled.
+UI-Console: using Video plugin: 'GLideN64' v2.0.0
+UI-Console: using Audio plugin: 'Mupen64Plus SDL Audio Plugin' v2.6.0
+Input Warning: missing config key 'Mempak switch' for controller 1 button 14
+Input Warning: missing config key 'Rumblepak switch' for controller 1 button 15
+UI-Console: using Input plugin: 'Mupen64Plus SDL Input Plugin' v2.6.0
+UI-Console: using RSP plugin: 'Hacktarux/Azimer High-Level Emulation RSP Plugin' v2.6.0
+Core Warning: Input plugin does not contain VRU support.
+Core: input plugin did not specify a render callback; there will be no on screen display by the input plugin.
+Input: 1 SDL joysticks were found.
+Input Warning: missing config key 'Mempak switch' for controller 1 button 14
+Input Warning: missing config key 'Rumblepak switch' for controller 1 button 15
+Input: N64 Controller #1: Using manual config for SDL joystick 0
+Input: 1 controller(s) found, 1 plugged in and usable in the emulator
+Input: Rumble activated on N64 joystick #1
+Input Warning: Joystick #2 doesn't support rumble effect
+Input Warning: Joystick #3 doesn't support rumble effect
+Input Warning: Joystick #4 doesn't support rumble effect
+Input: Mupen64Plus SDL Input Plugin version 2.6.0 initialized.
+RSP: RSP Fallback disabled !
+Core: Using video capture backend: dummy
+Core: Game controller 0 (Standard controller) has a Memory pak plugged in
+Core: Game controller 1 (Standard controller) has a Memory pak plugged in
+Core: Game controller 2 (Standard controller) has a Memory pak plugged in
+Core: Game controller 3 (Standard controller) has a Memory pak plugged in
+Core: Using CIC type X105
+(II) Setting video mode 1280x720...
+Core: Setting video mode: 1280x720
+[mupen] intento fallido (codigo 139)
+[  926.219101] psci: CPU4 killed (polled 0 ms)
+[  926.220782] psci: CPU5 killed (polled 0 ms)
+[  926.221728] psci: CPU6 killed (polled 0 ms)
+[  926.223068] psci: CPU7 killed (polled 0 ms)
+[  926.829706] OOM killer enabled.
+--- intento: video=mupen64plus-video-rice.so sdl=empacada ---
+ __  __                         __   _  _   ____  _             
+|  \/  |_   _ _ __   ___ _ __  / /_ | || | |  _ \| |_   _ ___ 
+| |\/| | | | | '_ \ / _ \ '_ \| '_ \| || |_| |_) | | | | / __|  
+| |  | | |_| | |_) |  __/ | | | (_) |__   _|  __/| | |_| \__ \  
+|_|  |_|\__,_| .__/ \___|_| |_|\___/   |_| |_|   |_|\__,_|___/  
+             |_|         https://mupen64plus.org/               
+Mupen64Plus Console User-Interface Version 2.6.0
+
+UI-Console Error: dlopen('/usr/local/lib/libmupen64plus.so.2') failed: /usr/local/lib/libmupen64plus.so.2: cannot open shared object file: No such file or directory
+UI-Console: attached to core library 'Mupen64Plus Core' version 2.6.0
+UI-Console:             Includes support for Dynamic Recompiler.
+Core: Using full mem base
+[vigia-mando] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] 1 fuente(s) con SELECT+START; esperando el combo (ambos mantenidos 400 ms)
+Core: Goodname: Donkey Kong 64 (E) (M4) [!]
+Core: Name: DONKEY KONG 64      
+Core: MD5: 118E9CE360B97A6F8DAB2C9F30660BF5
+Core: CRC: 11936D8C 6F2C4B43
+Core: Imagetype: .z64 (native)
+Core: Rom size: 33554432 bytes (or 32 Mb or 256 Megabits)
+Core: Version: 1449
+Core: Manufacturer: Nintendo
+Core: Country: Europe (0x50)
+UI-Console Status: Cheat codes disabled.
+UI-Console: using Video plugin: 'Mupen64Plus OpenGL Video Plugin by Rice' v2.6.0
+UI-Console: using Audio plugin: 'Mupen64Plus SDL Audio Plugin' v2.6.0
+Input Warning: missing config key 'Mempak switch' for controller 1 button 14
+Input Warning: missing config key 'Rumblepak switch' for controller 1 button 15
+UI-Console: using Input plugin: 'Mupen64Plus SDL Input Plugin' v2.6.0
+UI-Console: using RSP plugin: 'Hacktarux/Azimer High-Level Emulation RSP Plugin' v2.6.0
+Core Warning: Input plugin does not contain VRU support.
+Core: input plugin did not specify a render callback; there will be no on screen display by the input plugin.
+Input: 1 SDL joysticks were found.
+Input Warning: missing config key 'Mempak switch' for controller 1 button 14
+Input Warning: missing config key 'Rumblepak switch' for controller 1 button 15
+Input: N64 Controller #1: Using manual config for SDL joystick 0
+Input: 1 controller(s) found, 1 plugged in and usable in the emulator
+Input: Rumble activated on N64 joystick #1
+Input Warning: Joystick #2 doesn't support rumble effect
+Input Warning: Joystick #3 doesn't support rumble effect
+Input Warning: Joystick #4 doesn't support rumble effect
+Input: Mupen64Plus SDL Input Plugin version 2.6.0 initialized.
+RSP: RSP Fallback disabled !
+Core: Using video capture backend: dummy
+Core: Game controller 0 (Standard controller) has a Memory pak plugged in
+Core: Game controller 1 (Standard controller) has a Memory pak plugged in
+Core: Game controller 2 (Standard controller) has a Memory pak plugged in
+Core: Game controller 3 (Standard controller) has a Memory pak plugged in
+Core: Using CIC type X105
+Video: Disabled SSE processing.
+Video: ROM (CRC 8c6d9311434b2c6f-50) not found in INI file
+Video: Initializing OpenGL Device Context.
+Core: Setting 32-bit video mode: 1280x720
+Video Warning: Failed to set GL_DEPTH_SIZE to 16. (it's 24)
+Video: Using OpenGL: Mali-G57 - OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 : ARM
+Audio: Using resampler src
+Audio: Initializing SDL audio subsystem...
+Input: Rumble activated on N64 joystick #1
+Input Warning: Joystick #2 doesn't support rumble effect
+Input Warning: Joystick #3 doesn't support rumble effect
+Input Warning: Joystick #4 doesn't support rumble effect
+Core: Initializing 4 RDRAM modules for a total of 8 MB
+Core: Starting R4300 emulator: Dynamic Recompiler
+Core: Init new dynarec
+Audio: Initializing SDL audio subsystem...
+[mupen] memoria del emulador: 7256 kB (t=25s)
+[vigia-mando] primera vez que veo START: en /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] primera vez que veo SELECT: en /dev/input/event4 («TRIMUI Player1»)
+[mupen] memoria del emulador: 7256 kB (t=35s)
+[mupen] memoria del emulador: 7256 kB (t=45s)
+[mupen] memoria del emulador: 7256 kB (t=55s)
+[mupen] memoria del emulador: 7256 kB (t=65s)
+[mupen] memoria del emulador: 7256 kB (t=75s)
+[mupen] memoria del emulador: 7256 kB (t=85s)
+[mupen] memoria del emulador: 7256 kB (t=95s)
+[mupen] memoria del emulador: 7256 kB (t=105s)
+[mupen] memoria del emulador: 7256 kB (t=115s)
+[mupen] memoria del emulador: 7256 kB (t=125s)
+[mupen] memoria del emulador: 7256 kB (t=135s)
+[mupen] memoria del emulador: 7256 kB (t=145s)
+[mupen] memoria del emulador: 7256 kB (t=155s)
+[mupen] memoria del emulador: 7256 kB (t=165s)
+[mupen] memoria del emulador: 7256 kB (t=175s)
+[mupen] memoria del emulador: 7256 kB (t=185s)
+[mupen] memoria del emulador: 7256 kB (t=195s)
+[mupen] memoria del emulador: 7256 kB (t=205s)
+[mupen] memoria del emulador: 7256 kB (t=215s)
+[mupen] memoria del emulador: 7256 kB (t=225s)
+[mupen] memoria del emulador: 7256 kB (t=235s)
+[mupen] memoria del emulador: 7256 kB (t=245s)
+[mupen] memoria del emulador: 7256 kB (t=255s)
+[mupen] memoria del emulador: 7256 kB (t=265s)
+[mupen] memoria del emulador: 7256 kB (t=275s)
+[mupen] memoria del emulador: 7256 kB (t=285s)
+[mupen] memoria del emulador: 7256 kB (t=295s)
+[mupen] memoria del emulador: 7256 kB (t=305s)
+[mupen] memoria del emulador: 7256 kB (t=315s)
+[mupen] memoria del emulador: 7256 kB (t=325s)
+[mupen] memoria del emulador: 7256 kB (t=335s)
+[mupen] memoria del emulador: 7256 kB (t=345s)
+[mupen] memoria del emulador: 7256 kB (t=355s)
+[mupen] memoria del emulador: 7256 kB (t=365s)
+[mupen] memoria del emulador: 7256 kB (t=375s)
+[mupen] memoria del emulador: 7256 kB (t=385s)
+[mupen] memoria del emulador: 7256 kB (t=395s)
+[mupen] memoria del emulador: 7256 kB (t=405s)
+[mupen] memoria del emulador: 7256 kB (t=415s)
+[mupen] memoria del emulador: 7256 kB (t=425s)
+[mupen] memoria del emulador: 7256 kB (t=435s)
+[mupen] memoria del emulador: 7256 kB (t=445s)
+[mupen] memoria del emulador: 7256 kB (t=455s)
+[mupen] memoria del emulador: 7256 kB (t=465s)
+[mupen] memoria del emulador: 7256 kB (t=475s)
+[mupen] memoria del emulador: 7256 kB (t=485s)
+[mupen] memoria del emulador: 7256 kB (t=495s)
+[mupen] memoria del emulador: 7256 kB (t=505s)
+[mupen] memoria del emulador: 7256 kB (t=515s)
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ERROR: Could not queue pageflip: -16
+[mupen] memoria del emulador: 7256 kB (t=525s)
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+[mupen] memoria del emulador: 7272 kB (t=535s)
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+[mupen] memoria del emulador: 7272 kB (t=545s)
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+[mupen] memoria del emulador: 7272 kB (t=555s)
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+[mupen] memoria del emulador: 7376 kB (t=565s)
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+[mupen] memoria del emulador: 7376 kB (t=575s)
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ERROR: Could not queue pageflip: -16
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ERROR: Could not queue pageflip: -16
+[mupen] memoria del emulador: 7376 kB (t=585s)
+ERROR: Could not queue pageflip: -16
+[lylos] señal 15 recibida: parada amable del emulador
+Core Status: Stopping emulation.
+Core: R4300 emulator finished.
+Core Status: Rom closed.
+[mupen] combo bueno: Rice:empacada (queda recordado)
+codigo de salida: 0
+
+
+================================================================
+REGISTRO: Saves/lylOS/capas-info.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos-emu.log
+================================================================
+[menu-retoma] arranque: el grupo del emulador ya esta detenido; retomando la pantalla
+[menu-retoma] entrada: 5 fuente(s) escuchando (sin apropiarse de ninguna)
+[menu-retoma] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[menu-retoma] renderer: opengles2
+[menu-retoma] fuentes: negrita=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf
+[menu-retoma] RETOMA HECHA: el menu de sesion esta en pantalla y el juego sigue detenido
+[menu-retoma] resultado escrito: «seguir»
+[menu-retoma] DEVOLUCION: video desmontado por completo; la pantalla queda libre y el menu sale
+[menu-retoma] arranque: el grupo del emulador ya esta detenido; retomando la pantalla
+[menu-retoma] entrada: 5 fuente(s) escuchando (sin apropiarse de ninguna)
+[menu-retoma] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[menu-retoma] renderer: opengles2
+[menu-retoma] fuentes: negrita=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf
+[menu-retoma] RETOMA HECHA: el menu de sesion esta en pantalla y el juego sigue detenido
+[menu-retoma] elegido: «Salir al XMB»
+[menu-retoma] resultado escrito: «salir»
+[menu-retoma] DEVOLUCION: video desmontado por completo; la pantalla queda libre y el menu sale
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-info.log
+================================================================
+
