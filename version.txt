@@ -1,6 +1,6 @@
-VERSION=1.20
-PAQUETE=lylos-1.20.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.20.zip
-SHA256=e5f53acab016e9891f36ffa85f7d3e463fb4d6885e3fe4d258f6a07982b3ed52
-CAMBIO=Nintendo 64 llega a lylOS como octavo sistema: carpeta Roms/N64 con roms .z64, .n64, .v64 y .zip (el .7z no), nombre «Nintendo 64», arte por juego de siempre y su emulador instalado desde la tienda como app — con una sola app que lo declara, los juegos abren directo con ella; sin app, la pantalla avisa que no hay emulador para ese sistema
-CAMBIO=La tabla de sistemas ahora es un archivo de datos (lylOS/sistemas.txt: carpeta | nombre | extensiones) que la pantalla fusiona sobre los 8 de la casa — si no existe lo crea sembrado, y las líneas rotas se saltan sin perder ningún sistema de fábrica; una app de la tienda puede registrar un sistema nuevo desde su instalador con el campo «sistema-nuevo» de su config.json, y la tienda lo retira al desinstalarla si ningún otro emulador lo declara
+VERSION=1.21
+PAQUETE=lylos-1.21.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.21.zip
+SHA256=5de0d925bd46142ab878994820fe3e2e6cb9e4e08854cde08269486a20ef135b
+CAMBIO=El botón MENU abre ahora el menú rápido sobre el XMB: captura de pantalla, controles de la música, brillo y volumen en vivo
+CAMBIO=La música sigue sonando de fondo al salir de su página y se controla desde el menú rápido; al abrir un juego o una app se detiene
