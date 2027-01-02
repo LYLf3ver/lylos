@@ -1,6 +1,9 @@
-VERSION=1.24
-PAQUETE=lylos-1.24.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.24.zip
-SHA256=bc74b3232d38705e1c0b792999112c1a1140f80cb5be60dbbf5d210a7f02ed4c
-CAMBIO=La Tienda gana el botón «Refrescar apps»: descarga el catálogo de nuevo sin salir de la página y reconstruye la lista en el acto
-CAMBIO=El refresco se ve: «Actualizando…» mientras descarga, «Tienda actualizada» al terminar y aviso honesto si falla, conservando siempre la lista anterior
+VERSION=1.25
+PAQUETE=lylos-1.25.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.25.zip
+SHA256=018a6075b2b545b41b74ac6bbb1c560e1c598d72f8c1576de11244c5f613cab8
+CAMBIO=El brillo y el volumen de Ajustes ya se aplican de verdad: powerd ahora lee las órdenes de la pantalla, y el botón físico de volumen sigue desde el valor nuevo, no desde uno viejo
+CAMBIO=El Wi-Fi tras reiniciar se cura solo: la revalidación que ya corría al despertar ahora corre también al arrancar, y cualquier desconexión estando «conectado» dispara la misma curación
+CAMBIO=El reloj se pone en hora solo cada vez que el Wi-Fi conecta (la consola vivía unas 6 horas adelantada)
+CAMBIO=Nueva página «Luces de los sticks» en Ajustes: encendidas o apagadas, color (los colores de los temas), brillo y efecto, todo aplicado al momento y guardado
+CAMBIO=El botón MENU por fin abre el menú rápido: la pantalla ya escucha el botón físico del mando, que era el camino que faltaba
