@@ -1,6 +1,6 @@
-VERSION=1.22
-PAQUETE=lylos-1.22.zip
-URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.22.zip
-SHA256=8b95df50f9577479bc1db6ca8224201809909dfe46a9007730124b1f154e709a
-CAMBIO=Quita el experimento del menú HOME dentro del juego: el botón HOME vuelve a cerrar el juego y regresar al XMB, como antes del experimento
-CAMBIO=Nada más cambia: el supervisor vuelve a ser byte por byte el de la versión 1.21
+VERSION=1.23
+PAQUETE=lylos-1.23.zip
+URL=https://raw.githubusercontent.com/LYLf3ver/lylos/main/lylos-1.23.zip
+SHA256=e2803f7125b14e3eb97116514837a47024417a067b5c2698497bf3b29738329d
+CAMBIO=Wi-Fi tras suspender: al despertar, la conexión se comprueba de verdad y se reconecta sola si el punto de acceso olvidó la sesión (ya no marca conectado sin cargar nada)
+CAMBIO=Si vienes de la 1.21 o anterior, también quita el experimento del menú HOME dentro del juego, como la 1.22
