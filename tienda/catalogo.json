@@ -38,5 +38,13 @@
     "tamano": 5101,
     "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/ProbadorBotones.zip",
     "version": "1.0"
+  },
+  {
+    "id": "BootLogo",
+    "nombre": "Boot Logo",
+    "descripcion": "Pone el logo de lylOS al encender la consola, por la ruta verificada de la app de SpruceOS para esta misma consola, con respaldo del original y verificación completa. También instala tu imagen si la dejas como BMP en App/BootLogo.",
+    "version": "1.0",
+    "url": "https://github.com/LYLf3ver/lylos/raw/main/tienda/BootLogo.zip",
+    "tamano": 65416
   }
 ]
