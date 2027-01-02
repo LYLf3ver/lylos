@@ -1,0 +1,295 @@
+lylOS — paquete de registros
+Fecha: 2027-01-02 05:14:46
+Version de lylOS: 1.23
+Archivo en el repo: registros/registros-2027-01-02-051446.txt
+Manifiesto de fuentes: Saves/lylOS/registros-fuentes.txt
+
+================================================================
+RESUMEN DE FUENTES
+================================================================
+fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+fuente sin archivo: Saves/lylOS/actualizacion.log
+fuente sin archivo: Saves/lylOS/usb-mtp.log
+fuente sin archivo: Saves/lylOS/retroarch.log
+fuente sin archivo: Saves/lylOS/retroarch-app.log
+fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+fuente incluida: sistema-enviar-registros -> Saves/lylOS/enviar-registros.log (de lista interna)
+fuente incluida: sistema-spruce -> Saves/spruce/spruce.log (de lista interna)
+fuente sin archivo: Saves/DuckStationPrueba/prueba.log
+fuente duplicada (omitida): sistema-arranque -> Saves/lylOS/arranque.log
+fuente duplicada (omitida): sistema-lanzamientos -> Saves/lylOS/lanzamientos.log
+fuente duplicada (omitida): sistema-aplicaciones -> Saves/lylOS/app.log
+fuente duplicada (omitida): sistema-energia -> Saves/lylOS/energia.log
+fuente duplicada (omitida): sistema-ventilador -> Saves/lylOS/ventilador.log
+fuente duplicada (omitida): sistema-red -> Saves/lylOS/red.log
+fuente duplicada (omitida): sistema-red-error -> Saves/lylOS/red-error.log
+fuente duplicada (omitida): sistema-powerd-error -> Saves/lylOS/powerd-error.log
+fuente duplicada (omitida): sistema-tienda -> Saves/lylOS/tienda.log
+fuente duplicada (omitida): sistema-actualizacion -> Saves/lylOS/actualizacion.log
+fuente duplicada (omitida): sistema-usb-mtp -> Saves/lylOS/usb-mtp.log
+fuente duplicada (omitida): sistema-retroarch -> Saves/lylOS/retroarch.log
+fuente duplicada (omitida): sistema-retroarch-app -> Saves/lylOS/retroarch-app.log
+fuente duplicada (omitida): sistema-duckstation -> Saves/lylOS/duckstation/arranque.log
+fuente duplicada (omitida): sistema-enviar-registros -> Saves/lylOS/enviar-registros.log
+fuente duplicada (omitida): sistema-spruce -> Saves/spruce/spruce.log
+fuente duplicada (omitida): duckstation-prueba -> Saves/DuckStationPrueba/prueba.log
+fuente sin archivo: Saves/DuckStationActual2/prueba.log
+fuente incluida: Mupen64Plus -> Saves/Mupen64Plus/prueba.log (de manifiesto)
+fuente incluida: ProbadorBotones -> Saves/ProbadorBotones/prueba.log (de manifiesto)
+fuente incluida: BootLogo -> Saves/BootLogo/prueba.log (de manifiesto)
+fuente incluida: barrido -> Saves/lylOS/capas-info.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/lanzamientos-emu.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/tienda-error.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/usb-info.log (de barrido de Saves/lylOS)
+
+================================================================
+REGISTRO: Saves/lylOS/arranque.log
+================================================================
+[lylOS] 2027-01-02 05:11:51 regreso: el vigia de HOME de la app (pid 11505) recogido en 1s
+[lylOS] 2027-01-02 05:11:51 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 05:11:51 La aplicacion cerro: «EnviarRegistros» codigo 0 tras 12s
+[lylOS] 2027-01-02 05:11:51 regreso: la sesion de la aplicacion «EnviarRegistros» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 05:11:51 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6580)
+xmb: aviso del supervisor al volver: Registros enviados: registros/registros-2027-01-02-051139.txt
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6580)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (67,115,157) presentes
+xmb: rendimiento medido: 59.8 fps · 16.73 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: instalar BootLogo
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «BootLogo» (/mnt/sdcard/mmcblk1p1/App/BootLogo) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 05:14:01 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 05:14:02 Lanzando la aplicacion «BootLogo» (/mnt/SDCARD/App/BootLogo)
+[lylOS] 2027-01-02 05:14:02 APP: vigia de HOME armado=si (pid 13138); el detalle va en el registro de la app
+[lylOS] 2027-01-02 05:14:37 regreso: el vigia de HOME de la app (pid 13138) recogido en 1s
+[lylOS] 2027-01-02 05:14:37 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 05:14:38 La aplicacion cerro: «BootLogo» codigo 1 tras 35s
+[lylOS] 2027-01-02 05:14:38 regreso: la sesion de la aplicacion «BootLogo» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 05:14:38 residente: sesion terminada (codigo 1); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 1); recreando el video en el mismo proceso (pid 6580)
+xmb: aviso del supervisor al volver: BootLogo: no se cambio nada. no se pudo montar /dev/mmcblk0p1 en lectura/escritura Detalle en Saves/BootLogo/prueba.log
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6580)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (35,114,183) presentes
+xmb: rendimiento medido: 59.5 fps · 16.80 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «EnviarRegistros» (/mnt/sdcard/mmcblk1p1/App/EnviarRegistros) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 05:14:46 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 05:14:46 Lanzando la aplicacion «EnviarRegistros» (/mnt/SDCARD/App/EnviarRegistros)
+[lylOS] 2027-01-02 05:14:46 APP: vigia de HOME armado=si (pid 13376); el detalle va en el registro de la app
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos.log
+================================================================
+[lanzador] 2027-01-02 05:11:51 REGRESO tipo=APP app=«EnviarRegistros» codigo=0 duracion=12s
+[lanzador] 2027-01-02 05:14:02 LANZANDO tipo=APP app=«BootLogo» ruta=/mnt/SDCARD/App/BootLogo hora=05:14:02
+[lanzador] 2027-01-02 05:14:38 REGRESO tipo=APP app=«BootLogo» codigo=1 duracion=35s
+[lanzador] 2027-01-02 05:14:46 LANZANDO tipo=APP app=«EnviarRegistros» ruta=/mnt/SDCARD/App/EnviarRegistros hora=05:14:46
+
+
+================================================================
+REGISTRO: Saves/lylOS/app.log
+================================================================
+Registros enviados: registros/registros-2027-01-02-051139.txt
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[selector] selector: galería con 10 imagen(es) en /mnt/sdcard/mmcblk1p1/App/BootLogo
+SDL_CreateWindow:536805376 536805376 1280 720
+[selector] selector: elegido «lylos.bmp» (/mnt/sdcard/mmcblk1p1/App/BootLogo/Imgs/lylos.bmp)
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+
+
+================================================================
+REGISTRO: Saves/lylOS/energia.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/ventilador.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/red.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/red-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/powerd-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda.log
+================================================================
+[tienda] 2027-01-02 05:13:52 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 05:13:52 catalogo: actualizado (4023 bytes)
+[tienda] 2027-01-02 05:13:56 instalar BootLogo: descargando https://github.com/LYLf3ver/lylos/raw/main/tienda/BootLogo.zip
+[tienda] 2027-01-02 05:13:57 manifiesto: retiradas las fuentes anotadas por «BootLogo»
+[tienda] 2027-01-02 05:13:58 manifiesto: agregada la fuente «BootLogo» (Saves/BootLogo/prueba.log)
+[tienda] 2027-01-02 05:13:58 registro: instalada «BootLogo» en su version «1.1»
+[tienda] 2027-01-02 05:13:58 instalar BootLogo: instalada en App/BootLogo
+
+
+================================================================
+REGISTRO: Saves/lylOS/enviar-registros.log
+================================================================
+[enviar-registros] 2027-01-02 05:11:47 envio confirmado: registros/registros-2027-01-02-051139.txt (HTTP 201)
+[enviar-registros] limpieza tras ese envio: 17 vaciados, 1 borrados, 71352 bytes en total
+[enviar-registros]   vaciado: Saves/BootLogo/prueba.log (825 bytes)
+[enviar-registros]   vaciado: Saves/Mupen64Plus/prueba.log (0 bytes)
+[enviar-registros]   vaciado: Saves/ProbadorBotones/prueba.log (4523 bytes)
+[enviar-registros]   borrado: Saves/lylOS/actualizacion.log (4495 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/app.log (7976 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/arranque.log (34966 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/capas-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/energia.log (2245 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos-emu.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos.log (1613 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red-error.log (3648 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red.log (3648 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda.log (2443 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/usb-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/ventilador.log (1162 bytes)
+[enviar-registros]   vaciado: Saves/spruce/spruce.log (3808 bytes)
+[enviar-registros] 2027-01-02 05:11:47 limpieza hecha: 17 vaciados, 1 borrados, 71352 bytes; el siguiente paquete empieza fresco
+[enviar-registros] 2027-01-02 05:11:47 Registros enviados: registros/registros-2027-01-02-051139.txt
+[pantalla-enviar] estado final en pantalla: «Registros enviados: registros/registros-2027-01-02-051139.txt»
+[pantalla-enviar] fin de la espera; se suelta la pantalla
+[pantalla-enviar] pantalla soltada y cerrada
+[enviar-registros] 2027-01-02 05:14:46 inicio (version local: 1.23)
+[enviar-registros] 2027-01-02 05:14:46 pantalla de espera lanzada (pid 13398)
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/arranque.log (5113 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+[pantalla-enviar] SDL iniciado, video=KMSDRM
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/lanzamientos.log (415 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-enviar] renderer: opengles2
+[pantalla-enviar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-enviar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-enviar] pantalla lista: estado=/tmp/lylos-enviar-registros/estado.txt
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/app.log (1073 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/energia.log (0 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/ventilador.log (0 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/red.log (0 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/red-error.log (0 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+[enviar-registros] 2027-01-02 05:14:46 incluido: Saves/lylOS/tienda.log (661 bytes)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente sin archivo: Saves/lylOS/actualizacion.log
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente sin archivo: Saves/lylOS/usb-mtp.log
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente sin archivo: Saves/lylOS/retroarch.log
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente sin archivo: Saves/lylOS/retroarch-app.log
+[enviar-registros] 2027-01-02 05:14:46 fuentes: fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+
+
+================================================================
+REGISTRO: Saves/spruce/spruce.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/Mupen64Plus/prueba.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/ProbadorBotones/prueba.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/BootLogo/prueba.log
+================================================================
+[bootlogo] selector: galería con 10 imagen(es) en /mnt/sdcard/mmcblk1p1/App/BootLogo
+[bootlogo] selector: elegido «lylos.bmp» (/mnt/sdcard/mmcblk1p1/App/BootLogo/Imgs/lylos.bmp)
+[bootlogo] 2027-01-02 05:14:35 ==== BootLogo lylOS: inicio ====
+[bootlogo] 2027-01-02 05:14:35 modo: INSTALAR imagen elegida en el selector (/mnt/sdcard/mmcblk1p1/App/BootLogo/Imgs/lylos.bmp)
+[bootlogo] 2027-01-02 05:14:35 imagen: /mnt/sdcard/mmcblk1p1/App/BootLogo/Imgs/lylos.bmp — 1280x720, 24 bpp, compresion 0, 2764854 bytes
+[bootlogo] 2027-01-02 05:14:35 particion candidata: /dev/mmcblk0p1 (la SD esta en desconocida)
+[bootlogo] 2027-01-02 05:14:36 la particion trae bootlogo.bmp de 2764854 bytes: es la particion del logo
+[bootlogo] 2027-01-02 05:14:36 espacio libre en la particion: 116902 KB; la imagen necesita 2764854 bytes
+mount: /mnt/lylos-bootlogo: mount point does not exist.
+       dmesg(1) may have more information after failed mount system call.
+[bootlogo] 2027-01-02 05:14:36 ERROR: no se pudo montar /dev/mmcblk0p1 en lectura/escritura
+
+
+================================================================
+REGISTRO: Saves/lylOS/capas-info.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos-emu.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-info.log
+================================================================
+
