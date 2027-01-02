@@ -1,0 +1,894 @@
+lylOS — paquete de registros
+Fecha: 2027-01-02 03:43:16
+Version de lylOS: 1.21
+Archivo en el repo: registros/registros-2027-01-02-034316.txt
+Manifiesto de fuentes: Saves/lylOS/registros-fuentes.txt
+
+================================================================
+RESUMEN DE FUENTES
+================================================================
+fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+fuente sin archivo: Saves/lylOS/actualizacion.log
+fuente sin archivo: Saves/lylOS/usb-mtp.log
+fuente sin archivo: Saves/lylOS/retroarch.log
+fuente sin archivo: Saves/lylOS/retroarch-app.log
+fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+fuente incluida: sistema-enviar-registros -> Saves/lylOS/enviar-registros.log (de lista interna)
+fuente incluida: sistema-spruce -> Saves/spruce/spruce.log (de lista interna)
+fuente sin archivo: Saves/DuckStationPrueba/prueba.log
+fuente duplicada (omitida): sistema-arranque -> Saves/lylOS/arranque.log
+fuente duplicada (omitida): sistema-lanzamientos -> Saves/lylOS/lanzamientos.log
+fuente duplicada (omitida): sistema-aplicaciones -> Saves/lylOS/app.log
+fuente duplicada (omitida): sistema-energia -> Saves/lylOS/energia.log
+fuente duplicada (omitida): sistema-ventilador -> Saves/lylOS/ventilador.log
+fuente duplicada (omitida): sistema-red -> Saves/lylOS/red.log
+fuente duplicada (omitida): sistema-red-error -> Saves/lylOS/red-error.log
+fuente duplicada (omitida): sistema-powerd-error -> Saves/lylOS/powerd-error.log
+fuente duplicada (omitida): sistema-tienda -> Saves/lylOS/tienda.log
+fuente duplicada (omitida): sistema-actualizacion -> Saves/lylOS/actualizacion.log
+fuente duplicada (omitida): sistema-usb-mtp -> Saves/lylOS/usb-mtp.log
+fuente duplicada (omitida): sistema-retroarch -> Saves/lylOS/retroarch.log
+fuente duplicada (omitida): sistema-retroarch-app -> Saves/lylOS/retroarch-app.log
+fuente duplicada (omitida): sistema-duckstation -> Saves/lylOS/duckstation/arranque.log
+fuente duplicada (omitida): sistema-enviar-registros -> Saves/lylOS/enviar-registros.log
+fuente duplicada (omitida): sistema-spruce -> Saves/spruce/spruce.log
+fuente duplicada (omitida): duckstation-prueba -> Saves/DuckStationPrueba/prueba.log
+fuente incluida: DuckStationActual2 -> Saves/DuckStationActual2/prueba.log (de manifiesto)
+fuente incluida: Mupen64Plus -> Saves/Mupen64Plus/prueba.log (de manifiesto)
+fuente incluida: barrido -> Saves/lylOS/capas-info.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/lanzamientos-emu.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/tienda-error.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/usb-info.log (de barrido de Saves/lylOS)
+
+================================================================
+REGISTRO: Saves/lylOS/arranque.log
+================================================================
+[lylOS] 2027-01-02 03:25:57 regreso: el vigia de HOME de la app (pid 14094) recogido en 1s
+[lylOS] 2027-01-02 03:25:57 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 03:25:57 La aplicacion cerro: «EnviarRegistros» codigo 0 tras 13s
+[lylOS] 2027-01-02 03:25:57 regreso: la sesion de la aplicacion «EnviarRegistros» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 03:25:57 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6519)
+xmb: aviso del supervisor al volver: Registros enviados: registros/registros-2027-01-02-032545.txt
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6519)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (31,97,154) presentes
+xmb: rendimiento medido: 59.8 fps · 16.73 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+pantalla: powerd pidio el menu de energia; se muestra el panel
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+pantalla: menu de energia: el usuario eligio «apagar»
+[lylOS] 2027-01-02 03:29:46 === Arranque lylOS etapa 9 (paquete final hibrido: nacimiento SpruceOS, pantalla residente, red, aplicaciones y tienda) ===
+[lylOS] 2027-01-02 03:29:46 Firmware interno: 1.0.1
+[lylOS] 2027-01-02 03:29:46 Segundos desde el prendido al entrar el supervisor: 22.74
+[lylOS] 2027-01-02 03:29:46 Fabrica: trimui_scened ya corria (pid 1391)
+[lylOS] 2027-01-02 03:29:46 Fabrica: trimui_btmanager ya corria (pid 1422)
+[lylOS] 2027-01-02 03:29:46 Fabrica: hardwareservice ya corria (pid 1431)
+[lylOS] 2027-01-02 03:29:47 Prep pantalla: el modeset temprano de SpruceOS termino (codigo 0)
+[lylOS] 2027-01-02 03:29:47 Prep pantalla: tiempos del panel puestos a 60 Hz, como hace SpruceOS
+[lylOS] 2027-01-02 03:29:47 powerd iniciado (pid 6451)
+[lylOS] 2027-01-02 03:29:47 redd iniciado (pid 6454)
+[lylOS] 2027-01-02 03:29:47 ayudante de la tienda iniciado (pid 6460)
+[lylOS] 2027-01-02 03:29:47 Abriendo la pantalla de lylOS (residente desde la v1.5)
+xmb: raiz de la tarjeta: /mnt/sdcard/mmcblk1p1 (ejecutable: /mnt/sdcard/mmcblk1p1/lylOS/bin/pantalla-etapa8 | argumento: /mnt/SDCARD | directorio de trabajo: /tmp)
+xmb: OJO: el argumento de raiz (/mnt/SDCARD) no coincide con la del ejecutable (/mnt/sdcard/mmcblk1p1); se usa la del ejecutable
+xmb: versión instalada (lylOS/VERSION.txt): 1.21
+xmb: aplicaciones instaladas al arrancar: 6 (mas la Tienda)
+xmb: sistemas: tabla de /mnt/sdcard/mmcblk1p1/lylOS/sistemas.txt: 8 sistemas (8 de la casa + 0 de datos)
+xmb: escaneando la biblioteca con raiz: /mnt/sdcard/mmcblk1p1
+xmb: FBNeo: /mnt/sdcard/mmcblk1p1/Roms/FBNEO -> 53 juegos (firma -7224205187627112141, de cache, 54 entradas, 1 subcarpetas)
+xmb: NES: /mnt/sdcard/mmcblk1p1/Roms/NES -> 10 juegos (firma -731091755368415675, de cache, 11 entradas, 1 subcarpetas)
+xmb: SNES: /mnt/sdcard/mmcblk1p1/Roms/SNES -> 11 juegos (firma 4080464857727780424, de cache, 12 entradas, 1 subcarpetas)
+xmb: GBA: /mnt/sdcard/mmcblk1p1/Roms/GBA -> 18 juegos (firma 4241777664832836660, de cache, 19 entradas, 1 subcarpetas)
+xmb: PS: /mnt/sdcard/mmcblk1p1/Roms/PS -> 2 juegos (firma 4128507005326704194, de cache, 3 entradas, 1 subcarpetas)
+xmb: PSP: /mnt/sdcard/mmcblk1p1/Roms/PSP -> 69 juegos (firma 8847044141477376257, de cache, 69 entradas, 0 subcarpetas)
+xmb: NDS: /mnt/sdcard/mmcblk1p1/Roms/NDS -> 19 juegos (firma -7118204648167101762, de cache, 20 entradas, 1 subcarpetas)
+xmb: N64: /mnt/sdcard/mmcblk1p1/Roms/N64 -> 9 juegos (firma 5649260505573664741, de cache, 10 entradas, 1 subcarpetas)
+xmb: biblioteca FBNeo=53 NES=10 SNES=11 GBA=18 PS=2 PSP=69 NDS=19 N64=9 Musica=1 Fotos=1 | carga 544 ms (de cache: 10 listas, reescaneadas: 0)
+xmb: títulos de FBNeo cargados: 53
+xmb: posición restaurada tras el juego (columna 4, carpeta -1, renglón 3)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: tema del XMB: XMB Classic Blue (primario 0,18,189 · secundario 47,224,254)
+pantalla: tema elegido: Azul (de fábrica)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (63,113,156) presentes
+xmb: rendimiento medido: 60.2 fps · 16.62 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.67 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+pantalla: orden a la tienda: catalogo
+pantalla: orden a la tienda: instalar Mupen64Plus
+xmb: rendimiento medido: 59.8 fps · 16.72 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+xmb: gameboot de «Donkey Kong 64»
+xmb: rendimiento medido: 59.8 fps · 16.73 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando «Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» (N64) con app:Mupen64Plus — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 03:39:36 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 03:39:37 Lanzando «Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» (N64) con app:Mupen64Plus
+[lylOS] 2027-01-02 03:39:37 APP: vigia de HOME armado=si (pid 11448); el detalle va en el registro de la app
+[lylOS] 2027-01-02 03:40:42 regreso: el vigia de HOME de la app (pid 11448) recogido en 1s
+[lylOS] 2027-01-02 03:40:42 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 03:40:42 El emulador cerro: «Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» codigo 137 tras 65s
+[lylOS] 2027-01-02 03:40:42 regreso: la sesion de «Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 03:40:42 residente: sesion terminada (codigo 137); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 137); recreando el video en el mismo proceso (pid 6475)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+xmb: rendimiento medido: 60.1 fps · 16.63 ms/cuadro (GPU: Mali-G57)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (46,142,227) presentes
+xmb: rendimiento medido: 60.0 fps · 16.66 ms/cuadro (GPU: Mali-G57)
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+xmb: rendimiento medido: 59.6 fps · 16.78 ms/cuadro (GPU: Mali-G57)
+libpng warning: iCCP: known incorrect sRGB profile
+xmb: gameboot de «From Russia With Love™»
+xmb: lanzando «007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It).iso» (PSP) con ppsspp202 — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 03:41:02 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 03:41:02 Lanzando «007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It).iso» (PSP) con ppsspp202
+[lylOS] 2027-01-02 03:42:18 regreso:  (pid 12629) recogido en 1s
+[lylOS] 2027-01-02 03:42:30 regreso:  (pid 12762) recogido en 1s
+[lylOS] 2027-01-02 03:42:30 HOME (menu de sesion): cierre seguro del juego
+[lylOS] 2027-01-02 03:42:32 El grupo no murio con SIGTERM tras 2s de gracia; se fuerza su muerte (SIGKILL al grupo)
+[lylOS] 2027-01-02 03:42:32 El emulador cerro: «007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It).iso» codigo 0 tras 90s
+[lylOS] 2027-01-02 03:42:32 regreso: la sesion de «007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It).iso» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 03:42:32 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6475)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+libpng warning: iCCP: known incorrect sRGB profile
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (49,144,228) presentes
+xmb: rendimiento medido: 59.5 fps · 16.81 ms/cuadro (GPU: Mali-G57)
+xmb: gameboot de «CTR - Crash Team Racing»
+xmb: lanzando «CTR - Crash Team Racing (USA).chd» (PS) con app:DuckStationActual2 — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 03:42:40 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 03:42:40 Lanzando «CTR - Crash Team Racing (USA).chd» (PS) con app:DuckStationActual2
+[lylOS] 2027-01-02 03:42:41 APP: vigia de HOME armado=si (pid 13051); el detalle va en el registro de la app
+[lylOS] 2027-01-02 03:42:54 regreso:  (pid 13175) recogido en 1s
+[lylOS] 2027-01-02 03:42:54 APP sin vigia de HOME: el vigia se detuvo (codigo 0); la aplicacion sigue sin el
+[lylOS] 2027-01-02 03:43:06 regreso:  (pid 13269) recogido en 1s
+[lylOS] 2027-01-02 03:43:07 APP: HOME (menu de sesion): cierre seguro de la aplicacion
+[lylOS] 2027-01-02 03:43:09 El grupo no murio con SIGTERM tras 2s de gracia; se fuerza su muerte (SIGKILL al grupo)
+[lylOS] 2027-01-02 03:43:09 APP regreso: aun quedan procesos del grupo de la aplicacion tras recoger al lider; se sigue con el regreso de todos modos
+[lylOS] 2027-01-02 03:43:09 El emulador cerro: «CTR - Crash Team Racing (USA).chd» codigo 0 tras 28s
+[lylOS] 2027-01-02 03:43:09 regreso: la sesion de «CTR - Crash Team Racing (USA).chd» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 03:43:09 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6475)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (38,137,225) presentes
+xmb: rendimiento medido: 59.8 fps · 16.71 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «EnviarRegistros» (/mnt/sdcard/mmcblk1p1/App/EnviarRegistros) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 03:43:16 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 03:43:16 Lanzando la aplicacion «EnviarRegistros» (/mnt/SDCARD/App/EnviarRegistros)
+[lylOS] 2027-01-02 03:43:16 APP: vigia de HOME armado=si (pid 13429); el detalle va en el registro de la app
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos.log
+================================================================
+[lanzador] 2027-01-02 03:25:57 REGRESO tipo=APP app=«EnviarRegistros» codigo=0 duracion=13s
+[lanzador] 2027-01-02 03:39:37 LANZANDO juego=«Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» sistema=N64 emulador=app:Mupen64Plus hora=03:39:37
+[lanzador] 2027-01-02 03:40:42 REGRESO juego=«Donkey Kong 64 (Europe) (En,Fr,De,Es).z64» sistema=N64 emulador=app:Mupen64Plus codigo=137 duracion=65s
+[lanzador] 2027-01-02 03:41:02 LANZANDO juego=«007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It).iso» sistema=PSP emulador=ppsspp202 hora=03:41:02
+[lanzador] 2027-01-02 03:42:14 MENU-RETOMA: HOME con el juego vivo: precaptura, detencion del grupo y retoma de la pantalla
+[lanzador] 2027-01-02 03:42:14 MENU-RETOMA: precaptura de fb0 escrita en Saves/lylOS/capturas/captura-20270102-034214.bmp (queda solo si se elige «Tomar captura»)
+[lanzador] 2027-01-02 03:42:14 MENU-RETOMA: grupo del emulador detenido (SIGSTOP); lanzando bin/menu-retoma
+[lanzador] 2027-01-02 03:42:16 MENU-RETOMA: resultado del menu: seguir
+[lanzador] 2027-01-02 03:42:18 MENU-RETOMA: pantalla devuelta y grupo despertado (SIGCONT); el emulador sigue vivo tras la devolucion
+[lanzador] 2027-01-02 03:42:18 MENU-RETOMA: seguir jugando; se rearma el vigia de HOME
+[lanzador] 2027-01-02 03:42:25 MENU-RETOMA: HOME con el juego vivo: precaptura, detencion del grupo y retoma de la pantalla
+[lanzador] 2027-01-02 03:42:25 MENU-RETOMA: precaptura de fb0 escrita en Saves/lylOS/capturas/captura-20270102-034225.bmp (queda solo si se elige «Tomar captura»)
+[lanzador] 2027-01-02 03:42:25 MENU-RETOMA: grupo del emulador detenido (SIGSTOP); lanzando bin/menu-retoma
+[lanzador] 2027-01-02 03:42:29 MENU-RETOMA: resultado del menu: salir
+[lanzador] 2027-01-02 03:42:30 MENU-RETOMA: pantalla devuelta y grupo despertado (SIGCONT); el emulador sigue vivo tras la devolucion
+[lanzador] 2027-01-02 03:42:32 SALIDA-POR-SUPERVISOR juego=«007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It).iso» sistema=PSP emulador=ppsspp202 (causa: HOME (menu de sesion: salir))
+[lanzador] 2027-01-02 03:42:32 REGRESO juego=«007 - From Russia with Love (Europe, Australia) (En,Fr,De,Es,It).iso» sistema=PSP emulador=ppsspp202 codigo=0 duracion=90s
+[lanzador] 2027-01-02 03:42:41 LANZANDO juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 hora=03:42:40
+[lanzador] 2027-01-02 03:42:51 MENU-RETOMA: HOME con el juego vivo: precaptura, detencion del grupo y retoma de la pantalla
+[lanzador] 2027-01-02 03:42:51 MENU-RETOMA: precaptura de fb0 escrita en Saves/lylOS/capturas/captura-20270102-034251.bmp (queda solo si se elige «Tomar captura»)
+[lanzador] 2027-01-02 03:42:51 MENU-RETOMA: grupo del emulador detenido (SIGSTOP); lanzando bin/menu-retoma
+[lanzador] 2027-01-02 03:42:53 MENU-RETOMA: resultado del menu: seguir
+[lanzador] 2027-01-02 03:42:54 MENU-RETOMA: pantalla devuelta y grupo despertado (SIGCONT); el emulador sigue vivo tras la devolucion
+[lanzador] 2027-01-02 03:42:54 MENU-RETOMA: seguir en el emulador de la tienda; se rearma el vigia de HOME
+[lanzador] 2027-01-02 03:43:03 MENU-RETOMA: HOME con el juego vivo: precaptura, detencion del grupo y retoma de la pantalla
+[lanzador] 2027-01-02 03:43:03 MENU-RETOMA: precaptura de fb0 escrita en Saves/lylOS/capturas/captura-20270102-034303.bmp (queda solo si se elige «Tomar captura»)
+[lanzador] 2027-01-02 03:43:03 MENU-RETOMA: grupo del emulador detenido (SIGSTOP); lanzando bin/menu-retoma
+[lanzador] 2027-01-02 03:43:05 MENU-RETOMA: resultado del menu: salir
+[lanzador] 2027-01-02 03:43:07 MENU-RETOMA: pantalla devuelta y grupo despertado (SIGCONT); el emulador sigue vivo tras la devolucion
+[lanzador] 2027-01-02 03:43:09 SALIDA-POR-SUPERVISOR juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 (causa: HOME (menu de sesion: salir))
+[lanzador] 2027-01-02 03:43:09 REGRESO juego=«CTR - Crash Team Racing (USA).chd» sistema=PS emulador=app:DuckStationActual2 codigo=0 duracion=28s
+[lanzador] 2027-01-02 03:43:16 LANZANDO tipo=APP app=«EnviarRegistros» ruta=/mnt/SDCARD/App/EnviarRegistros hora=03:43:16
+
+
+================================================================
+REGISTRO: Saves/lylOS/app.log
+================================================================
+Registros enviados: registros/registros-2027-01-02-032545.txt
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[vigia-home] HOME pulsado (codigo 172) en /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+
+
+================================================================
+REGISTRO: Saves/lylOS/energia.log
+================================================================
+[powerd] 2027-01-02 03:26:18 Menu de energia pedido a la pantalla (mantener POWER con el XMB vivo)
+[powerd] 2027-01-02 03:26:22 Menu de energia: la pantalla eligio «apagar»
+[powerd] 2027-01-02 03:26:22 Apagado (encendido mantenido)
+[powerd] 2027-01-02 03:29:47 === powerd de lylOS iniciado (etapa 4 v1.1) ===
+[powerd] 2027-01-02 03:29:47 Registros: energia=/mnt/SDCARD/Saves/lylOS/energia.log ventilador=/mnt/SDCARD/Saves/lylOS/ventilador.log
+[powerd] 2027-01-02 03:29:47 Ajustes restaurados: volumen=0 brillo=7 ventilador=alto
+[powerd] 2027-01-02 03:29:47 Bateria al iniciar: 83% (Discharging)
+[powerd] 2027-01-02 03:29:47 Ventilador: seccion iniciada y estado publicado en /tmp/lylos_ventilador
+[powerd] 2027-01-02 03:29:47 Boton de encendido (axp2202-pek): apropiacion exclusiva activada; ningun otro proceso recibira sus eventos
+[powerd] 2027-01-02 03:29:47 Dispositivos de entrada abiertos: 4
+[powerd] 2027-01-02 03:29:47 Audifonos al iniciar: no; altavoz encendido
+
+
+================================================================
+REGISTRO: Saves/lylOS/ventilador.log
+================================================================
+[fand] 2027-01-02 03:29:47 === Control del ventilador iniciado (etapa 4 v1.1) ===
+[fand] 2027-01-02 03:29:47 Perfil guardado: alto
+[fand] 2027-01-02 03:29:47 Curva automatica: <40:0 40:8 45:13 50:19 55:25 >=60:31 (bajada con histeresis de 3 C)
+[fand] 2027-01-02 03:29:47 Tope de fabrica: nodo user_max_state no presente (glob rc=3; firmware sin capa)
+[fand] 2027-01-02 03:29:47 Arranque: nivel 0/31; temperatura 43 C (zonas 42/43/40)
+[fand] 2027-01-02 03:29:47 Estado inicial publicado en /tmp/lylos_ventilador
+[fand] 2027-01-02 03:29:47 Ventilador: 31/31 (perfil fijo, temp 43 C)
+
+
+================================================================
+REGISTRO: Saves/lylOS/red.log
+================================================================
+2027-01-02 03:29:47 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 03:29:47 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 03:29:47 supplicant nuestro en marcha (pid 6592), ctrl propio en /var/run/lylos_wpa
+2027-01-02 03:29:47 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 03:29:49 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 03:29:49 pidiendo la IP con udhcpc
+2027-01-02 03:29:50 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 03:29:50 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 03:29:52 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 03:29:54 el supplicant (pid 6592) ya no existe: murio tras 6345 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 03:29:54 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 03:29:54 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 03:30:00 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 03:30:00 supplicant nuestro en marcha (pid 7958), ctrl propio en /var/run/lylos_wpa
+2027-01-02 03:30:00 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 03:30:02 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 03:30:02 pidiendo la IP con udhcpc
+2027-01-02 03:30:02 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 03:30:02 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 03:33:10 evento: <3>CTRL-EVENT-BSS-REMOVED 0 ac:a7:f1:03:52:fe
+
+
+================================================================
+REGISTRO: Saves/lylOS/red-error.log
+================================================================
+2027-01-02 03:29:47 redd iniciado (diseno nuevo 1.18): cfg=/mnt/SDCARD/Saves/lylOS/red.cfg ctrl=/var/run/lylos_wpa wifi=on bt=off
+2027-01-02 03:29:47 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 03:29:47 supplicant nuestro en marcha (pid 6592), ctrl propio en /var/run/lylos_wpa
+2027-01-02 03:29:47 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 03:29:49 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 03:29:49 pidiendo la IP con udhcpc
+2027-01-02 03:29:50 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 03:29:50 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 03:29:52 evento: <3>CTRL-EVENT-DISCONNECTED bssid=e8:1e:92:a6:4c:f8 reason=0 locally_generated=1
+2027-01-02 03:29:54 el supplicant (pid 6592) ya no existe: murio tras 6345 ms. Se declara muerto por el proceso, no por silencio.
+2027-01-02 03:29:54 la direccion vieja 192.168.3.84 se descarta: la interfaz queda sin IP
+2027-01-02 03:29:54 muerte joven #1: el relanzamiento espera 5000 ms
+2027-01-02 03:30:00 lanzando el supplicant (intento 1): /usr/sbin/wpa_supplicant -B -i wlan0 -c /mnt/SDCARD/Saves/lylOS/wpa_supplicant.conf >/dev/null 2>&1
+2027-01-02 03:30:00 supplicant nuestro en marcha (pid 7958), ctrl propio en /var/run/lylos_wpa
+2027-01-02 03:30:00 autoconexion: REASSOCIATE con 1 red(es) guardada(s) (intento 1)
+2027-01-02 03:30:02 evento: <3>CTRL-EVENT-REGDOM-CHANGE init=BEACON_HINT type=UNKNOWN
+2027-01-02 03:30:02 pidiendo la IP con udhcpc
+2027-01-02 03:30:02 DHCP: la interfaz tiene IP 192.168.3.84 (udhcpc -> 0)
+2027-01-02 03:30:02 conectado: red=Dormitorio ip=192.168.3.84
+2027-01-02 03:33:10 evento: <3>CTRL-EVENT-BSS-REMOVED 0 ac:a7:f1:03:52:fe
+
+
+================================================================
+REGISTRO: Saves/lylOS/powerd-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda.log
+================================================================
+[tienda] 2027-01-02 03:29:50 ayudante de la tienda iniciado (catalogo: https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json)
+[tienda] 2027-01-02 03:39:23 catalogo: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/catalogo.json
+[tienda] 2027-01-02 03:39:23 catalogo: actualizado (2072 bytes)
+[tienda] 2027-01-02 03:39:25 instalar Mupen64Plus: descargando https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/Mupen64Plus.zip
+[tienda] 2027-01-02 03:39:27 manifiesto: retiradas las fuentes anotadas por «Mupen64Plus»
+[tienda] 2027-01-02 03:39:27 manifiesto: agregada la fuente «Mupen64Plus» (Saves/Mupen64Plus/prueba.log)
+[tienda] 2027-01-02 03:39:27 registro: instalada «Mupen64Plus» en su version «1.2»
+[tienda] 2027-01-02 03:39:27 instalar Mupen64Plus: instalada en App/Mupen64Plus
+
+
+================================================================
+REGISTRO: Saves/lylOS/enviar-registros.log
+================================================================
+[enviar-registros] 2027-01-02 03:25:52 envio confirmado: registros/registros-2027-01-02-032545.txt (HTTP 201)
+[enviar-registros] limpieza tras ese envio: 15 vaciados, 2 borrados, 262369 bytes en total
+[enviar-registros]   vaciado: Saves/Mupen64Plus/prueba.log (0 bytes)
+[enviar-registros]   borrado: Saves/lylOS/actualizacion.log (1188 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/app.log (876 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/arranque.log (13153 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/capas-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/energia.log (973 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos-emu.log (4177 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos.log (5628 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red-error.log (1955 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red.log (1955 bytes)
+[enviar-registros]   borrado: Saves/lylOS/retroarch.log (227841 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda.log (147 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/usb-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/ventilador.log (581 bytes)
+[enviar-registros]   vaciado: Saves/spruce/spruce.log (3895 bytes)
+[enviar-registros] 2027-01-02 03:25:52 limpieza hecha: 15 vaciados, 2 borrados, 262369 bytes; el siguiente paquete empieza fresco
+[enviar-registros] 2027-01-02 03:25:52 Registros enviados: registros/registros-2027-01-02-032545.txt
+[pantalla-enviar] estado final en pantalla: «Registros enviados: registros/registros-2027-01-02-032545.txt»
+[pantalla-enviar] fin de la espera; se suelta la pantalla
+[pantalla-enviar] pantalla soltada y cerrada
+[enviar-registros] 2027-01-02 03:43:16 inicio (version local: 1.21)
+[enviar-registros] 2027-01-02 03:43:16 pantalla de espera lanzada (pid 13452)
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/arranque.log (19218 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+[pantalla-enviar] SDL iniciado, video=KMSDRM
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/lanzamientos.log (4116 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-enviar] renderer: opengles2
+[pantalla-enviar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-enviar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-enviar] pantalla lista: estado=/tmp/lylos-enviar-registros/estado.txt
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/app.log (1319 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/energia.log (973 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/ventilador.log (581 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/red.log (1807 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/red-error.log (1807 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+[enviar-registros] 2027-01-02 03:43:16 incluido: Saves/lylOS/tienda.log (843 bytes)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente sin archivo: Saves/lylOS/actualizacion.log
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente sin archivo: Saves/lylOS/usb-mtp.log
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente sin archivo: Saves/lylOS/retroarch.log
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente sin archivo: Saves/lylOS/retroarch-app.log
+[enviar-registros] 2027-01-02 03:43:16 fuentes: fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+
+
+================================================================
+REGISTRO: Saves/spruce/spruce.log
+================================================================
+2027-01-02 03:29:30 - ---------Starting up---------
+2027-01-02 03:29:30 - Performing read-only check
+2027-01-02 03:29:30 - mount line for SD card: /dev/mmcblk1p1 on /mnt/sdcard/mmcblk1p1 type vfat (rw,noatime,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=utf8,shortname=mixed,errors=continue)
+2027-01-02 03:29:30 - SD card does not appear to be read only
+2027-01-02 03:29:31 - DS firmware boot entries that exist and will be shown: BootMenu.nds, BootMenuDSi.nds
+2027-01-02 03:29:31 - set_performance called
+2027-01-02 03:29:31 - Setting cores online: 4567
+2027-01-02 03:29:31 - CPU Mode now locked to PERFORMANCE: 4567 @ 1992000
+2027-01-02 03:29:31 - Panel timing set to 60 Hz
+2027-01-02 03:29:31 - Started /mnt/SDCARD/spruce/smartpros/inputd/trimui_inputd
+2027-01-02 03:29:31 - Started ./trimui_scened
+2027-01-02 03:29:31 - Started ./trimui_btmanager
+2027-01-02 03:29:31 - Started ./hardwareservice
+2027-01-02 03:29:31 - Mounted a tmpfs at /dev/shm (stock firmware had none)
+2027-01-02 03:29:31 - apply-switch-action: switch action cleared (selected '')
+2027-01-02 03:29:31 - json: can't update /mnt/SDCARD/App/-FirmwareUpdate-/config.json: no such file
+2027-01-02 03:29:31 - Launching common startup watchdogs
+2027-01-02 03:29:31 - Auto Resume skipped (no save_active flag)
+2027-01-02 03:29:31 - Selected boot action is .
+2027-01-02 03:29:31 - json: can't update /mnt/SDCARD/App/-Updater/config.json: no such file
+2027-01-02 03:29:31 - Starting main loop
+2027-01-02 03:29:31 - No update file found; hiding Updater app
+2027-01-02 03:29:31 - NACIMIENTO-SPRUCE: principal.sh copiado a la RAM; se sigue desde ahi
+2027-01-02 03:29:31 - No swapfile requested by user settings.
+2027-01-02 03:29:31 - NACIMIENTO-SPRUCE: principal.sh sustituido por el traspaso a lylOS; apagando los vigilantes de SpruceOS
+2027-01-02 03:29:31 - wifi_watchdog.sh: started
+2027-01-02 03:29:31 - power_button_watchdog.sh: Started up.
+2027-01-02 03:29:31 - power_button_watchdog.sh: Monitoring power button events on /dev/input/event2
+2027-01-02 03:29:31 - ZRAM enabled: 504864768 bytes
+2027-01-02 03:29:31 - menubutton_watchdog.sh: Started up.
+2027-01-02 03:29:31 - volume_sync_watchdog.sh: Started up.
+2027-01-02 03:29:33 - NACIMIENTO-SPRUCE: detenido: battery_level_watchdog (pid 1664)
+2027-01-02 03:29:33 - bluetooth.sh: off
+2027-01-02 03:29:34 - NACIMIENTO-SPRUCE: detenido: power_button_watchdog (pid 1666)
+2027-01-02 03:29:35 - NACIMIENTO-SPRUCE: detenido: buttons_watchdog (pid 1668)
+2027-01-02 03:29:36 - NACIMIENTO-SPRUCE: detenido: buttons_watchdog (pid 1804)
+2027-01-02 03:29:37 - NACIMIENTO-SPRUCE: detenido: wifi_watchdog (pid 1676)
+2027-01-02 03:29:38 - NACIMIENTO-SPRUCE: detenido: volume_sync_watchdog (pid 1758)
+2027-01-02 03:29:38 - NACIMIENTO-SPRUCE: detenido: volume_sync_watchdog (pid 1816)
+2027-01-02 03:29:42 - NACIMIENTO-SPRUCE: detenido: getevent (pid 1766)
+2027-01-02 03:29:43 - NACIMIENTO-SPRUCE: detenido: inotifywait (pid 1815)
+2027-01-02 03:29:46 - NACIMIENTO-SPRUCE: traspaso: exec al supervisor de lylOS (LYLOS_NACIMIENTO_SPRUCE=1)
+2027-01-02 03:29:51 - Starting WiFi and RAOfflineProxy (no first frame after 20 s)
+2027-01-02 03:29:51 - RAOfflineProxy: stop-proxy failed: 
+2027-01-02 03:29:51 - Performing read-only check
+2027-01-02 03:29:51 - mount line for SD card: /dev/mmcblk1p1 on /mnt/sdcard/mmcblk1p1 type vfat (rw,noatime,fmask=0000,dmask=0000,allow_utime=0022,codepage=437,iocharset=utf8,shortname=mixed,errors=continue)
+2027-01-02 03:29:51 - SD card does not appear to be read only
+2027-01-02 03:29:51 - WiFi turned off
+2027-01-02 03:29:51 - Update Check: Current version: 4.7.1
+2027-01-02 03:29:51 - Missing device_wifi_power_off function
+2027-01-02 03:30:04 - Update Check: Comparing versions: 4.7.0 vs 4.7.1
+2027-01-02 03:30:04 - Update Check: Current version is up to date
+
+
+================================================================
+REGISTRO: Saves/DuckStationActual2/prueba.log
+================================================================
+[actual2] v1.3: settings.ini fijado en escala x2, aspecto 16:9, sin hack de pantalla ancha, interfaz encendida y menu en Button5 (evdev)
+[actual2] v1.3: escala.txt presente pero ignorado; escala fija x2
+=== arranque DuckStation actual2 7bb58f6 escala x2 Sat Jan  2 03:42:41 UTC 2027 ===
+[actual2] /sys/devices/system/cpu/cpufreq/policy0/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpufreq/policy4/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor: performance -> performance
+[actual2] /sys/devices/system/cpu/cpu7/cpufreq/scaling_governor: performance -> performance
+[actual2] /sys/class/devfreq/1800000.gpu/governor: performance -> performance
+[actual2] /sys/class/devfreq/3120000.dmcfreq/governor: performance -> performance
+[    0.0309] [37m[1mI/Core: Program Path: /mnt/sdcard/mmcblk1p1/App/DuckStationActual2/duckstation-nogui[0m
+[    0.0356] [37mD/Core: AppRoot Directory: /mnt/sdcard/mmcblk1p1/App/DuckStationActual2[0m
+[    0.0357] [37mD/Core: DataRoot Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation[0m
+[    0.0357] [37mD/Core: Resources Directory: /mnt/sdcard/mmcblk1p1/App/DuckStationActual2/resources[0m
+[    0.0357] [37m[1mI/Core: Loading config from /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/settings.ini.[0m
+[    0.0713] [37mD/Settings: BIOS Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/bios[0m
+[    0.0714] [37mD/Settings: Cache Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/cache[0m
+[    0.0714] [37mD/Settings: Cheats Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/cheats[0m
+[    0.0714] [37mD/Settings: Covers Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/covers[0m
+[    0.0714] [37mD/Settings: Game Icons Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/gameicons[0m
+[    0.0714] [37mD/Settings: Game Settings Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/gamesettings[0m
+[    0.0714] [37mD/Settings: Input Profile Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/inputprofiles[0m
+[    0.0714] [37mD/Settings: MemoryCards Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/memcards[0m
+[    0.0714] [37mD/Settings: Overlays Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/resources/overlays[0m
+[    0.0714] [37mD/Settings: Patches Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/patches[0m
+[    0.0714] [37mD/Settings: Resources Directory: /mnt/sdcard/mmcblk1p1/App/DuckStationActual2/resources[0m
+[    0.0714] [37mD/Settings: SaveStates Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/savestates[0m
+[    0.0714] [37mD/Settings: Screenshots Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/screenshots[0m
+[    0.0714] [37mD/Settings: Shaders Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/shaders[0m
+[    0.0714] [37mD/Settings: Subchannels Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/subchannels[0m
+[    0.0715] [37mD/Settings: Textures Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/textures[0m
+[    0.0715] [37mD/Settings: User Resources Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/resources[0m
+[    0.0715] [37mD/Settings: Videos Directory: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/videos[0m
+[    0.0820] [37m[1mI/Host: Escala de resolucion interna: x2 (entera en esta version)[0m
+[    0.0821] [37m[1mI/CodeCache: Using JIT buffer section of size 50331648 at 0x5572247000 (0xE17000 bytes / 15 MB away)[0m
+[    0.0822] [37m[1mI/Bus: Allocating shared memory map.[0m
+[    0.0904] [32m[1mV/Bus: RAM is mapped at 0x7f88254000.[0m
+[    0.0904] [32m[1mV/Bus: BIOS is mapped at 0x7f871d4000.[0m
+[    0.0906] [37m[1mI/Bus: Fastmem base: 0x7e871d4000[0m
+[    0.0906] [32m[1mV/System: Memory allocation took 8.494695 ms.[0m
+[    0.0937] [31m[1mE(AddBinding): Invalid binding: 'SDL-0/Button5'[0m
+[    0.0938] [37m[1mI/Core: DuckStation for Linux (arm64)[0m
+[    0.0939] [37m[1mI/Core: Version: 7bb58f6 [master][0m
+[    0.0939] [37m[1mI/Core: SCM Timestamp: 2026-12-30[0m
+[    0.0939] [37m[1mI/Core: Host CPU: Unknown[0m
+[    0.0939] [37m[1mI/Core: CPU has 8 logical processor(s) and 8 core(s) across 2 cluster(s).[0m
+[    0.1695] [37m[1mI/Host: evdev: /dev/input/event4 'TRIMUI Player1' (8 ejes)[0m
+[    0.1701] [37m[1mI/Host: DuckStation directo TG5050 7bb58f6 (master) arrancando '/mnt/SDCARD/Roms/PS/CTR - Crash Team Racing (USA).chd'[0m
+[    0.1701] [37m[1mI/System: Boot Path: /mnt/SDCARD/Roms/PS/CTR - Crash Team Racing (USA).chd[0m
+[    0.1701] [37m[1mI/System: Loading CD image 'CTR - Crash Team Racing (USA).chd'...[0m
+[    0.2075] [37m[1mI/System: Auto-detected console NTSC-U region for '/mnt/SDCARD/Roms/PS/CTR - Crash Team Racing (USA).chd' (region NTSC-U)[0m
+[    0.3124] [37m[1mI/GameDatabase: Database load of 10765 entries took 57ms.[0m
+[    0.3127] [36m[1mI/System: No game settings found (tried 'SCUS-94426.ini')[0m
+[    0.3129] [31m[1mE(AddBinding): Invalid binding: 'SDL-0/Button5'[0m
+[    0.3130] [37m[1mI/GameDatabase: GameDB: Display active start offset set to 7.[0m
+[    0.3130] [37m[1mI/GameDatabase: GameDB: Display active end offset set to 7.[0m
+[    0.3143] [38;5;202mI/Achievements: RA Hash: e5e13057a965c79ba7fc2334993baec2[0m
+[    0.3143] [37m[1mI/System: Game: CTR - Crash Team Racing | SCUS-94426 | HASH-33E492862A579D81[0m
+[    0.3164] [37m[1mI/System: Console Region: NTSC-U/C (US, Canada)[0m
+[    0.3165] [37m[1mI/BIOS: Searching for a NTSC-U BIOS in '/mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/bios'...[0m
+[    0.3274] [37m[1mI/System: Using BIOS: SCPH-1001, 5003, DTL-H1201, H3001 (v2.2 12-04-95 A)[0m
+[    0.3274] [37m[1mI/System: BIOS Version: 2.2[0m
+[    0.3274] [37m[1mI/System: BIOS Region: NTSC-U[0m
+[    0.3279] [37m[1mI/VideoThread: Reconfiguring video thread.[0m
+[    0.3280] [37m[1mI/VideoThread: Trying to create a Vulkan GPU device...[0m
+[    0.3281] [37m[1mI/GPUDevice: Main render window is 1280x720.[0m
+[    0.3288] [37m[1mI/GPUDevice: Creating new Vulkan instance (debug false, wtype 7)...[0m
+[    0.3432] [32m[1mI/GPUDevice: VK_KHR_get_physical_device_properties2 is supported[0m
+[    0.3432] [38;5;202mI/GPUDevice: VK_KHR_get_surface_capabilities2 is NOT supported[0m
+[    0.3432] [38;5;202mI/GPUDevice: VK_KHR_surface_maintenance1 is NOT supported[0m
+[    0.3433] [37m[1mI/GPUDevice: Supported instance version: 1.3.296, requesting version 1.1.0[0m
+[    0.3473] [37m[1mI/GPUDevice: No GPU requested, using first (Mali-G57)[0m
+[    0.3475] [37m[1mI/GPUDevice: VK_KHR_display: 1 display(s), 2 plane(s), requested 1280x720 @ 0.000 Hz[0m
+[    0.3475] [37m[1mI/GPUDevice: VK_KHR_display: display 'DSI' mode 1280x720 @ 60.000 Hz[0m
+[    0.3475] [37m[1mI/GPUDevice: VK_KHR_display: using 1280x720 @ 60.000 Hz on plane 0[0m
+[    0.3476] [37m[1mI/GPUDevice: Driver type set to ARMProprietary.[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_EXT_external_memory_host is NOT supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_EXT_fragment_shader_interlock is NOT supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_EXT_memory_budget is NOT supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_EXT_pipeline_creation_cache_control is NOT supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_EXT_rasterization_order_attachment_access is NOT supported[0m
+[    0.3476] [32m[1mI/GPUDevice: VK_KHR_driver_properties is supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_KHR_dynamic_rendering is NOT supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_KHR_dynamic_rendering_local_read is NOT supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_KHR_maintenance4 is NOT supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_KHR_maintenance5 is NOT supported[0m
+[    0.3476] [38;5;202mI/GPUDevice: VK_KHR_present_wait is NOT supported[0m
+[    0.3477] [38;5;202mI/GPUDevice: VK_KHR_push_descriptor is NOT supported[0m
+[    0.3477] [38;5;202mI/GPUDevice: VK_KHR_swapchain_maintenance1 is NOT supported[0m
+[    0.3477] [32m[1mI/GPUDevice: VK_KHR_timeline_semaphore is supported[0m
+[    0.3533] [33m[1mW(SetFeatures): Vulkan driver is missing dual-source blending. This will have an impact on performance.[0m
+[    0.3533] [37m[1mI/GPUDevice: Max texel buffer elements: 268435456[0m
+[    0.3533] [37m[1mI/GPUDevice: Supported device API version: 1.2.225, using version 1.1.0 for allocator.[0m
+[    0.3547] [33m[1mW(SelectPresentMode): Mailbox not supported for vsync-disabled, using FIFO.[0m
+[    0.4211] [37m[1mI/GPUDevice: Render API: Vulkan Version 110[0m
+[    0.4211] [37m[1mI/GPUDevice: Graphics Driver Info:[0m
+[    0.4211] [37m[1mI/GPUDevice: Driver 32.0.0[0m
+[    0.4211] [37m[1mI/GPUDevice: Vulkan 1.2.225[0m
+[    0.4211] [37m[1mI/GPUDevice: Conformance Version 1.2.6.0[0m
+[    0.4211] [37m[1mI/GPUDevice: v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919[0m
+[    0.4211] [37m[1mI/GPUDevice: Mali-G57[0m
+[    0.4211] [37m[1mI/GPUDevice: Mali-G57[0m
+[    0.4277] [37m[1mI/GPUDevice: Loading 222637 byte pipeline cache with hash ab8c6df449c0925d3f02d26e4186f72271cfee24[0m
+[    0.4280] [37m[1mI/ImGuiManager: TG5050: OSD/ImGui desactivado a proposito (v4), velocidad por registro[0m
+[    0.4280] [37m[1mI/VideoThread: GPU device created in 100.03ms[0m
+[    0.4332] [37m[1mI/GPU_SW: Using SIMD software rasterizer implementation.[0m
+[    0.4398] [37m[1mI/GPU_HW: Resolution Scale: 2 (2048x1024), maximum 16[0m
+[    0.4398] [37m[1mI/GPU_HW: Multisampling: 1x[0m
+[    0.4398] [37m[1mI/GPU_HW: Dithering: True Color[0m
+[    0.4398] [37m[1mI/GPU_HW: Deinterlacing: Progressive (Optimal) (scaled)[0m
+[    0.4398] [37m[1mI/GPU_HW: Force round texture coordinates: Disabled[0m
+[    0.4398] [37m[1mI/GPU_HW: Disable upscaled direct textures: Disabled[0m
+[    0.4398] [37m[1mI/GPU_HW: Filter framebuffer uploads: Disabled (minimum size: 1x1)[0m
+[    0.4398] [37m[1mI/GPU_HW: Texture Filtering: Nearest-Neighbor/Nearest-Neighbor[0m
+[    0.4398] [37m[1mI/GPU_HW: Dual-source blending: Not supported[0m
+[    0.4398] [37m[1mI/GPU_HW: Clamping UVs: NO[0m
+[    0.4398] [37m[1mI/GPU_HW: Depth buffer: NO[0m
+[    0.4399] [37m[1mI/GPU_HW: Downsampling: Disabled[0m
+[    0.4399] [37m[1mI/GPU_HW: Wireframe rendering: Disabled[0m
+[    0.4399] [37m[1mI/GPU_HW: Line detection: Disabled[0m
+[    0.4399] [37m[1mI/GPU_HW: Using software renderer for readbacks: NO[0m
+[    0.4399] [37m[1mI/GPU_HW: VRAM readback conversion: Compute[0m
+[    0.4399] [37m[1mI/GPU_HW: Separate sprite shaders: NO[0m
+[    0.4401] [37m[1mI/GPU_HW: Shader blending allowed: NO[0m
+[    0.4401] [37m[1mI/GPU_HW: Shader blending preferred: NO[0m
+[    0.4401] [37m[1mI/GPU_HW: Use ROV for shader blending: NO[0m
+[    0.4401] [37m[1mI/GPU_HW: Write mask as depth: YES[0m
+[    0.4401] [37m[1mI/GPU_HW: Depth buffer is needed in D16.[0m
+[    0.4401] [37m[1mI/GPU_HW: Using ROV depth: NO[0m
+[    0.4401] [37m[1mI/GPU_HW: Using real depth buffer: YES[0m
+[    0.4401] [37m[1mI/GPU_HW: Using feedback loops: NO[0m
+[    0.4401] [37m[1mI/GPU_HW: Compiling 3 vertex shaders, 200 fragment shaders, and 414 pipelines.[0m
+[    0.4963] [37m[1mI/GPU_HW: Compiling resolution dependent pipelines took 0.59 ms.[0m
+[    0.4964] [37m[1mI/GPU_HW: Pipeline creation took 56.21 ms.[0m
+[    0.5023] [37m[1mI/GPU_HW: Created HW framebuffer of 2048x1024[0m
+[    0.5033] [37m[1mI/VideoThread: GPU backend created in 75.27ms[0m
+[    0.5044] [33m[1mW(UpdateMappedRAMSize): RAM mapped size changed to 8 MB[0m
+[    0.5109] [37m[1mI/CDROM: Inserting new media, disc region: NTSC-U, console region: NTSC-U[0m
+[    0.5109] [37m[1mI/SPU: Creating 'Cubeb' audio stream, sample rate = 44100, buffer = 50, latency = 20, stretching = TimeStretch[0m
+[    0.5133] [37m[1mI/AudioStream: Creating Cubeb context with default driver...[0m
+[    0.5215] [33m[1mW(Initialize): Minimum latency is above requested latency: 1764 vs 896, adjusting to compensate.[0m
+[    0.5307] [37m[1mI/Controller: Controller 1 switched to analog mode.[0m
+[    0.5308] [37m[1mI/System: Memory Card 1: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/memcards/CTR - Crash Team Racing (USA)_1.mcd[0m
+[    0.5310] [37m[1mI/Pad: Memory card slot 0: /mnt/sdcard/mmcblk1p1/Saves/DuckStationActual2/duckstation/memcards/CTR - Crash Team Racing (USA)_1.mcd[0m
+[    0.5310] [37m[1mI/Pad: Memory card slot 1: <unplugged>[0m
+[    0.5310] [37m[1mI/Pad: Memory card slot 2: <unplugged>[0m
+[    0.5310] [37m[1mI/Pad: Memory card slot 3: <unplugged>[0m
+[    0.5311] [37m[1mI/Pad: Memory card slot 4: <unplugged>[0m
+[    0.5311] [37m[1mI/Pad: Memory card slot 5: <unplugged>[0m
+[    0.5311] [37m[1mI/Pad: Memory card slot 6: <unplugged>[0m
+[    0.5311] [37m[1mI/Pad: Memory card slot 7: <unplugged>[0m
+[    0.5311] [31m[1mE(InhibitScreensaver): Set screensaver inhibit failed: [0m
+[    0.5311] [37m[1mI/ImGuiManager: OSD [ScreensaverInhibit]: Failed to inhibit screensaver[0m
+[    0.5311] [37m[1mI/ImGuiManager: [0m
+[    0.5311] [37m[1mI/System: System booted in 361.02ms[0m
+[    0.6005] [37m[1mI/Bus: Kernel initialized.[0m
+[    5.5389] [37m[1mI/GPU: TG5050 velocidad: 100.1% (8.9 fps, 60.0 vps)[0m
+
+
+================================================================
+REGISTRO: Saves/Mupen64Plus/prueba.log
+================================================================
+=== arranque Mupen64Plus 2.6.0 (v1.2, cascada) Sat Jan  2 03:39:37 UTC 2027 ===
+[mupen] /sys/devices/system/cpu/cpufreq/policy0/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpufreq/policy4/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu7/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/class/devfreq/1800000.gpu/governor: performance -> performance
+[mupen] /sys/class/devfreq/3120000.dmcfreq/governor: performance -> performance
+--- intento: video=mupen64plus-video-rice.so sdl=empacada ---
+ __  __                         __   _  _   ____  _             
+|  \/  |_   _ _ __   ___ _ __  / /_ | || | |  _ \| |_   _ ___ 
+| |\/| | | | | '_ \ / _ \ '_ \| '_ \| || |_| |_) | | | | / __|  
+| |  | | |_| | |_) |  __/ | | | (_) |__   _|  __/| | |_| \__ \  
+|_|  |_|\__,_| .__/ \___|_| |_|\___/   |_| |_|   |_|\__,_|___/  
+             |_|         https://mupen64plus.org/               
+Mupen64Plus Console User-Interface Version 2.6.0
+
+UI-Console Error: dlopen('/usr/local/lib/libmupen64plus.so.2') failed: /usr/local/lib/libmupen64plus.so.2: cannot open shared object file: No such file or directory
+[vigia-mando] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] 1 fuente(s) con SELECT+START; esperando el combo (ambos mantenidos 400 ms)
+UI-Console: attached to core library 'Mupen64Plus Core' version 2.6.0
+UI-Console:             Includes support for Dynamic Recompiler.
+Core: Using full mem base
+Core: Goodname: Donkey Kong 64 (E) (M4) [!]
+Core: Name: DONKEY KONG 64      
+Core: MD5: 118E9CE360B97A6F8DAB2C9F30660BF5
+Core: CRC: 11936D8C 6F2C4B43
+Core: Imagetype: .z64 (native)
+Core: Rom size: 33554432 bytes (or 32 Mb or 256 Megabits)
+Core: Version: 1449
+Core: Manufacturer: Nintendo
+Core: Country: Europe (0x50)
+UI-Console Status: Cheat codes disabled.
+UI-Console: using Video plugin: 'Mupen64Plus OpenGL Video Plugin by Rice' v2.6.0
+UI-Console: using Audio plugin: 'Mupen64Plus SDL Audio Plugin' v2.6.0
+Input Warning: missing config key 'Mempak switch' for controller 1 button 14
+Input Warning: missing config key 'Rumblepak switch' for controller 1 button 15
+UI-Console: using Input plugin: 'Mupen64Plus SDL Input Plugin' v2.6.0
+UI-Console: using RSP plugin: 'Hacktarux/Azimer High-Level Emulation RSP Plugin' v2.6.0
+Core Warning: Input plugin does not contain VRU support.
+Core: input plugin did not specify a render callback; there will be no on screen display by the input plugin.
+Input: 1 SDL joysticks were found.
+Input Warning: missing config key 'Mempak switch' for controller 1 button 14
+Input Warning: missing config key 'Rumblepak switch' for controller 1 button 15
+Input: N64 Controller #1: Using manual config for SDL joystick 0
+Input: 1 controller(s) found, 1 plugged in and usable in the emulator
+Input: Rumble activated on N64 joystick #1
+Input Warning: Joystick #2 doesn't support rumble effect
+Input Warning: Joystick #3 doesn't support rumble effect
+Input Warning: Joystick #4 doesn't support rumble effect
+Input: Mupen64Plus SDL Input Plugin version 2.6.0 initialized.
+RSP: RSP Fallback disabled !
+Core: Using video capture backend: dummy
+Core: Game controller 0 (Standard controller) has a Memory pak plugged in
+Core: Game controller 1 (Standard controller) has a Memory pak plugged in
+Core: Game controller 2 (Standard controller) has a Memory pak plugged in
+Core: Game controller 3 (Standard controller) has a Memory pak plugged in
+Core: Using CIC type X105
+Video Error: Could not find .ini file: RiceVideoLinux.ini
+Video Error: Unable to read ini file from disk
+Video: ROM (CRC 8c6d9311434b2c6f-50) not found in INI file
+Video: Initializing OpenGL Device Context.
+Core: Setting 32-bit video mode: 0x0
+Video: Using OpenGL: Mali-G57 - OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 : ARM
+Audio: Using resampler src
+Audio: Initializing SDL audio subsystem...
+Input: Rumble activated on N64 joystick #1
+Input Warning: Joystick #2 doesn't support rumble effect
+Input Warning: Joystick #3 doesn't support rumble effect
+Input Warning: Joystick #4 doesn't support rumble effect
+Core: Initializing 4 RDRAM modules for a total of 8 MB
+Core: Starting R4300 emulator: Dynamic Recompiler
+Core: Init new dynarec
+Audio: Initializing SDL audio subsystem...
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+[mupen] la sesion buena murio por senal (codigo 137); dmesg:
+[  676.996197]  oom_kill_process+0x228/0x22c
+[  676.996867] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[  676.997092] [  11512]     0 11512   408753   167319  1466368    29756             0 mupen64plus
+[  676.997137] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/,task=mupen64plus,pid=11512,uid=0
+[  676.997243] Out of memory: Killed process 11512 (mupen64plus) total-vm:1635012kB, anon-rss:0kB, file-rss:669208kB, shmem-rss:68kB, UID:0 pgtables:1432kB oom_score_adj:0
+[mupen] combo bueno: Rice:empacada (queda recordado)
+codigo de salida: 137
+
+
+================================================================
+REGISTRO: Saves/lylOS/capas-info.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos-emu.log
+================================================================
+[menu-retoma] arranque: el grupo del emulador ya esta detenido; retomando la pantalla
+[menu-retoma] entrada: 5 fuente(s) escuchando (sin apropiarse de ninguna)
+[menu-retoma] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[menu-retoma] renderer: opengles2
+[menu-retoma] fuentes: negrita=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf
+[menu-retoma] RETOMA HECHA: el menu de sesion esta en pantalla y el juego sigue detenido
+[menu-retoma] elegido: «Seguir jugando»
+[menu-retoma] resultado escrito: «seguir»
+[menu-retoma] DEVOLUCION: video desmontado por completo; la pantalla queda libre y el menu sale
+[menu-retoma] arranque: el grupo del emulador ya esta detenido; retomando la pantalla
+[menu-retoma] entrada: 5 fuente(s) escuchando (sin apropiarse de ninguna)
+[menu-retoma] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[menu-retoma] renderer: opengles2
+[menu-retoma] fuentes: negrita=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf
+[menu-retoma] RETOMA HECHA: el menu de sesion esta en pantalla y el juego sigue detenido
+[menu-retoma] elegido: «Salir al XMB»
+[menu-retoma] resultado escrito: «salir»
+[menu-retoma] DEVOLUCION: video desmontado por completo; la pantalla queda libre y el menu sale
+[menu-retoma] arranque: el grupo del emulador ya esta detenido; retomando la pantalla
+[menu-retoma] entrada: 5 fuente(s) escuchando (sin apropiarse de ninguna)
+[menu-retoma] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[menu-retoma] renderer: opengles2
+[menu-retoma] fuentes: negrita=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf
+[menu-retoma] RETOMA HECHA: el menu de sesion esta en pantalla y el juego sigue detenido
+[menu-retoma] elegido: «Seguir jugando»
+[menu-retoma] resultado escrito: «seguir»
+[menu-retoma] DEVOLUCION: video desmontado por completo; la pantalla queda libre y el menu sale
+[menu-retoma] arranque: el grupo del emulador ya esta detenido; retomando la pantalla
+[menu-retoma] entrada: 5 fuente(s) escuchando (sin apropiarse de ninguna)
+[menu-retoma] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[menu-retoma] renderer: opengles2
+[menu-retoma] fuentes: negrita=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf
+[menu-retoma] RETOMA HECHA: el menu de sesion esta en pantalla y el juego sigue detenido
+[menu-retoma] elegido: «Salir al XMB»
+[menu-retoma] resultado escrito: «salir»
+[menu-retoma] DEVOLUCION: video desmontado por completo; la pantalla queda libre y el menu sale
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-info.log
+================================================================
+
