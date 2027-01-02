@@ -32,12 +32,12 @@
     "version": "1.4"
   },
   {
-    "descripcion": "Mide los indices reales de los botones del mando tal como los ve SDL (no la tabla evdev de RetroArch): por eso en Mupen64Plus el SELECT fisico actua como START. Abre la app y presiona los botones en el orden que se te indique por el chat; la app no dibuja nada y corre dos rondas de 120 segundos (una contra la SDL del sistema y otra contra la SDL empacada de Mupen64Plus), asi que repite la secuencia en la segunda ronda tambien. Espera a que se cierre sola (unos 4 minutos en total) y despues sube registros con Enviar Registros: todo queda en Saves/ProbadorBotones/prueba.log.",
+    "descripcion": "Nueva versión con pantalla propia y asistente guiado: la app se adueña de la pantalla completa y te va pidiendo cada botón en grande («Presiona: A»); al presionarlo muestra lo que SDL vio («A = botón 6 ✓») y avanza sola al siguiente paso. Dos rondas de 20 pasos (una con la SDL del sistema y otra con la SDL empacada de Mupen64Plus) para medir los índices reales del mando y corregir el mapeo de Mupen64Plus, donde el SELECT físico actúa como START porque SDL numera el mando distinto que RetroArch. Cada paso espera 15 segundos y sigue aunque no presiones nada; al final avisa «Listo. Ya puedes subir registros». Todo queda en Saves/ProbadorBotones/prueba.log (súbelo con Enviar Registros).",
     "id": "ProbadorBotones",
     "nombre": "Probador de botones",
-    "tamano": 5101,
+    "tamano": 16308,
     "url": "https://raw.githubusercontent.com/LYLf3ver/lylos/main/tienda/ProbadorBotones.zip",
-    "version": "1.0"
+    "version": "1.1"
   },
   {
     "id": "BootLogo",
