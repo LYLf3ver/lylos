@@ -1,0 +1,391 @@
+lylOS — paquete de registros
+Fecha: 2027-01-02 04:18:16
+Version de lylOS: 1.21
+Archivo en el repo: registros/registros-2027-01-02-041816.txt
+Manifiesto de fuentes: Saves/lylOS/registros-fuentes.txt
+
+================================================================
+RESUMEN DE FUENTES
+================================================================
+fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+fuente sin archivo: Saves/lylOS/actualizacion.log
+fuente sin archivo: Saves/lylOS/usb-mtp.log
+fuente sin archivo: Saves/lylOS/retroarch.log
+fuente sin archivo: Saves/lylOS/retroarch-app.log
+fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+fuente incluida: sistema-enviar-registros -> Saves/lylOS/enviar-registros.log (de lista interna)
+fuente incluida: sistema-spruce -> Saves/spruce/spruce.log (de lista interna)
+fuente sin archivo: Saves/DuckStationPrueba/prueba.log
+fuente duplicada (omitida): sistema-arranque -> Saves/lylOS/arranque.log
+fuente duplicada (omitida): sistema-lanzamientos -> Saves/lylOS/lanzamientos.log
+fuente duplicada (omitida): sistema-aplicaciones -> Saves/lylOS/app.log
+fuente duplicada (omitida): sistema-energia -> Saves/lylOS/energia.log
+fuente duplicada (omitida): sistema-ventilador -> Saves/lylOS/ventilador.log
+fuente duplicada (omitida): sistema-red -> Saves/lylOS/red.log
+fuente duplicada (omitida): sistema-red-error -> Saves/lylOS/red-error.log
+fuente duplicada (omitida): sistema-powerd-error -> Saves/lylOS/powerd-error.log
+fuente duplicada (omitida): sistema-tienda -> Saves/lylOS/tienda.log
+fuente duplicada (omitida): sistema-actualizacion -> Saves/lylOS/actualizacion.log
+fuente duplicada (omitida): sistema-usb-mtp -> Saves/lylOS/usb-mtp.log
+fuente duplicada (omitida): sistema-retroarch -> Saves/lylOS/retroarch.log
+fuente duplicada (omitida): sistema-retroarch-app -> Saves/lylOS/retroarch-app.log
+fuente duplicada (omitida): sistema-duckstation -> Saves/lylOS/duckstation/arranque.log
+fuente duplicada (omitida): sistema-enviar-registros -> Saves/lylOS/enviar-registros.log
+fuente duplicada (omitida): sistema-spruce -> Saves/spruce/spruce.log
+fuente duplicada (omitida): duckstation-prueba -> Saves/DuckStationPrueba/prueba.log
+fuente sin archivo: Saves/DuckStationActual2/prueba.log
+fuente incluida: Mupen64Plus -> Saves/Mupen64Plus/prueba.log (de manifiesto)
+fuente incluida: barrido -> Saves/lylOS/capas-info.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/lanzamientos-emu.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/tienda-error.log (de barrido de Saves/lylOS)
+fuente incluida: barrido -> Saves/lylOS/usb-info.log (de barrido de Saves/lylOS)
+
+================================================================
+REGISTRO: Saves/lylOS/arranque.log
+================================================================
+[lylOS] 2027-01-02 04:10:02 regreso: el vigia de HOME de la app (pid 19718) recogido en 1s
+[lylOS] 2027-01-02 04:10:02 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 04:10:02 La aplicacion cerro: «EnviarRegistros» codigo 0 tras 7s
+[lylOS] 2027-01-02 04:10:02 regreso: la sesion de la aplicacion «EnviarRegistros» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 04:10:02 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6475)
+xmb: aviso del supervisor al volver: Registros enviados: registros/registros-2027-01-02-040955.txt
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (36,135,223) presentes
+xmb: rendimiento medido: 62.3 fps · 16.05 ms/cuadro (GPU: Mali-G57)
+xmb: gameboot de «The Legend of Zelda - Ocarina of Time»
+xmb: lanzando «The Legend of Zelda - Ocarina of Time.z64» (N64) con app:Mupen64Plus — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 04:10:11 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 04:10:11 Lanzando «The Legend of Zelda - Ocarina of Time.z64» (N64) con app:Mupen64Plus
+[lylOS] 2027-01-02 04:10:11 APP: vigia de HOME armado=si (pid 20474); el detalle va en el registro de la app
+[lylOS] 2027-01-02 04:17:53 regreso:  (pid 22124) ya habia terminado; recogido sin esperar
+[lylOS] 2027-01-02 04:17:53 APP: HOME (menu de sesion): cierre seguro de la aplicacion
+[lylOS] 2027-01-02 04:17:58 regreso: el grupo del emulador murio tras el SIGTERM en 1s (gracia de 2s; no hizo falta SIGKILL)
+[lylOS] 2027-01-02 04:17:58 APP regreso: el grupo de la aplicacion quedo vacio; la sesion esta recogida
+[lylOS] 2027-01-02 04:17:58 El emulador cerro: «The Legend of Zelda - Ocarina of Time.z64» codigo 0 tras 467s
+[lylOS] 2027-01-02 04:17:58 regreso: la sesion de «The Legend of Zelda - Ocarina of Time.z64» esta recogida; la pantalla residente recrea su video
+[lylOS] 2027-01-02 04:17:58 residente: sesion terminada (codigo 0); la pantalla recrea su video en el mismo proceso
+pantalla: sesión terminada (codigo 0); recreando el video en el mismo proceso (pid 6475)
+SDL_CreateWindow:805240832 805240832 1280 720
+pantalla: OpenGL ES listo: OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 · Mali-G57 · ARM (dibujo 1280x720)
+pantalla: video recreado; el XMB sigue en el mismo proceso (pid 6475)
+xmb: fondo verificado en pantalla: degradado (5,38,172) y banda de olas (27,74,117) presentes
+xmb: rendimiento medido: 62.8 fps · 15.92 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: rendimiento medido: 62.9 fps · 15.89 ms/cuadro (GPU: Mali-G57)
+xmb: lanzando la aplicacion «EnviarRegistros» (/mnt/sdcard/mmcblk1p1/App/EnviarRegistros) — la pantalla desmonta su video y queda residente; el supervisor toma el relevo
+pantalla: video desmontado, esperando fin de sesión
+[lylOS] 2027-01-02 04:18:16 residente: la pantalla desmonto su video y pidio sesion; se corre el emulador
+[lylOS] 2027-01-02 04:18:16 Lanzando la aplicacion «EnviarRegistros» (/mnt/SDCARD/App/EnviarRegistros)
+[lylOS] 2027-01-02 04:18:16 APP: vigia de HOME armado=si (pid 23877); el detalle va en el registro de la app
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos.log
+================================================================
+[lanzador] 2027-01-02 04:10:02 REGRESO tipo=APP app=«EnviarRegistros» codigo=0 duracion=7s
+[lanzador] 2027-01-02 04:10:11 LANZANDO juego=«The Legend of Zelda - Ocarina of Time.z64» sistema=N64 emulador=app:Mupen64Plus hora=04:10:11
+[lanzador] 2027-01-02 04:17:50 MENU-RETOMA: HOME con el juego vivo: precaptura, detencion del grupo y retoma de la pantalla
+[lanzador] 2027-01-02 04:17:50 MENU-RETOMA: precaptura de fb0 escrita en Saves/lylOS/capturas/captura-20270102-041750.bmp (queda solo si se elige «Tomar captura»)
+[lanzador] 2027-01-02 04:17:50 MENU-RETOMA: grupo del emulador detenido (SIGSTOP); lanzando bin/menu-retoma
+[lanzador] 2027-01-02 04:17:53 MENU-RETOMA: resultado del menu: salir
+[lanzador] 2027-01-02 04:17:53 MENU-RETOMA: pantalla devuelta y grupo despertado (SIGCONT); el emulador sigue vivo tras la devolucion
+[lanzador] 2027-01-02 04:17:58 SALIDA-POR-SUPERVISOR juego=«The Legend of Zelda - Ocarina of Time.z64» sistema=N64 emulador=app:Mupen64Plus (causa: HOME (menu de sesion: salir))
+[lanzador] 2027-01-02 04:17:58 REGRESO juego=«The Legend of Zelda - Ocarina of Time.z64» sistema=N64 emulador=app:Mupen64Plus codigo=0 duracion=467s
+[lanzador] 2027-01-02 04:18:16 LANZANDO tipo=APP app=«EnviarRegistros» ruta=/mnt/SDCARD/App/EnviarRegistros hora=04:18:16
+
+
+================================================================
+REGISTRO: Saves/lylOS/app.log
+================================================================
+Registros enviados: registros/registros-2027-01-02-040955.txt
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+[vigia-home] HOME pulsado (codigo 172) en /dev/input/event0 («sunxi-keyboard»)
+Terminated
+[vigia-home] escuchando /dev/input/event0 («sunxi-keyboard»)
+[vigia-home] escuchando /dev/input/event1 («pwm-vibrator»)
+[vigia-home] escuchando /dev/input/event2 («axp2202-pek»)
+[vigia-home] escuchando /dev/input/event3 («audiocodec Headphones»)
+[vigia-home] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-home] 5 fuente(s); esperando HOME (KEY_HOME=102 o KEY_HOMEPAGE=172)
+
+
+================================================================
+REGISTRO: Saves/lylOS/energia.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/ventilador.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/red.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/red-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/powerd-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/enviar-registros.log
+================================================================
+[enviar-registros] 2027-01-02 04:09:58 envio confirmado: registros/registros-2027-01-02-040955.txt (HTTP 201)
+[enviar-registros] limpieza tras ese envio: 15 vaciados, 1 borrados, 82726 bytes en total
+[enviar-registros]   vaciado: Saves/Mupen64Plus/prueba.log (57587 bytes)
+[enviar-registros]   borrado: Saves/lylOS/actualizacion.log (3608 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/app.log (2286 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/arranque.log (10763 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/capas-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/energia.log (190 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos-emu.log (1389 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/lanzamientos.log (2653 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red-error.log (1286 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/red.log (1286 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda-error.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/tienda.log (1678 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/usb-info.log (0 bytes)
+[enviar-registros]   vaciado: Saves/lylOS/ventilador.log (0 bytes)
+[enviar-registros]   vaciado: Saves/spruce/spruce.log (0 bytes)
+[enviar-registros] 2027-01-02 04:09:58 limpieza hecha: 15 vaciados, 1 borrados, 82726 bytes; el siguiente paquete empieza fresco
+[enviar-registros] 2027-01-02 04:09:58 Registros enviados: registros/registros-2027-01-02-040955.txt
+[pantalla-enviar] estado en pantalla: «Registros enviados: registros/registros-2027-01-02-040955.txt» / «»
+[pantalla-enviar] estado final en pantalla: «Registros enviados: registros/registros-2027-01-02-040955.txt»
+[pantalla-enviar] fin de la espera; se suelta la pantalla
+[pantalla-enviar] pantalla soltada y cerrada
+[enviar-registros] 2027-01-02 04:18:16 inicio (version local: 1.21)
+[enviar-registros] 2027-01-02 04:18:16 pantalla de espera lanzada (pid 23900)
+[enviar-registros] 2027-01-02 04:18:16 incluido: Saves/lylOS/arranque.log (3699 bytes)
+[enviar-registros] 2027-01-02 04:18:16 fuentes: fuente incluida: sistema-arranque -> Saves/lylOS/arranque.log (de lista interna)
+[pantalla-enviar] SDL iniciado, video=KMSDRM
+[enviar-registros] 2027-01-02 04:18:16 incluido: Saves/lylOS/lanzamientos.log (1292 bytes)
+[enviar-registros] 2027-01-02 04:18:16 fuentes: fuente incluida: sistema-lanzamientos -> Saves/lylOS/lanzamientos.log (de lista interna)
+SDL_CreateWindow:536805376 536805376 1280 720
+[pantalla-enviar] renderer: opengles2
+[pantalla-enviar] sin logo en las rutas conocidas; se usa el nombre en texto
+[pantalla-enviar] fuentes: negrita=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/App/EnviarRegistros/../../lylOS/assets/fonts/PortalSans.ttf
+[pantalla-enviar] pantalla lista: estado=/tmp/lylos-enviar-registros/estado.txt
+[enviar-registros] 2027-01-02 04:18:16 incluido: Saves/lylOS/app.log (938 bytes)
+[enviar-registros] 2027-01-02 04:18:16 fuentes: fuente incluida: sistema-aplicaciones -> Saves/lylOS/app.log (de lista interna)
+[enviar-registros] 2027-01-02 04:18:17 incluido: Saves/lylOS/energia.log (0 bytes)
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente incluida: sistema-energia -> Saves/lylOS/energia.log (de lista interna)
+[enviar-registros] 2027-01-02 04:18:17 incluido: Saves/lylOS/ventilador.log (0 bytes)
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente incluida: sistema-ventilador -> Saves/lylOS/ventilador.log (de lista interna)
+[enviar-registros] 2027-01-02 04:18:17 incluido: Saves/lylOS/red.log (0 bytes)
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente incluida: sistema-red -> Saves/lylOS/red.log (de lista interna)
+[enviar-registros] 2027-01-02 04:18:17 incluido: Saves/lylOS/red-error.log (0 bytes)
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente incluida: sistema-red-error -> Saves/lylOS/red-error.log (de lista interna)
+[enviar-registros] 2027-01-02 04:18:17 incluido: Saves/lylOS/powerd-error.log (0 bytes)
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente incluida: sistema-powerd-error -> Saves/lylOS/powerd-error.log (de lista interna)
+[enviar-registros] 2027-01-02 04:18:17 incluido: Saves/lylOS/tienda.log (0 bytes)
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente incluida: sistema-tienda -> Saves/lylOS/tienda.log (de lista interna)
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente sin archivo: Saves/lylOS/actualizacion.log
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente sin archivo: Saves/lylOS/usb-mtp.log
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente sin archivo: Saves/lylOS/retroarch.log
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente sin archivo: Saves/lylOS/retroarch-app.log
+[enviar-registros] 2027-01-02 04:18:17 fuentes: fuente sin archivo: Saves/lylOS/duckstation/arranque.log
+
+
+================================================================
+REGISTRO: Saves/spruce/spruce.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/Mupen64Plus/prueba.log
+================================================================
+=== arranque Mupen64Plus 2.6.0 (v1.3, cascada) Sat Jan  2 04:10:11 UTC 2027 ===
+[mupen] /sys/devices/system/cpu/cpufreq/policy0/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpufreq/policy4/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu5/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu6/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/devices/system/cpu/cpu7/cpufreq/scaling_governor: performance -> performance
+[mupen] /sys/class/devfreq/1800000.gpu/governor: performance -> performance
+[mupen] /sys/class/devfreq/3120000.dmcfreq/governor: performance -> performance
+--- intento: video=mupen64plus-video-rice.so sdl=empacada ---
+ __  __                         __   _  _   ____  _             
+|  \/  |_   _ _ __   ___ _ __  / /_ | || | |  _ \| |_   _ ___ 
+| |\/| | | | | '_ \ / _ \ '_ \| '_ \| || |_| |_) | | | | / __|  
+| |  | | |_| | |_) |  __/ | | | (_) |__   _|  __/| | |_| \__ \  
+|_|  |_|\__,_| .__/ \___|_| |_|\___/   |_| |_|   |_|\__,_|___/  
+             |_|         https://mupen64plus.org/               
+Mupen64Plus Console User-Interface Version 2.6.0
+
+UI-Console Error: dlopen('/usr/local/lib/libmupen64plus.so.2') failed: /usr/local/lib/libmupen64plus.so.2: cannot open shared object file: No such file or directory
+UI-Console: attached to core library 'Mupen64Plus Core' version 2.6.0
+UI-Console:             Includes support for Dynamic Recompiler.
+Core: Using full mem base
+[vigia-mando] escuchando /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] 1 fuente(s) con SELECT+START; esperando el combo (ambos mantenidos 400 ms)
+Core: Goodname: Legend of Zelda, The - Ocarina of Time (U) (V1.1) [T+Spa01b_toruzz]
+Core: Name: THE LEGEND OF ZELDA 
+Core: MD5: 53E09E6B72F114440B389FA8549E8F97
+Core: CRC: D43DA81F 021E1E19
+Core: Imagetype: .z64 (native)
+Core: Rom size: 33554432 bytes (or 32 Mb or 256 Megabits)
+Core: Version: 1449
+Core: Manufacturer: 43
+Core: Country: USA
+UI-Console Status: Cheat codes disabled.
+UI-Console: using Video plugin: 'Mupen64Plus OpenGL Video Plugin by Rice' v2.6.0
+UI-Console: using Audio plugin: 'Mupen64Plus SDL Audio Plugin' v2.6.0
+Input Warning: missing config key 'Mempak switch' for controller 1 button 14
+Input Warning: missing config key 'Rumblepak switch' for controller 1 button 15
+UI-Console: using Input plugin: 'Mupen64Plus SDL Input Plugin' v2.6.0
+UI-Console: using RSP plugin: 'Hacktarux/Azimer High-Level Emulation RSP Plugin' v2.6.0
+Core Warning: Input plugin does not contain VRU support.
+Core: input plugin did not specify a render callback; there will be no on screen display by the input plugin.
+Input: 1 SDL joysticks were found.
+Input Warning: missing config key 'Mempak switch' for controller 1 button 14
+Input Warning: missing config key 'Rumblepak switch' for controller 1 button 15
+Input: N64 Controller #1: Using manual config for SDL joystick 0
+Input: 1 controller(s) found, 1 plugged in and usable in the emulator
+Input: Rumble activated on N64 joystick #1
+Input Warning: Joystick #2 doesn't support rumble effect
+Input Warning: Joystick #3 doesn't support rumble effect
+Input Warning: Joystick #4 doesn't support rumble effect
+Input: Mupen64Plus SDL Input Plugin version 2.6.0 initialized.
+RSP: RSP Fallback disabled !
+Core: Using video capture backend: dummy
+Core: Game controller 0 (Standard controller) has a Memory pak plugged in
+Core: Game controller 1 (Standard controller) has a Memory pak plugged in
+Core: Game controller 2 (Standard controller) has a Memory pak plugged in
+Core: Game controller 3 (Standard controller) has a Memory pak plugged in
+Core: Using CIC type X105
+Video: Disabled SSE processing.
+Video: ROM (CRC 1fa83dd4191e1e02-45) not found in INI file
+Video: Enabled hacks for game: 'THE LEGEND OF ZELDA'
+Video: Initializing OpenGL Device Context.
+Core: Setting 32-bit video mode: 1280x720
+Video Warning: Failed to set GL_DEPTH_SIZE to 16. (it's 24)
+Video: Using OpenGL: Mali-G57 - OpenGL ES 3.2 v1.r32p0-01eac1.3634895aa082dda7c3407d9f3e199919 : ARM
+Audio: Using resampler src
+Audio: Initializing SDL audio subsystem...
+Input: Rumble activated on N64 joystick #1
+Input Warning: Joystick #2 doesn't support rumble effect
+Input Warning: Joystick #3 doesn't support rumble effect
+Input Warning: Joystick #4 doesn't support rumble effect
+Core: Initializing 4 RDRAM modules for a total of 8 MB
+Core: Starting R4300 emulator: Dynamic Recompiler
+Core: Init new dynarec
+Audio: Initializing SDL audio subsystem...
+[vigia-mando] primera vez que veo START: en /dev/input/event4 («TRIMUI Player1»)
+[vigia-mando] primera vez que veo SELECT: en /dev/input/event4 («TRIMUI Player1»)
+[mupen] memoria del emulador: 7312 kB (t=25s)
+[mupen] memoria del emulador: 7312 kB (t=35s)
+[mupen] memoria del emulador: 7312 kB (t=45s)
+[mupen] memoria del emulador: 7312 kB (t=55s)
+[mupen] memoria del emulador: 7312 kB (t=65s)
+[mupen] memoria del emulador: 7312 kB (t=75s)
+[mupen] memoria del emulador: 7312 kB (t=85s)
+[mupen] memoria del emulador: 7312 kB (t=95s)
+[mupen] memoria del emulador: 7312 kB (t=105s)
+[mupen] memoria del emulador: 7312 kB (t=115s)
+[mupen] memoria del emulador: 7312 kB (t=125s)
+[mupen] memoria del emulador: 7312 kB (t=135s)
+[mupen] memoria del emulador: 7312 kB (t=145s)
+[mupen] memoria del emulador: 7312 kB (t=155s)
+[mupen] memoria del emulador: 7312 kB (t=165s)
+[mupen] memoria del emulador: 7312 kB (t=175s)
+[mupen] memoria del emulador: 7312 kB (t=185s)
+[mupen] memoria del emulador: 7312 kB (t=195s)
+[mupen] memoria del emulador: 7312 kB (t=205s)
+[mupen] memoria del emulador: 7312 kB (t=215s)
+[mupen] memoria del emulador: 7312 kB (t=225s)
+[mupen] memoria del emulador: 7312 kB (t=235s)
+[mupen] memoria del emulador: 7312 kB (t=245s)
+[mupen] memoria del emulador: 7312 kB (t=255s)
+[mupen] memoria del emulador: 7312 kB (t=265s)
+[mupen] memoria del emulador: 7312 kB (t=275s)
+[mupen] memoria del emulador: 7312 kB (t=285s)
+[mupen] memoria del emulador: 7312 kB (t=295s)
+[mupen] memoria del emulador: 7312 kB (t=305s)
+[mupen] memoria del emulador: 7312 kB (t=315s)
+[mupen] memoria del emulador: 7312 kB (t=325s)
+[mupen] memoria del emulador: 7312 kB (t=335s)
+[mupen] memoria del emulador: 7312 kB (t=345s)
+[mupen] memoria del emulador: 7312 kB (t=355s)
+[mupen] memoria del emulador: 7312 kB (t=365s)
+[mupen] memoria del emulador: 7312 kB (t=375s)
+[mupen] memoria del emulador: 7312 kB (t=385s)
+[mupen] memoria del emulador: 7312 kB (t=395s)
+[mupen] memoria del emulador: 7312 kB (t=405s)
+[mupen] memoria del emulador: 7312 kB (t=415s)
+[mupen] memoria del emulador: 7312 kB (t=425s)
+[mupen] memoria del emulador: 7312 kB (t=435s)
+[mupen] memoria del emulador: 7312 kB (t=445s)
+[mupen] memoria del emulador: 7312 kB (t=455s)
+ALSA lib pcm.c:8692:(snd_pcm_recover) underrun occurred
+ERROR: Could not queue pageflip: -16
+[lylos] señal 15 recibida: parada amable del emulador
+Core Status: Stopping emulation.
+Core: R4300 emulator finished.
+Core Status: Rom closed.
+[mupen] combo bueno: Rice:empacada (queda recordado)
+codigo de salida: 0
+
+
+================================================================
+REGISTRO: Saves/lylOS/capas-info.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/lanzamientos-emu.log
+================================================================
+[menu-retoma] arranque: el grupo del emulador ya esta detenido; retomando la pantalla
+[menu-retoma] entrada: 5 fuente(s) escuchando (sin apropiarse de ninguna)
+[menu-retoma] SDL iniciado, video=KMSDRM
+SDL_CreateWindow:536805376 536805376 1280 720
+[menu-retoma] renderer: opengles2
+[menu-retoma] fuentes: negrita=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf regular=/mnt/sdcard/mmcblk1p1/lylOS/bin/../assets/fonts/PortalSans.ttf
+[menu-retoma] RETOMA HECHA: el menu de sesion esta en pantalla y el juego sigue detenido
+[menu-retoma] elegido: «Salir al XMB»
+[menu-retoma] resultado escrito: «salir»
+[menu-retoma] DEVOLUCION: video desmontado por completo; la pantalla queda libre y el menu sale
+
+
+================================================================
+REGISTRO: Saves/lylOS/tienda-error.log
+================================================================
+
+
+================================================================
+REGISTRO: Saves/lylOS/usb-info.log
+================================================================
+
